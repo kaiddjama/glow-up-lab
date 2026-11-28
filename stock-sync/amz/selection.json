@@ -1,34 +1,38 @@
 [
  {
-  "handle": "the-ordinary-multi-peptide-serum-densite-cheveux-60-ml",
-  "title": "The Ordinary Multi-Peptide Serum for Hair Density, sérum capillaire densifiant 60 ml",
+  "handle": "the-ordinary-retinal-0-2-emulsion-serum-retinoide-15-ml",
+  "title": "The Ordinary Retinal 0,2 % émulsion, sérum rétinoïde 15 ml",
   "vendor": "The Ordinary",
-  "product_type": "Cheveux",
+  "product_type": "Skincare européen",
   "tags_base": [
-   "cat:cheveux",
+   "cat:europeen",
+   "cat:parapharmacie",
+   "cat:pharmacie-europe",
+   "concern:soin",
+   "soin",
    "nouveau",
-   "rayon:cheveux-anti-chute",
-   "sub:ch-anti-chute",
+   "rayon:parapharmacie-serums",
+   "sub:eu-serums",
    "stock:sur-commande",
    "sur-commande"
   ],
-  "rayon": "rayon:cheveux-anti-chute",
-  "sub": "sub:ch-anti-chute",
-  "weight_g": 170,
+  "rayon": "rayon:parapharmacie-serums",
+  "sub": "sub:eu-serums",
+  "weight_g": 70,
   "option": "Title",
-  "intro": "Un sérum capillaire concentré en peptides, à appliquer sur le cuir chevelu propre pour des cheveux d'aspect plus épais, plus denses et plus sains. Quelques gouttes une fois par jour, de préférence le soir.",
+  "intro": "Un sérum rétinoïde concentré pour lisser le grain de peau et atténuer les signes de l'âge.",
   "points": [
-   "Formule aux multi-peptides et à la caféine",
-   "Texture légère à base d'eau, non grasse",
-   "Format de 60 ml"
+   "Rétinaldéhyde 0,2 %",
+   "Formule puissante en émulsion",
+   "À utiliser le soir, avec une protection solaire le jour"
   ],
-  "seo_desc": "Sérum capillaire The Ordinary Multi-Peptide Serum for Hair Density, 60 ml : cheveux d'aspect plus épais et plus denses. Disponible chez Aimé Essentials à Djibouti.",
+  "seo_desc": "Sérum rétinoïde The Ordinary Retinal 0,2 %, 15 ml : lisse le grain de peau. Disponible chez Aimé Essentials à Djibouti.",
   "variants": [
    {
-    "asin": "B09WMT8HYB",
+    "asin": "B0CZ5VG3L1",
     "label": "Default Title",
-    "aed": 99.35,
-    "img": "https://m.media-amazon.com/images/I/51d3ij+wC4L._AC_SL1080_.jpg"
+    "aed": 70.0,
+    "img": "PLACEHOLDER"
    }
   ]
  }
