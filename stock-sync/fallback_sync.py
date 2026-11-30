@@ -80,7 +80,7 @@ def main():
         return
     errors = 0
     for pid, ups in by_product.items():
-        errs = s.gql(s.PRICES_M, {"p": pid, "v": ups})["productVariantsBulkUpdate"]["userErrors"]
+        errs = s.gql(s.PRICES_M, {"p": pid, "v": s.one_per_variant(ups)})["productVariantsBulkUpdate"]["userErrors"]
         errors += len(errs)
         for e in errs:
             print("error:", pid, e)

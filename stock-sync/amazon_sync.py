@@ -247,11 +247,28 @@ def load_hold_list():
 
 
 def load_variants(held=()):
+    """Every variant to check, once. The two listings (on sale, then hidden) are read a few seconds apart: a product
+    that changes status in between (an order just hid its last variant) shows in both. The later reading is kept, it is
+    the state of the shop now. On 30 Nov such a variant was sent twice to Shopify, which refused the whole product
+    ("Duplicated input value"), and the reader ended in alert (#94)."""
     rows = []
     for search, parked in (("status:active", False),
                            (f"status:draft (tag:{PARK_TAG} OR tag:{OUT_TAG})", True)):
         rows += load_rows(search, parked, held)
-    return rows
+    last = {r["variantId"]: r for r in rows}
+    if len(last) < len(rows):
+        print(f"{len(rows) - len(last)} variants listed twice (their product changed status during the listing): "
+              "kept once")
+    return list(last.values())
+
+
+def one_per_variant(ups):
+    """The inputs of productVariantsBulkUpdate with one entry per variant: Shopify refuses the whole product when a
+    variant comes twice. Entries of the same variant are merged, the later value wins."""
+    out = {}
+    for u in ups:
+        out.setdefault(u["id"], {}).update(u)
+    return list(out.values())
 
 
 def grams_of(p, v):
@@ -881,7 +898,7 @@ def main():
     errors, failed = 0, set()
     if not dry:
         for pid, ups in by_product.items():
-            res = gql(PRICES_M, {"p": pid, "v": ups})["productVariantsBulkUpdate"]["userErrors"]
+            res = gql(PRICES_M, {"p": pid, "v": one_per_variant(ups)})["productVariantsBulkUpdate"]["userErrors"]
             if res:  # nothing of this product was written: it must not be stamped "verified"
                 failed.add(pid)
                 errors += len(res)
