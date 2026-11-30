@@ -413,6 +413,25 @@ def test_reader_keeps_its_address():
             pass
 
 
+def test_one_variant_once():
+    """A product that changes status while the shop is listed shows in both listings; its variant is checked once, with
+    the later reading, and never sent twice to Shopify (alert #94 of 30 Nov: "Duplicated input value")."""
+    real = s.load_rows
+    a = {"productId": "P1", "variantId": "V1", "parked": False, "policy": "CONTINUE"}
+    b = {"productId": "P2", "variantId": "V2", "parked": False, "policy": "CONTINUE"}
+    a2 = {"productId": "P1", "variantId": "V1", "parked": True, "policy": "DENY"}  # hidden a few seconds later
+    try:
+        s.load_rows = lambda search, parked, held=(): [a2] if parked else [a, b]
+        rows = s.load_variants()
+    finally:
+        s.load_rows = real
+    assert [r["variantId"] for r in rows] == ["V1", "V2"] and rows[0] is a2, rows
+    ups = s.one_per_variant([{"id": "V1", "price": "10"}, {"id": "V2", "inventoryPolicy": "DENY"},
+                             {"id": "V1", "inventoryPolicy": "DENY"}])
+    assert ups == [{"id": "V1", "price": "10", "inventoryPolicy": "DENY"}, {"id": "V2", "inventoryPolicy": "DENY"}], ups
+    assert s.one_per_variant([]) == []
+
+
 def test_token_tries_again():
     """Shopify answering 502 for a moment must not fail a whole job (false alert of 22 Nov); a refusal fails at once."""
     import io

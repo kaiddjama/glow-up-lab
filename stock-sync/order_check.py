@@ -323,7 +323,7 @@ def main():
                         state.pop("src_t", None)
                         cool.append(s.field(v["id"], "sync_state", "json", json.dumps(state, separators=(",", ":"))))
                 for pid, ups in by_product.items():
-                    errs = s.gql(s.PRICES_M, {"p": pid, "v": ups})["productVariantsBulkUpdate"]["userErrors"]
+                    errs = s.gql(s.PRICES_M, {"p": pid, "v": s.one_per_variant(ups)})["productVariantsBulkUpdate"]["userErrors"]
                     if errs:
                         problems += 1
                         print("variant error:", errs)
