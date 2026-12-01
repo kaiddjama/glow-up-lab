@@ -47,6 +47,9 @@ def white_square(raw):
     from PIL import Image  # installed by the workflow
     im = Image.open(io.BytesIO(raw)).convert("RGB")
     im.thumbnail((1480, 1480), Image.LANCZOS)
+    if max(im.size) < 1400:  # small source photo: scale it up so the pack fills the square (not a tiny pack in white)
+        k = 1480 / max(im.size)
+        im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
     px = im.load()
     for y in range(im.height):  # near-white pixels (Amazon backgrounds are 250-255) become exactly 255
         for x in range(im.width):
