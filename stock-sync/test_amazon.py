@@ -66,6 +66,37 @@ NOW_OFFER = ('<div id="desktop_almBuyBox"><div id="almDesktopSingleOfferPriceWra
              "AmazonNow Sold by AmazonNow</div>")
 
 
+# a page without a featured offer, as on the real pages of 2 Dec ("No featured offers available")
+NO_FEATURED = ('<div id="unqualifiedBuyBox"><span class="a-text-bold">No featured offers available</span><span '
+               'id="buybox-see-all-buying-choices"><a href="/gp/offer-listing/B0AAAAAAAA">See All Buying Options</a></span>'
+               "</div>")
+
+
+def listed(price="36.00", when="Tomorrow, 11 November", how="Fulfilled by", who="Amazon.ae", seller="Varmacy AE", qty=10,
+           condition="New", cart=True, asin="B0AAAAAAAA"):
+    """One offer of the list of all the offers, with the markers of the real lists of 2 Dec."""
+    line = ('<div id="{0}" class="a-section"><span class="a-size-small a-color-tertiary">{1}</span>'
+            '<span class="a-size-small a-color-base"> {2} </span></div>')
+    return "".join([
+        '<div class="a-section a-spacing-none aod-information-block" id="aod-offer" role="listitem">',
+        f'<div id="aod-offer-heading" class="a-section"> <span class="a-size-base a-text-bold"> {condition} </span> </div>',
+        '<div id="aod-offer-price"><span class="apex-savings-percentage">-64%</span><span class="a-price '
+        'apex-pricetopay-value"><span class="a-offscreen"> </span><span class="a-price-symbol">AED</span><span '
+        f'class="a-price-whole">{price.split(".")[0]}<span class="a-price-decimal">.</span></span><span '
+        f'class="a-price-fraction">{price.split(".")[1]}</span></span><span>List Price: AED&nbsp;100.00</span>',
+        delivery(when) if when else "",
+        '<input name="submit.addToCart" type="submit">' if cart else "",
+        "".join(f'<span id="aod-offer-qty-option-1-{n}"> {n} </span>' for n in range(1, qty + 1)), "</div>",
+        line.format("aod-offer-shipsFrom", how, who),
+        line.format("aod-offer-soldBy", "Sold by", f'<a href="/gp/aag/main?seller=X&amp;asin={asin}">{seller}</a>'),
+        '<div id="aod-offer-seller-rating">4.5 out of 5 stars</div></div>'])
+
+
+def offer_list(*offers):
+    return ('<div id="aod-container"><input type="hidden" id="aod-total-offer-count" value="%d"><div id="aod-pinned-offer">'
+            "No featured offers available</div>" % len(offers) + "".join(offers) + "</div>")
+
+
 def page(asin="B0AAAAAAAA", offers=None, city="Dubai, Ras Al Khor", shown=None, variation="Warm"):
     shown = shown or asin
     offers = offers if offers is not None else [offer(deliveries=[delivery("Tomorrow, 11 November")])]
@@ -359,6 +390,127 @@ def test_order_check():
     assert verdict == "ko" and cool and "Amazon Now" in why, why  # no ordinary offer: the owner is told what is shown
     assert oc.check_item(item, reader({"error": "captcha"}), {})[0] == "unknown"
     assert oc.check_item(item, reader(slower, {"error": "captcha"}), {})[0] == "ko"  # second reading failed: first stands
+
+
+def test_list_of_offers():
+    """A page without a featured offer is not always out of stock (2 Dec: a serum asked for by five customers stayed hidden
+    while 19 sellers offered it). Its list of all the offers is read; the item is sold when two offers at least are new,
+    shipped by Amazon, in time and not in low stock, on the price of the dearer of the cheapest two. A list that cannot
+    be read makes the page NOT READ."""
+    bare = ap.parse(page(offers=[NO_FEATURED]), TODAY, "B0AAAAAAAA")
+    assert bare["noFeatured"] and not bare["inStock"] and not bare.get("error"), bare
+    assert not ap.parse(page(), TODAY, "B0AAAAAAAA")["noFeatured"]  # an ordinary page is not concerned
+
+    def with_offers(*offers, on_sale=True, ext=False, hour=10):
+        pg = {**bare, "hour": hour, "listOffers": ap.parse_offer_list(offer_list(*offers), TODAY, "B0AAAAAAAA")}
+        return s.offer_for(pg, on_sale, ext)
+
+    # the reading of one list, fact by fact
+    got = ap.parse_offer_list(offer_list(
+        listed("36.00", "Friday, 13 November"), listed("36.90", seller="Majestic Beauty Boutique"),
+        listed("37.00", qty=4, seller="Your-Care"), listed("35.00", how="Delivered by", seller="Easy"),
+        listed("34.00", how="Ships from", who="Optima Global", seller="Optima Global"),
+        listed("30.00", condition="Used - Like New"), listed("31.00", cart=False)), TODAY, "B0AAAAAAAA")
+    assert [(o["aed"], o["inStock"], o["amazonShips"], o["sourceDays"], o["stockLeft"]) for o in got] == [
+        (36.0, True, True, 3, 10), (36.9, True, True, 1, 10), (37.0, True, True, 1, 4), (35.0, True, False, 1, 10),
+        (34.0, True, False, 1, 10), (30.0, False, True, 1, None), (31.0, False, True, 1, None)], got
+    assert got[1]["seller"] == "Majestic Beauty Boutique"
+    assert ap.parse_offer_list("<html>Type the characters you see</html>", TODAY, "B0AAAAAAAA") is None
+    assert ap.parse_offer_list(offer_list(listed(asin="B0BBBBBBBB")), TODAY, "B0AAAAAAAA") is None  # another item's list
+    assert ap.parse_offer_list(offer_list() + "B0AAAAAAAA", TODAY, "B0AAAAAAAA") == []  # a true list without any offer
+
+    # two good offers: sold, on the price of the dearer one and the date of the slower one
+    pg, ok = with_offers(listed("36.00", "Thursday, 12 November"), listed("36.90"), listed("41.00"))
+    assert ok and pg["aed"] == 36.9 and pg["sourceDays"] == 2 and pg["fromList"] == 3 and pg["seller"] != "", pg
+    assert "Thursday, 12 November" in pg["deliveryText"] or "12 November" in (pg["promises"] or ""), pg
+    # a single good offer is not enough: if it goes, nothing is left to buy
+    pg, ok = with_offers(listed("36.00"), listed("36.90", "Saturday, 14 November"))
+    assert not ok and not pg["inStock"] and not pg.get("fromList") and s.why_out(pg) == "rupture", pg
+    # only offers shipped by Amazon count, only new ones, only those in time and with enough stock
+    assert not with_offers(listed("36.00"), listed("36.90", how="Delivered by"))[1]
+    assert not with_offers(listed("36.00"), listed("36.90", how="Ships from", who="Shop X", seller="Shop X"))[1]
+    assert not with_offers(listed("36.00"), listed("30.00", condition="Used - Good"))[1]
+    assert not with_offers(listed("36.00"), listed("36.90", qty=3))[1]  # 3 units at most: low stock
+    assert not with_offers(listed("36.00"), listed("36.90", when=""))[1]  # no date for Dubai
+    assert with_offers(listed("36.00"), listed("36.90", qty=3), listed("39.00"))[0]["aed"] == 39.0  # the next good one
+    # an Épuisé variant needs more stock to come back (LOW_STOCK_BACK), a variant on sale keeps the evening slack
+    assert with_offers(listed("36.00"), listed("36.90", qty=5))[1]
+    assert not with_offers(listed("36.00"), listed("36.90", qty=5), on_sale=False)[1]
+    late = (listed("36.00", "Friday, 13 November"), listed("36.90", "Friday, 13 November"))
+    assert not with_offers(*late)[1] and with_offers(*late, hour=21)[1] and not with_offers(*late, on_sale=False, hour=21)[1]
+    assert with_offers(*late, ext=True)[1]  # a product tagged delai-etendu
+    # the same page, chosen again under another rule, forgets its first choice
+    pg, ok = with_offers(listed("36.00"), listed("36.90", qty=5))
+    again, ok2 = s.offer_for(pg, False)
+    assert ok and not ok2 and not again.get("fromList") and not again["inStock"] and again["aed"] is None, again
+
+    # in the stock check: the variant is sold, priced on the dearer offer; with one offer it is Épuisé (rupture)
+    two = with_offers(listed("36.00"), listed("36.90"))[0]
+    one = with_offers(listed("36.00"))[0]
+    d, _ = decide([row("B0AAAAAAAA", "DENY"), row("B0AAAAAAAB")], {"B0AAAAAAAA": two, "B0AAAAAAAB": one})
+    assert d["B0AAAAAAAA"]["policy"] == "CONTINUE" and d["B0AAAAAAAA"]["cost"] == 36.9, d["B0AAAAAAAA"]
+    assert d["B0AAAAAAAB"]["policy"] == "DENY" and d["B0AAAAAAAB"]["why"] == "rupture"
+    assert d["B0AAAAAAAA"]["state"].get("list") == 1 and "list" not in d["B0AAAAAAAB"]["state"]  # remembered on the variant
+    # the list did not come: a variant sold from it is neither hidden nor confirmed (NOT READ); any other variant gets
+    # what the page says, as before the list was read at all (no ordinary offer: Épuisé)
+    lost = {**bare, "hour": 10, "listUnread": True}
+    assert s.unread(lost) and not s.unread(lost, False) and not s.unread(two) and s.unread({"error": "captcha"}, False)
+    d, _ = decide([row("B0AAAAAAAA", state={"list": 1}), row("B0AAAAAAAB", "DENY", state={"list": 1}), row("B0AAAAAAAC")],
+                  {"B0AAAAAAAA": lost, "B0AAAAAAAB": lost, "B0AAAAAAAC": lost})
+    assert "B0AAAAAAAA" not in d and d["B0AAAAAAAB"]["policy"] == "DENY" and d["B0AAAAAAAB"]["applied"], d
+    assert d["B0AAAAAAAC"]["policy"] == "DENY" and d["B0AAAAAAAC"]["why"] == "rupture" and d["B0AAAAAAAC"]["applied"]
+    back, _ = decide([row("B0AAAAAAAA", state={"list": 1})], {"B0AAAAAAAA": read(page())})  # an ordinary offer again
+    assert back["B0AAAAAAAA"]["policy"] == "CONTINUE" and "list" not in back["B0AAAAAAAA"]["state"]
+    stats, alerts = s.layout_watch({"a": two, "b": one, "c": lost})
+    assert stats["listRead"] == 2 and stats["fromList"] == 1 and stats["unreadable"] == {"list": 1} and not alerts, stats
+    _, alerts = s.layout_watch({**{str(k): two for k in range(20)}, **{"x%d" % k: lost for k in range(6)}})
+    assert alerts and "list of all the offers (6)" in alerts[0], alerts  # many lists not read: the alert says so
+
+    # the reader: the list is opened only for a page without a featured offer, in the same browser
+    keep = s.READER, s.fetch, s.fetch_offers, s.time.sleep, s.LIST_MIN_OFFERS, s.dubai_today
+    opened = []
+    try:
+        s.READER, s.time.sleep, s.dubai_today = object(), (lambda x: None), (lambda: TODAY)
+        s.fetch = lambda asin: page(asin, offers=[NO_FEATURED])
+        s.fetch_offers = lambda asin: opened.append(asin) or offer_list(listed("36.00"), listed("36.90"))
+        pg = s.read_page("B0AAAAAAAA")
+        assert opened == ["B0AAAAAAAA"] and pg["fromList"] == 2 and pg["aed"] == 36.9 and s.sellable(pg), pg
+        for broken in ("<html></html>", '<form action="/errors/validateCaptcha"></form>', None):  # the list did not come
+            s.fetch_offers = lambda asin: broken.upper()  # None: the browser itself fails
+            pg = s.read_page("B0AAAAAAAA")
+            assert pg["listUnread"] and "listOffers" not in pg and not pg.get("error") and not s.sellable(pg), pg
+        s.fetch_offers = lambda asin: opened.append("never") or ""
+        s.fetch = lambda asin: page(asin)  # an ordinary page: its list is never opened
+        assert s.read_page("B0AAAAAAAA")["inStock"] and "never" not in opened
+        # a page that only shows the Amazon Now box: same list, same rule; the reason stays amazon-now without two offers
+        s.fetch = lambda asin: page(asin, offers=[NOW_OFFER])
+        s.fetch_offers = lambda asin: offer_list(listed("29.70"), listed("33.00"))
+        pg = s.read_page("B0AAAAAAAA")
+        assert pg["fromList"] == 2 and pg["aed"] == 33.0 and not pg["amazonNow"] and s.sellable(pg), pg
+        s.fetch_offers = lambda asin: offer_list(listed("29.70"))
+        pg = s.read_page("B0AAAAAAAA")
+        assert not s.offer_for(pg, True)[1] and s.why_out(pg) == "amazon-now" and "listOffers" in pg, pg
+        s.LIST_FOR_NOW, s.fetch_offers = False, (lambda asin: opened.append("never") or "")
+        assert s.why_out(s.read_page("B0AAAAAAAA")) == "amazon-now" and "never" not in opened
+        s.LIST_FOR_NOW = True
+        s.fetch, s.LIST_MIN_OFFERS = (lambda asin: page(asin, offers=[NO_FEATURED])), 0  # the rule switched off
+        pg = s.read_page("B0AAAAAAAA")
+        assert "never" not in opened and not pg["inStock"] and s.why_out(pg) == "rupture"
+        s.LIST_MIN_OFFERS, s.READER = keep[4], None  # without a browser (plain HTTP): as before
+        assert not s.read_page("B0AAAAAAAA")["inStock"] and "never" not in opened
+    finally:
+        s.READER, s.fetch, s.fetch_offers, s.time.sleep, s.LIST_MIN_OFFERS, s.dubai_today = keep
+
+    # an order for such an item: fine, and the owner is told where to buy it on the page
+    item = {"sku": "B0AAAAAAAA", "quantity": 1, "variant": {"fallback": None}}
+    verdict, why, notes, _ = oc.check_item(item, lambda asin, again=False: two, {})
+    assert verdict == "ok" and notes and notes[0][0] == "amazon-liste" and "offer-listing/B0AAAAAAAA" in notes[0][1] \
+        and "36.90" in notes[0][1], notes
+    verdict, why, _, cool = oc.check_item(item, lambda asin, again=False: one, {})
+    assert verdict == "ko" and cool and "pas en stock" in why, why
+    sold = {**item, "variant": {"fallback": None, "state": {"value": '{"list":1}'}}}
+    assert oc.check_item(sold, lambda asin, again=False: lost, {})[0] == "unknown"  # list not read: tried again later
+    assert oc.check_item(item, lambda asin, again=False: lost, {})[0] == "ko"  # never sold from the list: as before
 
 
 def test_reader_keeps_its_address():

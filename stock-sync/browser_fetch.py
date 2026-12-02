@@ -194,6 +194,19 @@ class BrowserReader:
                     raise LocationLost(f"delivery location changed to '{seen}'")
         return self.page.content()
 
+    def get_offers(self, url):
+        """HTML of the "all buying options" list of a product: the list a visitor opens with "See All Buying Options"
+        when the page has no featured offer. Same session, so the same delivery address."""
+        p = self.page
+        p.goto(url, wait_until="domcontentloaded")
+        self._clear_gate()
+        try:
+            p.wait_for_selector("#aod-offer, #aod-pinned-offer, form[action*='validateCaptcha']", timeout=10000)
+        except Exception:
+            pass
+        p.wait_for_timeout(int(random.uniform(600, 1200)))
+        return p.content()
+
     def _load(self, url):
         p = self.page
         resp = p.goto(url, wait_until="domcontentloaded")
