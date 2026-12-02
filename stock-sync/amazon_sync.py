@@ -341,6 +341,13 @@ def fetch(asin):
         raise
 
 
+def fetch_offers(asin):
+    """HTML of the list of all the offers of an ASIN (read only when its page has no featured offer). Browser only."""
+    if not READER:
+        return ""
+    return READER.get_offers(f"https://www.amazon.ae/gp/product/ajax/aodAjaxMain/?asin={asin}&pc=dp&language=en_AE")
+
+
 def read_page(asin):
     """The page of an ASIN, with the offer to buy chosen (choose_offer). A page that shows another delivery city is not
     used: the Dubai address is set again once, and the reading stops (LocationLost) if it still does not hold."""

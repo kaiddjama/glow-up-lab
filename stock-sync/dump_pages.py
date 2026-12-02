@@ -16,4 +16,10 @@ for asin in sys.argv[2:]:
     with gzip.open(os.path.join(sys.argv[1], f"{asin}.html.gz"), "wt", encoding="utf-8") as f:
         f.write(html)
     print(asin, len(html), flush=True)
+    if "buybox-see-all-buying-choices" in html:  # no featured offer: keep the list of all the offers too
+        time.sleep(3 + random.uniform(0, 2))
+        offers = a.fetch_offers(asin)
+        with gzip.open(os.path.join(sys.argv[1], f"{asin}.aod.html.gz"), "wt", encoding="utf-8") as f:
+            f.write(offers)
+        print(asin, "offers list", len(offers), offers.count('id="aod-offer"'), "offers", flush=True)
     time.sleep(6 + random.uniform(0, 3))
