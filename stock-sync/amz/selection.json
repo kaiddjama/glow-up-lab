@@ -1,106 +1,58 @@
 [
  {
-  "handle": "kiss-faux-cils-multipack-paires-sequin",
-  "extend": "kiss-faux-cils-multipack-paires",
-  "title": "KISS faux cils multipack, 4 à 5 paires",
+  "handle": "colle-faux-cils-duo-ardell",
+  "title": "Colle pour faux cils DUO et Ardell, 5 à 7 g",
+  "vendor": "DUO",
+  "rayon": "rayon:maquillage-mascaras",
+  "sub": "sub:mk-yeux",
+  "weight_g": 30,
+  "option": "Modèle",
+  "intro": "Des colles professionnelles pour faux cils en bande, réputées pour leur tenue et leur confort. DUO est la colle pour cils la plus vendue au monde ; Ardell Lashgrip est une référence des maquilleuses.",
+  "points": [
+   "Sèche en clair (DUO) ou en noir pour fondre avec l'eye-liner (Ardell)",
+   "Tenue toute la journée, sans abîmer les cils naturels",
+   "Une goutte suffit pour une paire, le tube dure longtemps"
+  ],
+  "seo_desc": "Des colles professionnelles pour faux cils, DUO et Ardell Lashgrip, tenue toute la journée. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B00027D8IC",
+    "label": "DUO Striplash transparente, 7 g",
+    "aed": 22.1,
+    "img": "https://m.media-amazon.com/images/I/61WNXqnkPqL._SL1000_.jpg"
+   },
+   {
+    "asin": "B006UZMXZY",
+    "label": "DUO à pinceau, transparente, 5 g",
+    "aed": 23.39,
+    "img": "https://m.media-amazon.com/images/I/513Tm7n+vtL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B000V2R3Y8",
+    "label": "Ardell Lashgrip noire, 7 g",
+    "aed": 50.12,
+    "img": "https://m.media-amazon.com/images/I/61X4lnWKaXL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "kiss-colle-faux-cils-superstick",
+  "extend": "kiss-colle-faux-cils",
+  "title": "KISS colle pour faux cils, 5 à 7 g",
   "vendor": "KISS",
   "rayon": "rayon:maquillage-mascaras",
   "sub": "sub:mk-yeux",
-  "weight_g": 70,
+  "weight_g": 30,
   "option": "Modèle",
   "intro": "",
   "points": [],
   "seo_desc": "",
   "variants": [
    {
-    "asin": "B08R6LV7JJ",
-    "label": "Lash Couture Faux Mink Sequin, 4 paires",
-    "aed": 10.22,
-    "img": "https://m.media-amazon.com/images/I/81ZKDpCQm+L._AC_SL1500_.jpg"
-   }
-  ]
- },
- {
-  "handle": "salon-perfect-faux-cils-go-glam-multipack-5-paires",
-  "title": "Salon Perfect faux cils Go Glam, multipack 5 paires",
-  "vendor": "Salon Perfect",
-  "rayon": "rayon:maquillage-mascaras",
-  "sub": "sub:mk-yeux",
-  "weight_g": 60,
-  "option": "Modèle",
-  "intro": "Un multipack de 5 paires de faux cils ultra fins Salon Perfect, à l'effet glamour mais léger. Un petit prix pour avoir plusieurs paires prêtes à poser.",
-  "points": [
-   "5 paires par boîte (1 paire offerte)",
-   "Bande ultra fine et légère",
-   "Colle vendue séparément"
-  ],
-  "seo_desc": "Un multipack de 5 paires de faux cils ultra fins Salon Perfect, à petit prix. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B00FFJ111I",
-    "label": "Go Glam 105, 5 paires",
-    "aed": 11.3,
-    "img": "https://m.media-amazon.com/images/I/91m3CF+A+CL._AC_SL1500_.jpg"
-   }
-  ]
- },
- {
-  "handle": "faux-cils-petit-prix-une-paire",
-  "title": "Faux cils à petit prix, une paire (Ardell, KISS, Sara)",
-  "vendor": "Ardell",
-  "rayon": "rayon:maquillage-mascaras",
-  "sub": "sub:mk-yeux",
-  "weight_g": 30,
-  "option": "Modèle",
-  "intro": "Des faux cils à l'unité à tout petit prix, de marques connues, pour essayer sans se ruiner. Une paire par boîte.",
-  "points": [
-   "Une paire par boîte",
-   "Du naturel au volume, selon le modèle",
-   "Colle vendue séparément (voir nos colles pour faux cils)"
-  ],
-  "seo_desc": "Des faux cils à l'unité à petit prix, Ardell, KISS et Sara. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B07JCC7VPH",
-    "label": "Ardell 3D Fauxmink 857",
-    "aed": 8.77,
-    "img": "https://m.media-amazon.com/images/I/51HSBC4hGfL._AC_SL1000_.jpg"
-   },
-   {
-    "asin": "B0857R6N13",
-    "label": "KISS Blowout Pageboy",
-    "aed": 14.99,
-    "img": "https://m.media-amazon.com/images/I/81pd1-h7SGS._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B0C626MB7G",
-    "label": "Sara 103 noir",
-    "aed": 16.0,
-    "img": "https://m.media-amazon.com/images/I/61ke6aQZbnL._AC_SL1500_.jpg"
-   }
-  ]
- },
- {
-  "handle": "faux-cils-pack-14-paires-petit-prix",
-  "title": "Faux cils pack 14 paires, naturels et volume",
-  "vendor": "Sans marque",
-  "rayon": "rayon:maquillage-mascaras",
-  "sub": "sub:mk-yeux",
-  "weight_g": 60,
-  "option": "Modèle",
-  "intro": "Un grand pack de 14 paires de faux cils effet vison, légers et naturels, pour changer de regard à chaque occasion. Le prix le plus bas par paire de la boutique.",
-  "points": [
-   "14 paires par pack, plusieurs longueurs",
-   "Effet naturel à léger volume, effet vison",
-   "Colle vendue séparément (voir nos colles pour faux cils)"
-  ],
-  "seo_desc": "Un pack de 14 paires de faux cils effet vison, à très petit prix. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B0GMWVF3SC",
-    "label": "Pack 14 paires, chat naturel",
-    "aed": 9.9,
-    "img": "https://m.media-amazon.com/images/I/81193wY3z0L._AC_SL1500_.jpg"
+    "asin": "B0FFNGVVG9",
+    "label": "Superstick tenue 5 jours, transparente, 4,8 g",
+    "aed": 31.5,
+    "img": "https://m.media-amazon.com/images/I/81UACbLOx1L._SL1500_.jpg"
    }
   ]
  }
