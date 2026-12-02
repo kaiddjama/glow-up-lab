@@ -20,6 +20,9 @@
                                       (supplier.fallback): the order is fine, alert.md says where to buy it (tag source-2)
                                     - more units ordered than Amazon.ae shows or allows per order: tag amazon-qte, a
                                       line in alert.md, nothing hidden
+                                    - since 2 Dec, an item sold from the list of all the offers (its page has no
+                                      ordinary featured offer, see amazon_sync.from_list): the order is fine, tag
+                                      amazon-liste and a line in alert.md with the link of that list
                                     - since 15 Nov, the PRICE: when Amazon.ae now asks clearly more than the price the
                                       customer paid was computed on (the formula on today's Amazon.ae price is above the
                                       price paid by more than ORDER_PRICE_GAP and by 100 Fdj at least), tag amazon-prix
@@ -124,6 +127,15 @@ def why_not(pg):
             "vérifie sur ton compte, la variante revient seule en vente si le délai redevient bon" + seen(pg)), False
 
 
+def list_note(pg, asin):
+    """Where to buy an item whose page has no ordinary featured offer: the owner sees "No featured offers available" or
+    the Amazon Now box on the page, and the offers we count on are in its list of all the offers."""
+    return ("la page Amazon.ae n'a pas d'offre ordinaire mise en avant : ouvre la liste de toutes les offres "
+            f"(https://www.amazon.ae/gp/offer-listing/{asin}) et prends l'offre neuve « Fulfilled by Amazon.ae » la moins "
+            f"chère ({pg['fromList']} offres valables, prix compté {s.cost_of(pg):.2f} AED, "
+            f"{pg.get('deliveryText') or 'date à vérifier'})" + seen(pg))
+
+
 def quantity_note(pg, wanted):
     """A warning when more units were ordered than Amazon.ae shows in stock or allows in one order, else None."""
     left, most = pg.get("stockLeft"), pg.get("maxQty")
@@ -194,13 +206,15 @@ def check_item(it, amazon_page_of, other_pages, costs=None):
     if not asin:
         return "ko", "pas de code ASIN, impossible à vérifier", [], False
     pg = amazon_page_of(asin)
-    if pg.get("error"):
+    # not read: also, for a variant sold from the list of all the offers, when that list did not come this time
+    listed = bool(s.read_state((it.get("variant") or {}).get("state")).get("list"))
+    if s.unread(pg, listed):
         return "unknown", None, [], False
     ext = s.EXT_TAG in {x.lower() for x in ((it.get("variant") or {}).get("product") or {}).get("tags") or []}
     pg, ok = s.offer_for(pg, True, ext)  # the item was on sale when it was ordered: same rule as the stock check
     if not ok:  # a serious verdict is checked twice: a second, fresh reading
         again = amazon_page_of(asin, True)
-        if not again.get("error"):
+        if not s.unread(again, listed):
             pg, ok = s.offer_for(again, True, ext)
     if ok:
         note, dear = quantity_note(pg, it.get("quantity") or 1), None
@@ -208,7 +222,8 @@ def check_item(it, amazon_page_of, other_pages, costs=None):
             dear = price_note(it, pg, costs)
         except Exception as e:
             print(f"::warning::price not compared ({type(e).__name__}: {str(e)[:120]})")
-        return "ok", None, ([("amazon-qte", note)] if note else []) + ([("amazon-prix", dear)] if dear else []), False
+        where = [("amazon-liste", list_note(pg, asin))] if pg.get("fromList") else []
+        return "ok", None, where + ([("amazon-qte", note)] if note else []) + ([("amazon-prix", dear)] if dear else []), False
     why, cool = why_not(pg)
     ref = ((it["variant"].get("fallback") or {}).get("value") or "").strip()
     if ref:  # Amazon.ae cannot sell it: is the second source able to?

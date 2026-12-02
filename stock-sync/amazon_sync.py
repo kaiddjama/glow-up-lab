@@ -105,6 +105,21 @@ STOCK_GUARD = float(os.environ.get("STOCK_GUARD", "0.35"))  # share of read vari
 # One reader raises the alert when more than LAYOUT_MAX of its pages are in that case, read through a spare reading, or
 # missing a fact altogether: the shop keeps running, and the main reading is repaired before the spare one breaks too.
 LAYOUT_MAX = float(os.environ.get("LAYOUT_MAX", "0.10"))
+# Since 2 Dec: a page without a featured offer ("No featured offers available", "See All Buying Options") is not always
+# out of stock: Amazon.ae just promotes no seller. Its list of all the offers is then read (same browser, same address), and
+# the item is sold when at least LIST_MIN_OFFERS offers in that list are new, shipped by Amazon ("Fulfilled by Amazon.ae"),
+# inside the delivery rule and not in low stock. With two offers the item can still be bought if one goes before the order;
+# the price is computed on the DEARER of the cheapest two and the date is the slower one, so the margin and the delay hold
+# whichever is left. A list that cannot be read (page["listUnread"]) never hides a variant that is on sale from the list:
+# for that variant the page is NOT READ (read again, 6 h / 12 h rule, see unread). For every other variant the page says
+# what it said before 2 Dec: no ordinary offer, Épuisé.
+# LIST_MIN_OFFERS=0 never reads the list (such a page is out of stock, as before 2 Dec).
+LIST_MIN_OFFERS = int(os.environ.get("LIST_MIN_OFFERS", "2"))
+# The same list is read for a page that only shows the Amazon Now box (delivery in minutes, its own basket: never bought,
+# see why_out "amazon-now"): other sellers often keep ordinary offers behind "Other sellers on Amazon" (on 2 Dec, the
+# list of the 14 such pages probed was readable, 3 of them had two good offers). The Amazon Now offer itself never counts. LIST_FOR_NOW=0 turns
+# this off for those pages only.
+LIST_FOR_NOW = os.environ.get("LIST_FOR_NOW", "1") == "1"
 ODD_PAGES_MAX = 0.10  # more "listing removed / another item shown" pages than this share in one reader = a misread, not the truth
 PARK_TAG = "livraison-lente"  # draft + this tag = set aside for slow delivery, republished by this script
 OUT_TAG = "epuise-auto"  # draft + this tag = every variant Épuisé, hidden by park_soldout.py, republished when one is sellable again
@@ -224,7 +239,8 @@ def read_state(meta):
     than the shop price since t, on n readings, fdj being the highest price the formula gave on them (guard_price);
     "src" / "src_t" = sold from its second source,
     last confirmed at src_t; "cool" = not to be put back on sale before that time (an order just proved it unavailable);
-    "why" = why the variant is Épuisé (why_out), absent when it is on sale."""
+    "why" = why the variant is Épuisé (why_out), absent when it is on sale; "list" = 1 when it is on sale from the list
+    of all the offers of a page without an ordinary featured offer (from_list, see unread)."""
     try:
         state = json.loads((meta or {}).get("value") or "{}")
     except ValueError:
@@ -360,7 +376,38 @@ def read_page(asin):
             raise LocationLost(f"delivery location is '{page.get('location')}', not {amazon_page.CITY}")
     if not page.get("error"):
         page["hour"] = dubai_now().hour  # the hour of the reading decides the evening slack (days_allowed)
+        page = with_list(page, asin)
     return choose_offer(page)
+
+
+def with_list(page, asin):
+    """A page without an ordinary featured offer ("No featured offers available", or only the Amazon Now box) gets
+    "listOffers": the offers of its list of all the offers (from_list then says whether the item can be sold from it).
+    A list that cannot be read gives "listUnread" instead (see unread): nothing is sold on a guess, and nothing that is on
+    sale is hidden on a guess. Browser only; other pages are returned unchanged."""
+    wanted = page.get("noFeatured") or (LIST_FOR_NOW and page.get("amazonNow"))
+    if not (READER and LIST_MIN_OFFERS > 0 and wanted) or page.get("gone") or page.get("redirect"):
+        return page
+    time.sleep(random.uniform(2, 4))  # a visitor looks at the page before opening the list
+    try:
+        offers = amazon_page.parse_offer_list(fetch_offers(asin), dubai_today(), asin)
+    except Exception as e:  # the page itself was read: a list that fails must not lose it
+        print(f"list of offers not read for {asin} ({type(e).__name__}: {str(e)[:100]})", flush=True)
+        offers = None
+    return {**page, "listUnread": True} if offers is None else {**page, "listOffers": offers}
+
+
+def unread(page, from_list=True):
+    """Is this page NOT READ for a variant? Always when the reading failed. For a variant on sale from the list of all the
+    offers (from_list: its sync_state says "list"), also when that list could not be read this time: the variant is
+    neither hidden nor confirmed (read again; the 6 h / 12 h rule decides if the list never reads). For any other variant
+    such a page is read, and says what it said before the list was read at all: no ordinary offer."""
+    return bool(page.get("error") or (from_list and page.get("listUnread")))
+
+
+def on_list(r):
+    """Is the variant of this row on sale from the list of all the offers (as of the last run)?"""
+    return bool(r["policy0"] == "CONTINUE" and not r["parked"] and r["state"].get("list"))
 
 
 def low_stock(page, on_sale=True):
@@ -391,15 +438,49 @@ def sellable(page, max_days=None, on_sale=True):
 
 def choose_offer(page, max_days=None, on_sale=True):
     """Some buy boxes list several offers (two sellers, each with its price, stock and date). The first one that can be
-    sold is the one we would buy; without any, the featured offer describes the page."""
+    sold is the one we would buy; then the list of all the offers when the page has no featured offer (from_list); without
+    any, the featured offer describes the page."""
     if page.get("error") or page.get("gone") or page.get("redirect"):
         return page
+    page = {k: v for k, v in page.items() if k != "fromList"}  # a page chosen before is chosen afresh
     offers = page.get("offers") or []
     for k, offer in enumerate(offers):
         chosen = {**page, **offer, "offer": k}
         if sellable(chosen, max_days, on_sale):
             return chosen
+    listed = from_list(page, max_days, on_sale)
+    if listed:
+        return listed
     return {**page, **offers[0], "offer": 0} if offers else page
+
+
+LIST_FACTS = ("aed", "inStock", "availability", "seller", "amazonShips", "stockLeft", "maxQty", "deliveryText",
+              "sourceDays", "storeDays", "deliveryFee", "promises", "via", "blind")
+
+
+def from_list(page, max_days=None, on_sale=True):
+    """The offer to count on in the list of all the offers of a page without a featured offer (LIST_MIN_OFFERS), or None.
+    Kept: the offers that are new, shipped by Amazon, inside the delivery rule and not in low stock (the highest quantity
+    an offer lets a visitor choose stands for its stock). At least LIST_MIN_OFFERS of them are needed. The cheapest
+    LIST_MIN_OFFERS are the ones we count on: the result carries the price of the dearest of them and the date of the
+    slowest, so the margin and the delay hold whichever of them is left when the order comes. "fromList" = how many
+    offers passed."""
+    if LIST_MIN_OFFERS <= 0 or not page.get("listOffers"):
+        return None
+    good = []
+    for offer in page["listOffers"]:
+        one = {**page, **{k: offer.get(k) for k in LIST_FACTS}, "amazonNow": False, "doubt": None, "offer": 0}
+        if offer.get("amazonShips") and sellable(one, max_days, on_sale):
+            good.append(one)
+    if len(good) < LIST_MIN_OFFERS:
+        return None
+    pair = sorted(good, key=cost_of)[:LIST_MIN_OFFERS]
+    slow = max(pair, key=lambda o: o["sourceDays"])
+    left = [o["stockLeft"] for o in pair if o.get("stockLeft") is not None]
+    most = [o["maxQty"] for o in pair if o.get("maxQty") is not None]
+    return {**pair[-1], "sourceDays": slow["sourceDays"], "storeDays": slow["storeDays"],
+            "deliveryText": slow["deliveryText"], "promises": slow["promises"], "stockLeft": min(left) if left else None,
+            "maxQty": min(most) if most else None, "fromList": len(good)}
 
 
 def offer_for(page, on_sale, ext=False):
@@ -549,7 +630,7 @@ def hide_unavailable(rows, pages, dry, hidden):
     goes wrong slowly cannot empty the shop 50 pages at a time. hidden = ids of the variants hidden so far (updated)."""
     if dry or PRICES_ONLY:
         return
-    live = [r for r in rows if not r["parked"] and pages.get(r["asin"]) and not pages[r["asin"]].get("error")]
+    live = [r for r in rows if not r["parked"] and pages.get(r["asin"]) and not unread(pages[r["asin"]], on_list(r))]
     out = [r for r in live if r["policy"] == "CONTINUE" and not r["fallback"]
            and not (pages[r["asin"]].get("inStock") and pages[r["asin"]].get("sourceDays") is None)
            and not offer_for(pages[r["asin"]], True, r.get("ext"))[1]]
@@ -582,7 +663,7 @@ def plan(rows, pages, now, fetch_other=None, hidden=(), prices_only=False):
     hidden, others, decisions = set(hidden), {}, []
     for r in rows:
         page = pages.get(r["asin"])
-        if not page or page.get("error"):
+        if not page or unread(page, on_list(r)):
             continue
         state = dict(r["state"])
         cooling = bool(state.get("cool")) and hours_since(state["cool"], now) < 0
@@ -623,8 +704,11 @@ def plan(rows, pages, now, fetch_other=None, hidden=(), prices_only=False):
         else:
             state.pop("src", None)
             state.pop("src_t", None)
+        state.pop("list", None)
         if d["sell"]:
             state.pop("why", None)
+            if d["src"] == "amazon" and page.get("fromList"):
+                state["list"] = 1  # on sale from the list of all the offers (see unread)
         else:
             d["why"] = state["why"] = why_out(page, on_sale, r["blocked"], cooling, d["hold"])
         d["policy"], d["state"] = ("CONTINUE" if d["sell"] else "DENY"), state
@@ -673,12 +757,14 @@ def read_all(asins, rows, dry, hidden, delay):
     # Second chance, slowly, for the pages not read (error, CAPTCHA), read in stock without a delivery date (often a page
     # that did not finish loading) or read as removed / replaced (a serious verdict: it is checked twice).
     def unclear(p):
-        return p.get("error") or p.get("gone") or p.get("redirect") or (p.get("inStock") and p.get("sourceDays") is None)
+        return p.get("error") or p.get("gone") or p.get("redirect") or p.get("listUnread") or \
+            (p.get("inStock") and p.get("sourceDays") is None)
 
-    if not stopped:
-        again = [a for a, p in pages.items() if unclear(p)][:RETRY_MAX]
+    if not stopped:  # the pages whose list of offers did not come go last: they must not take the place of the others
+        again = sorted((a for a, p in pages.items() if unclear(p)), key=lambda a: bool(pages[a].get("listUnread")))[:RETRY_MAX]
         if again:
-            print(f"Reading {len(again)} pages again (not read, no delivery date, removed or replaced)", flush=True)
+            print(f"Reading {len(again)} pages again (not read, no delivery date, removed or replaced, list of offers "
+                  "not read)", flush=True)
         fixed, blocked = 0, 0
         for asin in again:
             time.sleep(2 * delay + random.uniform(0, delay))
@@ -714,7 +800,7 @@ def read_all(asins, rows, dry, hidden, delay):
 
 FACT_NAMES = {"price": "the price", "delivery": "the delivery date", "stock": "the stock line", "cart": "the add-to-cart "
               "button", "shipper": "who ships the offer", "buybox": "the buy box", "title": "the product title",
-              "location": "the delivery city", "offer": "the offer"}
+              "location": "the delivery city", "offer": "the offer", "list": "the list of all the offers"}
 
 
 def layout_watch(pages):
@@ -722,10 +808,15 @@ def layout_watch(pages):
     Changes pages in one case: far more pages "in stock without a delivery date" than Amazon.ae ever has (2 to 4 % are
     imports without a date) is a delivery block that changed, not the truth: those pages become NOT READ."""
     stats = {"unreadable": {}, "spare": {}, "missing": {}, "noDateInBulk": 0,
-             "amazonNow": sum(1 for p in pages.values() if p.get("amazonNow"))}
+             "amazonNow": sum(1 for p in pages.values() if p.get("amazonNow")),
+             # pages without an ordinary featured offer whose list of all the offers was read / sellable from that list
+             "listRead": sum(1 for p in pages.values() if "listOffers" in p),
+             "fromList": sum(1 for p in pages.values() if p.get("fromList"))}
     for p in pages.values():
         if p.get("layout"):
             stats["unreadable"][p["layout"]] = stats["unreadable"].get(p["layout"], 0) + 1
+        if p.get("listUnread"):  # the page was read, its list of all the offers was not (see unread)
+            stats["unreadable"]["list"] = stats["unreadable"].get("list", 0) + 1
         if p.get("error"):
             continue
         for k in set((p.get("via") or []) + (p.get("pageVia") or [])):
@@ -747,7 +838,8 @@ def layout_watch(pages):
     if unreadable > max(5, LAYOUT_MAX / 2 * len(pages)):
         what = ", ".join(f"{FACT_NAMES.get(k, k)} ({n})" for k, n in sorted(stats["unreadable"].items(), key=lambda x: -x[1]))
         alerts.append(f"{unreadable} of {len(pages)} pages could not be understood, missing: {what}. Amazon.ae probably "
-                      "changed its page. These pages count as not read: nothing hidden on a guess, nothing confirmed.")
+                      "changed its page. These pages count as not read: nothing hidden on a guess, nothing confirmed "
+                      "(a list of offers not read: only for the variants sold from it; LIST_MIN_OFFERS=0 stops reading it).")
     for kind, text in (("spare", "read only through the spare reading: the shop still works, repair the main reading"),
                        ("missing", "not found at all: a rule is off for these pages (low stock, fastest date or city check)")):
         for k, n in sorted(stats[kind].items(), key=lambda x: -x[1]):
@@ -846,8 +938,9 @@ def main():
               "layoutAlerts": layout_alerts}
     for r in rows:
         page = pages.get(r["asin"])
-        if page and page.get("error"):
-            report["errors"].append({"asin": r["asin"], "handle": r["handle"], "error": page["error"]})
+        if page and unread(page, on_list(r)):
+            report["errors"].append({"asin": r["asin"], "handle": r["handle"],
+                                     "error": page.get("error") or "list of offers not read"})
     if info["guard"]:
         print(f"Stock guard: {info['newlyOut']} of {info['live']} variants would newly go Épuisé, no stock change made.")
     by_product, stamps, agg, second, costs = {}, {}, {}, set(), {}
@@ -1000,7 +1093,9 @@ def main():
         f"(information only).",
         f"Page layout: {sum(layout['unreadable'].values())} pages not understood {layout['unreadable'] or ''}, spare "
         f"readings used {layout['spare'] or 'on no page'}, facts missing {layout['missing'] or 'on no page'}; "
-        f"{layout['amazonNow']} pages offered only through Amazon Now (not sold, reason amazon-now).",
+        f"{layout['amazonNow']} pages offered only through Amazon Now (not sold, reason amazon-now); "
+        f"list of all the offers read for {layout.get('listRead', 0)} pages without an ordinary featured offer, "
+        f"{layout.get('fromList', 0)} of them sellable from it.",
         f"{errors} Shopify errors. Report: {path}"]
     if stopped:
         lines.insert(0, f"::warning::{stopped}")

@@ -82,7 +82,7 @@ def parse_price(block, via=None):
         if w:
             return float(w.group(1).replace(",", "") + "." + (f.group(1) if f else "0"))
     for anchor in ('id="corePriceDisplay_desktop_feature_div"', 'id="corePrice_feature_div"',
-                   'id="corePrice_desktop"', 'id="apex_desktop"'):
+                   'id="corePrice_desktop"', 'id="apex_desktop"', 'id="aod-offer-price"'):
         i = block.find(anchor)
         if i < 0:
             continue
@@ -355,7 +355,7 @@ def parse_offer_list(html, today, asin=None):
     at all = 1)."""
     if 'id="aod-total-offer-count"' not in html and 'id="aod-offer"' not in html:
         return None
-    if asin and f"asin={asin}" not in html:
+    if asin and asin not in html:
         return None
     offers = []
     for block in LIST_OFFER_RE.split(html)[1:]:
