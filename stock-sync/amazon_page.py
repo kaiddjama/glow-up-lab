@@ -326,7 +326,62 @@ def parse_offer(seg, today):
             # every promise as the page words it ("free: Saturday, 14 November | fastest: Tomorrow, 12 November"), for the
             # reports and the order alerts: Hoodo can compare with what her account shows
             "promises": " | ".join(f"{o['kind']}: {o['text']}" for o in promises)[:160],
-            "via": via, "blind": blind, "doubt": doubt, "amazonNow": bool(now and not cart)}
+            "via": via, "blind": blind, "doubt": doubt, "amazonNow": bool(now and not cart),
+            # no featured offer ("See All Buying Options"): other sellers may still offer the item, in the list of all
+            # the offers (parse_offer_list)
+            "noFeatured": bool("buybox-see-all-buying-choices" in seg and not cart)}
+
+
+LIST_OFFER_RE = re.compile(r'(?=<div[^>]*\sid="aod-offer")')
+
+
+def _list_line(block, name):
+    """(label, value) of one line of an offer in the list of all the offers: ("Fulfilled by", "Amazon.ae"),
+    ("Ships from", "Amazon UK"), ("Sold by", "Varmacy AE")."""
+    i = block.find(f'id="{name}"')
+    m = re.search(r'<span[^>]*a-color-tertiary[^>]*>(.*?)</span>(.*?)(?:<div[^>]*\sid="|$)', block[i:i + 3000], re.S) \
+        if i >= 0 else None
+    return (clean(m.group(1)), clean(m.group(2))) if m else ("", "")
+
+
+def parse_offer_list(html, today, asin=None):
+    """The offers of the "all buying options" list of a product, the list a visitor opens with "See All Buying Options"
+    when the page has no featured offer. Same facts as parse_offer for each one. Returns None when the list cannot be
+    read (CAPTCHA, empty answer, list of another item): never to be taken as "nobody sells it".
+
+    What differs from a product page: an offer says "Fulfilled by Amazon.ae" (Amazon ships it), "Delivered by Amazon.ae"
+    (the seller hands the parcel over) or "Ships from X"; it has no "Only N left" line, so the highest quantity its
+    selector accepts is kept as the stock left (a selector that stops at 3 is treated like "Only 3 left"; no selector
+    at all = 1)."""
+    if 'id="aod-total-offer-count"' not in html and 'id="aod-offer"' not in html:
+        return None
+    if asin and f"asin={asin}" not in html:
+        return None
+    offers = []
+    for block in LIST_OFFER_RE.split(html)[1:]:
+        block = block[:SEGMENT_MAX]
+        i = block.find('id="aod-offer-heading"')
+        m = re.search(r">(.*?)</div>", block[i:i + 1500], re.S) if i >= 0 else None
+        condition = clean(m.group(1)) if m else ""
+        price = parse_price(block)
+        how, who = _list_line(block, "aod-offer-shipsFrom")
+        seller = _list_line(block, "aod-offer-soldBy")[1]
+        seller = re.split(r"\s+Seller rating\b|\s+\(\d", seller)[0].strip()
+        ships = bool(how.lower().startswith("fulfilled") and re.match(r"amazon(\.ae)?$", who.strip(), re.I)) or \
+            (how.lower().startswith("ships") and who.strip().lower() == "amazon.ae" and seller.lower() == "amazon.ae")
+        cart = 'name="submit.addToCart"' in block
+        qty = [int(x) for x in re.findall(r'id="aod-offer-qty-option-\d+-(\d+)"', block)]
+        promises = delivery_options(block)
+        days, text, fee = pick_delivery(promises, today, amazon=ships)
+        in_stock = price is not None and cart and condition.lower() == "new"
+        offers.append({"aed": price, "inStock": bool(in_stock), "availability": condition[:80], "seller": seller[:100],
+                       "amazonShips": bool(ships), "stockLeft": (max(qty) if qty else 1) if in_stock else None,
+                       "maxQty": max(qty) if qty else None, "deliveryText": text, "sourceDays": days,
+                       "storeDays": None if days is None else days + EXTRA_DAYS, "deliveryFee": fee,
+                       "promises": " | ".join(f"{o['kind']}: {o['text']}" for o in promises)[:160],
+                       "via": [], "blind": [], "doubt": None, "amazonNow": False, "noFeatured": False,
+                       "shipping": f"{how} {who}".strip()[:60]})
+    return offers
 
 
 def page_asin(html):
