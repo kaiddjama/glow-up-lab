@@ -39,7 +39,9 @@ STAGED_M = """mutation($i:[StagedUploadInput!]!){ stagedUploadsCreate(input:$i){
 
 def html(p):
     items = "".join(f"<li>{x}</li>" for x in p["points"])
-    return f"<p>{p['intro']}</p><ul>{items}</ul>"
+    note = p.get("glue_note")  # faux cils: red line "Colle incluse" / "Colle non incluse" / "Sans colle" (rule of Hoodo, 2 Dec)
+    red = f'<p style="color:#d0021b;font-weight:700;font-size:1.05em;margin:0 0 12px">{note}</p>' if note else ""
+    return f"{red}<p>{p['intro']}</p><ul>{items}</ul>"
 
 
 def white_square(raw):
