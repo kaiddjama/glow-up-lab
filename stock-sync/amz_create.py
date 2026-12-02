@@ -109,6 +109,7 @@ def variant_input(p, v, now, bulk=False):
         "metafields": [{"namespace": "internal", "key": "cost_aed", "type": "number_decimal", "value": f"{v['aed']:.2f}"}]}
     if bulk:
         out["inventoryItem"]["sku"] = out.pop("sku")
+        out["inventoryPolicy"] = "DENY"  # variant added to a live product: not sellable until the targeted check has read it
     return out
 
 

@@ -1,235 +1,106 @@
 [
  {
-  "handle": "kiss-faux-cils-multipack-paires",
+  "handle": "kiss-faux-cils-multipack-paires-sequin",
+  "extend": "kiss-faux-cils-multipack-paires",
   "title": "KISS faux cils multipack, 4 à 5 paires",
   "vendor": "KISS",
   "rayon": "rayon:maquillage-mascaras",
   "sub": "sub:mk-yeux",
   "weight_g": 70,
   "option": "Modèle",
-  "intro": "Un multipack de plusieurs paires de faux cils KISS légers et confortables, à l'effet naturel, réutilisables. Le meilleur rapport qualité-prix pour avoir des cils prêts pour plusieurs occasions.",
-  "points": [
-   "4 à 5 paires par boîte selon le modèle",
-   "Bande fine et souple, réutilisables",
-   "Colle vendue séparément (voir nos colles pour faux cils)"
-  ],
-  "seo_desc": "Un multipack de faux cils KISS légers et réutilisables, à l'effet naturel, pour plusieurs paires au meilleur prix. Disponible chez Aimé Essentials à Djibouti.",
+  "intro": "",
+  "points": [],
+  "seo_desc": "",
   "variants": [
    {
-    "asin": "B08R6NKW6Z",
-    "label": "Looks So Natural Sultry, 5 paires",
-    "aed": 43.02,
-    "img": "https://m.media-amazon.com/images/I/81paNxjl-8L._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B07PFFBKRK",
-    "label": "Lash Couture Faux Mink Jubilee, 4 paires",
-    "aed": 37.61,
-    "img": "https://m.media-amazon.com/images/I/71LTv8IhKFL._AC_SL1500_.jpg"
+    "asin": "B08R6LV7JJ",
+    "label": "Lash Couture Faux Mink Sequin, 4 paires",
+    "aed": 10.22,
+    "img": "https://m.media-amazon.com/images/I/81ZKDpCQm+L._AC_SL1500_.jpg"
    }
   ]
  },
  {
-  "handle": "kiss-impress-faux-cils-sans-colle",
-  "title": "KISS imPRESS faux cils à presser, sans colle",
-  "vendor": "KISS",
+  "handle": "salon-perfect-faux-cils-go-glam-multipack-5-paires",
+  "title": "Salon Perfect faux cils Go Glam, multipack 5 paires",
+  "vendor": "Salon Perfect",
   "rayon": "rayon:maquillage-mascaras",
   "sub": "sub:mk-yeux",
-  "weight_g": 50,
+  "weight_g": 60,
   "option": "Modèle",
-  "intro": "Des faux cils KISS imPRESS pré-collés : on les presse sous les cils naturels, sans colle ni applicateur compliqué. Faciles pour les débutantes, ils tiennent jusqu'à 24 heures.",
+  "intro": "Un multipack de 5 paires de faux cils ultra fins Salon Perfect, à l'effet glamour mais léger. Un petit prix pour avoir plusieurs paires prêtes à poser.",
   "points": [
-   "Sans colle : on presse et c'est fini",
-   "Se posent sous les cils naturels pour un effet discret",
-   "Adaptés aux débutantes"
+   "5 paires par boîte (1 paire offerte)",
+   "Bande ultra fine et légère",
+   "Colle vendue séparément"
   ],
-  "seo_desc": "Des faux cils KISS imPRESS à presser, sans colle, faciles à poser pour un effet naturel. Disponible chez Aimé Essentials à Djibouti.",
+  "seo_desc": "Un multipack de 5 paires de faux cils ultra fins Salon Perfect, à petit prix. Disponible chez Aimé Essentials à Djibouti.",
   "variants": [
    {
-    "asin": "B0G357HJDG",
-    "label": "Easy Tab Natural (sous-cils)",
-    "aed": 26.0,
-    "img": "https://m.media-amazon.com/images/I/71s6WHdIRKL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B0CVQZNPQS",
-    "label": "Edgy Wispy, 12 grappes",
-    "aed": 40.73,
-    "img": "https://m.media-amazon.com/images/I/71F4NWEMx8L._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B0C5B3WBQ1",
-    "label": "Voluminous, 20 grappes avec applicateur",
-    "aed": 51.2,
-    "img": "https://m.media-amazon.com/images/I/810fGqpj-WL._AC_SL1500_.jpg"
+    "asin": "B00FFJ111I",
+    "label": "Go Glam 105, 5 paires",
+    "aed": 11.3,
+    "img": "https://m.media-amazon.com/images/I/91m3CF+A+CL._AC_SL1500_.jpg"
    }
   ]
  },
  {
-  "handle": "eylure-faux-cils-naturels-colle-incluse",
-  "title": "Eylure faux cils naturels, colle incluse",
-  "vendor": "Eylure",
-  "rayon": "rayon:maquillage-mascaras",
-  "sub": "sub:mk-yeux",
-  "weight_g": 40,
-  "option": "Modèle",
-  "intro": "Des faux cils Eylure légers à l'effet naturel, pour agrandir le regard au quotidien. La colle est fournie dans la boîte et les cils se réutilisent plusieurs fois.",
-  "points": [
-   "Effet naturel et léger, pour tous les jours",
-   "Colle incluse dans la boîte",
-   "Réutilisables, compatibles avec les lentilles"
-  ],
-  "seo_desc": "Des faux cils Eylure à l'effet naturel, colle incluse, légers et réutilisables. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B00TQJYYIA",
-    "label": "Naturals 031",
-    "aed": 19.2,
-    "img": "https://m.media-amazon.com/images/I/711Ch5KdCwL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B09MQ5RP5C",
-    "label": "Naturals 022",
-    "aed": 22.45,
-    "img": "https://m.media-amazon.com/images/I/7137KEog7HL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B01N24IC4Y",
-    "label": "Naturals 003 (¾ de longueur)",
-    "aed": 23.2,
-    "img": "https://m.media-amazon.com/images/I/51UiN+2HjPL._AC_SL1000_.jpg"
-   },
-   {
-    "asin": "B098XCLZ3G",
-    "label": "Light Volume 102",
-    "aed": 23.2,
-    "img": "https://m.media-amazon.com/images/I/81m20ExIXjL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B00ML3FIVU",
-    "label": "Fluttery Light 117",
-    "aed": 28.57,
-    "img": "https://m.media-amazon.com/images/I/51O7pz8WKDL._AC_SL1000_.jpg"
-   }
-  ]
- },
- {
-  "handle": "eylure-faux-cils-volume-colle-incluse",
-  "title": "Eylure faux cils volume et glamour, colle incluse",
-  "vendor": "Eylure",
-  "rayon": "rayon:maquillage-mascaras",
-  "sub": "sub:mk-yeux",
-  "weight_g": 40,
-  "option": "Modèle",
-  "intro": "Des faux cils Eylure plus fournis pour un regard intense, des soirées ou des occasions. La colle est fournie dans la boîte et les cils se réutilisent plusieurs fois.",
-  "points": [
-   "Plus de volume et de courbe pour les occasions",
-   "Colle incluse dans la boîte",
-   "Réutilisables"
-  ],
-  "seo_desc": "Des faux cils Eylure volume et glamour, colle incluse, réutilisables. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B000ORWBB0",
-    "label": "Light Volume 107",
-    "aed": 32.8,
-    "img": "https://m.media-amazon.com/images/I/91QObmUVLAL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B08619ZFVV",
-    "label": "Fluttery Intense 179",
-    "aed": 28.18,
-    "img": "https://m.media-amazon.com/images/I/81G9hSsPDSL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B0B8NWGCB4",
-    "label": "Volume & Curl 112",
-    "aed": 21.84,
-    "img": "https://m.media-amazon.com/images/I/71ESjBGtY1L._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B0BH4NXNMR",
-    "label": "Volume & Curl 114",
-    "aed": 25.2,
-    "img": "https://m.media-amazon.com/images/I/71gX4beVvKL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B00V9VXEKW",
-    "label": "Dramatic 126",
-    "aed": 27.29,
-    "img": "https://m.media-amazon.com/images/I/71Z+0nRAjQL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B09D7LCJYQ",
-    "label": "Wild & Wispy Savage",
-    "aed": 21.6,
-    "img": "https://m.media-amazon.com/images/I/91Nji025zHL._AC_SL1500_.jpg"
-   }
-  ]
- },
- {
-  "handle": "kiss-colle-faux-cils",
-  "title": "KISS colle pour faux cils, 5 à 7 g",
-  "vendor": "KISS",
+  "handle": "faux-cils-petit-prix-une-paire",
+  "title": "Faux cils à petit prix, une paire (Ardell, KISS, Sara)",
+  "vendor": "Ardell",
   "rayon": "rayon:maquillage-mascaras",
   "sub": "sub:mk-yeux",
   "weight_g": 30,
   "option": "Modèle",
-  "intro": "La colle KISS pour poser et faire tenir vos faux cils en bande toute la journée. Applicateur à pinceau pour un trait fin et précis, adaptée aux peaux sensibles.",
+  "intro": "Des faux cils à l'unité à tout petit prix, de marques connues, pour essayer sans se ruiner. Une paire par boîte.",
   "points": [
-   "Tenue longue durée, résistante à l'eau",
-   "Sans latex, compatible avec les lentilles",
-   "Applicateur précis"
+   "Une paire par boîte",
+   "Du naturel au volume, selon le modèle",
+   "Colle vendue séparément (voir nos colles pour faux cils)"
   ],
-  "seo_desc": "La colle KISS pour faux cils, tenue longue durée et application précise. Disponible chez Aimé Essentials à Djibouti.",
+  "seo_desc": "Des faux cils à l'unité à petit prix, Ardell, KISS et Sara. Disponible chez Aimé Essentials à Djibouti.",
   "variants": [
    {
-    "asin": "B0859NY9LY",
-    "label": "Aloe transparente, 7 g",
-    "aed": 17.39,
-    "img": "https://m.media-amazon.com/images/I/91oppHiB1JL._SL1500_.jpg"
+    "asin": "B07JCC7VPH",
+    "label": "Ardell 3D Fauxmink 857",
+    "aed": 8.77,
+    "img": "https://m.media-amazon.com/images/I/51HSBC4hGfL._AC_SL1000_.jpg"
    },
    {
-    "asin": "B00RH8XUZK",
-    "label": "i-Envy forte tenue, transparente, 5 g",
-    "aed": 12.7,
-    "img": "https://m.media-amazon.com/images/I/71qEFsil24L._AC_SL1500_.jpg"
+    "asin": "B0857R6N13",
+    "label": "KISS Blowout Pageboy",
+    "aed": 14.99,
+    "img": "https://m.media-amazon.com/images/I/81pd1-h7SGS._AC_SL1500_.jpg"
    },
    {
-    "asin": "B00RH8W9KW",
-    "label": "i-Envy forte tenue, noire, 5 g",
-    "aed": 12.75,
-    "img": "https://m.media-amazon.com/images/I/81IYzlui7pL._AC_SL1500_.jpg"
+    "asin": "B0C626MB7G",
+    "label": "Sara 103 noir",
+    "aed": 16.0,
+    "img": "https://m.media-amazon.com/images/I/61ke6aQZbnL._AC_SL1500_.jpg"
    }
   ]
  },
  {
-  "handle": "cils-individuels-ardell-kiss",
-  "title": "Cils individuels en grappes Ardell et KISS",
-  "vendor": "Ardell",
+  "handle": "faux-cils-pack-14-paires-petit-prix",
+  "title": "Faux cils pack 14 paires, naturels et volume",
+  "vendor": "Sans marque",
   "rayon": "rayon:maquillage-mascaras",
   "sub": "sub:mk-yeux",
-  "weight_g": 40,
+  "weight_g": 60,
   "option": "Modèle",
-  "intro": "Des cils individuels en grappes à poser là où vous voulez, pour un regard plus fourni sur mesure, de l'effet naturel au plus intense. À utiliser avec une colle pour cils.",
+  "intro": "Un grand pack de 14 paires de faux cils effet vison, légers et naturels, pour changer de regard à chaque occasion. Le prix le plus bas par paire de la boutique.",
   "points": [
-   "Se posent par petites grappes, sur mesure",
-   "Longueurs courte, moyenne et longue",
-   "Colle vendue séparément"
+   "14 paires par pack, plusieurs longueurs",
+   "Effet naturel à léger volume, effet vison",
+   "Colle vendue séparément (voir nos colles pour faux cils)"
   ],
-  "seo_desc": "Des cils individuels en grappes Ardell et KISS, à poser sur mesure. Disponible chez Aimé Essentials à Djibouti.",
+  "seo_desc": "Un pack de 14 paires de faux cils effet vison, à très petit prix. Disponible chez Aimé Essentials à Djibouti.",
   "variants": [
    {
-    "asin": "B0017ZTV0W",
-    "label": "Ardell Duralash Individuals, noir, 56 grappes",
-    "aed": 24.5,
-    "img": "https://m.media-amazon.com/images/I/81q3+pRWm4L._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B07NNSBSN6",
-    "label": "KISS Lash Couture Venus, 60 grappes",
-    "aed": 38.81,
-    "img": "https://m.media-amazon.com/images/I/81JdO01ZViL._AC_SL1500_.jpg"
+    "asin": "B0GMWVF3SC",
+    "label": "Pack 14 paires, chat naturel",
+    "aed": 9.9,
+    "img": "https://m.media-amazon.com/images/I/81193wY3z0L._AC_SL1500_.jpg"
    }
   ]
  }
