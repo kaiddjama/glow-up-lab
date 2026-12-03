@@ -193,6 +193,10 @@ def token():
     return os.environ["SHOPIFY_TOKEN"]
 
 
+BUSY_CODE = "TOO_MANY_PARALLEL_REQUESTS_FOR_THIS_PRODUCT"
+BUSY_TRIES = 8  # about a minute and a half in all
+
+
 def gql(query, variables):
     for attempt in range(1, 31):
         req = urllib.request.Request(
@@ -212,6 +216,14 @@ def gql(query, variables):
         throttled = any((e.get("extensions") or {}).get("code") == "THROTTLED" for e in res.get("errors") or [])
         if throttled and attempt < 30:  # 16 shards share the store's query budget: wait for it to refill (a shard died on 2 Nov after 10 tries)
             time.sleep(min(60, 5 * attempt) + random.uniform(0, 5))
+            continue
+        # Since 3 Dec: "This product is currently being modified" = another reader (or the shop's owner) is writing to the
+        # same product at this very second: the 16 readers finish together and a product's variants are spread over
+        # several of them. Seven readers died on it on 2 Dec (alert #99). It is over a few seconds later: wait, try again.
+        busy = any((e.get("extensions") or {}).get("code") == BUSY_CODE for e in res.get("errors") or [])
+        if busy and attempt <= BUSY_TRIES:
+            print(f"Shopify: product being modified by another writer, try {attempt} of {BUSY_TRIES}", flush=True)
+            time.sleep(min(30, 2 * attempt) + random.uniform(0, 3))
             continue
         if res.get("errors"):
             raise RuntimeError(res["errors"])
@@ -998,7 +1010,10 @@ def main():
     errors, failed = 0, set()
     if not dry:
         for pid, ups in by_product.items():
-            res = gql(PRICES_M, {"p": pid, "v": one_per_variant(ups)})["productVariantsBulkUpdate"]["userErrors"]
+            try:
+                res = gql(PRICES_M, {"p": pid, "v": one_per_variant(ups)})["productVariantsBulkUpdate"]["userErrors"]
+            except RuntimeError as e:  # Shopify refused this one product: the others must still be written (alert #99)
+                res = [str(e)[:300]]
             if res:  # nothing of this product was written: it must not be stamped "verified"
                 failed.add(pid)
                 errors += len(res)

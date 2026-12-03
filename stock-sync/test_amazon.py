@@ -628,6 +628,26 @@ def test_token_tries_again():
             raise AssertionError("no token and no error")
         except urllib.error.HTTPError as e:
             assert e.code == 502 and len(waits) == 8, waits  # 6 tries, then the real alert
+        # A product that another reader is writing to at the same second (alert #99, 2 Dec: seven readers died on it):
+        # the call waits and tries again; another error still fails at once; a product that stays busy ends in an error.
+        os.environ["SHOPIFY_TOKEN"] = "tok"
+        busy = {"errors": [{"message": "This product is currently being modified. Please try again later.",
+                            "extensions": {"code": "TOO_MANY_PARALLEL_REQUESTS_FOR_THIS_PRODUCT"}}]}
+        del waits[:]
+        s.urllib.request.urlopen = opener([busy, busy, {"data": {"ok": 1}}])
+        assert s.gql("mutation{x}", {}) == {"ok": 1} and len(waits) == 2, waits
+        s.urllib.request.urlopen = opener([{"errors": [{"message": "Access denied"}]}, {"data": {"never": 1}}])
+        try:
+            s.gql("mutation{x}", {})
+            raise AssertionError("an error that is not about a busy product was tried again")
+        except RuntimeError as e:
+            assert "Access denied" in str(e) and len(waits) == 2
+        s.urllib.request.urlopen = opener([busy] * (s.BUSY_TRIES + 1))
+        try:
+            s.gql("mutation{x}", {})
+            raise AssertionError("a product busy for good gave no error")
+        except RuntimeError as e:
+            assert s.BUSY_CODE in str(e) and len(waits) == 2 + s.BUSY_TRIES, waits
     finally:
         s.urllib.request.urlopen, s.time.sleep = real_open, real_sleep
         for k, v in keep.items():
