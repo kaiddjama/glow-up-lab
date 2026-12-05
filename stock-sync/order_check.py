@@ -287,6 +287,9 @@ def main():
                     if (it.get("variant") or {}).get("product", {}).get("isGiftCard"):
                         continue  # gift card: nothing to buy
                     label = f"{it['title']}" + (f" ({it['variantTitle']})" if it.get("variantTitle") else "")
+                    if s.is_manual(((it.get("variant") or {}).get("product")) or {}):
+                        notes.append(("source-manuelle", f"{label} : source manuelle (Talabat), à commander à la main"))
+                        continue  # no Amazon.ae page to check
                     if not it.get("variant"):
                         bad.append((it, label, "article sans fiche dans la boutique (supprimée ?), impossible à vérifier", False))
                         continue

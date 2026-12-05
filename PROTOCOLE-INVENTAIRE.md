@@ -211,3 +211,7 @@ Objectif fixé par Hoodo le 15 nov : le contrôle des stocks et des prix doit fa
 **Ce que cela ne couvre pas.** Le prix Amazon.ae peut encore monter entre la commande et l'achat : acheter le jour même reste la meilleure protection, et l'alerte amazon-prix dit quand c'est urgent. Les remises (code de bienvenue) sont décidées par Hoodo, en dehors de ce protocole.
 
 **Revenir en arrière.** PRICE_DROP_HOURS=0 dans stock-sync.yml rend la règle du 10 nov (baisse appliquée tout de suite, au-delà de 40 % après une seconde lecture).
+
+## Produit sourcé à la main (tag `source-manuelle`, 5 déc.)
+
+Exception décidée par Hoodo : un produit qui n'est pas vendu sur Amazon.ae (Propecia 1 mg, commandé par Hoodo elle-même sur Talabat). Le tag `source-manuelle` le met hors de portée des robots : pas de lecture Amazon.ae, jamais masqué par `park_soldout.py`, hors de l'audit d'inventaire, de la couverture et du garde « sans ASIN ». `order_check.py` ajoute seulement une note sur les commandes qui le contiennent (« à commander à la main »). Prix, stock et retrait de la fiche : à la main dans Shopify.
