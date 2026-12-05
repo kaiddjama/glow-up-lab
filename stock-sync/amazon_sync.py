@@ -126,6 +126,14 @@ OUT_TAG = "epuise-auto"  # draft + this tag = every variant Épuisé, hidden by 
 # Product tag "bloque" = no variant of this product is sold, whatever Amazon.ae says; "bloque:B0XXXXXXXX" = that variant only.
 # Added and removed by hand in Shopify (no code change needed). seller-hold.json is the same list kept in the repository.
 BLOCK_TAG = "bloque"
+MANUAL_TAG = "source-manuelle"  # product sourced by hand by Hoodo (exception of 5 Dec: Propecia, Talabat): no Amazon.ae page, never read, hidden or flagged by the robots
+
+
+def is_manual(p):
+    """True for a product carrying MANUAL_TAG (case-insensitive): the stock robots leave it alone, like a gift card."""
+    return MANUAL_TAG in {str(t).lower() for t in (p.get("tags") or [])}
+
+
 SECOND_SOURCE_TAG = "source-2"  # product with a variant sold from its second source (supplier.fallback), see fallback_sync.py
 HOLD_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "seller-hold.json")
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
