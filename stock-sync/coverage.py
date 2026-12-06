@@ -40,7 +40,7 @@ MAX_UNMAPPED = 150  # more variants without an ASIN than this at once = a data p
 
 Q = """query($after:String){ products(first:50, after:$after, query:"status:active"){
   pageInfo{hasNextPage endCursor}
-  nodes{ id handle isGiftCard variantsCount{ count }
+  nodes{ id handle isGiftCard tags variantsCount{ count }
     ref: metafield(namespace:"internal", key:"supplier_ref"){value}
     spreadr: metafield(namespace:"global", key:"spreadr-asin"){value}
     variants(first:100){ nodes{ id title sku inventoryPolicy
@@ -55,7 +55,7 @@ def on_sale(kind="amazon", now=None):
     while True:
         data = s.gql(Q, {"after": after})["products"]
         for p in data["nodes"]:
-            if p.get("isGiftCard"):  # gift card: no Amazon.ae page to verify
+            if p.get("isGiftCard") or s.is_manual(p):  # gift card / hand-sourced product (source-manuelle): no Amazon.ae page to verify
                 continue
             variants = p["variants"]["nodes"]
             total = ((p.get("variantsCount") or {}).get("count")) or len(variants)

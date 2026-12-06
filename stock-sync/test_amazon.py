@@ -790,6 +790,10 @@ def test_extended_days():
     assert 4 > s.STANDARD_DAYS  # a tagged variant at 4 days is labelled "3-10" (delivery_range)
 
 
+def test_manual_source():
+    assert s.is_manual({"tags": ["homme", "Source-Manuelle"]}) and not s.is_manual({"tags": ["homme"]}) and not s.is_manual({})
+
+
 if __name__ == "__main__":
     for name, fn in sorted(globals().items()):
         if name.startswith("test_") and callable(fn):

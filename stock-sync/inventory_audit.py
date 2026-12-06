@@ -45,7 +45,7 @@ def load():
     out, after = [], None
     while True:
         data = s.gql(Q, {"after": after, "pub": PUBLICATION})["products"]
-        out += data["nodes"]
+        out += [p for p in data["nodes"] if not s.is_manual(p)]  # hand-sourced products (source-manuelle) are outside the audit
         if not data["pageInfo"]["hasNextPage"]:
             return out
         after = data["pageInfo"]["endCursor"]

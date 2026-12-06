@@ -36,7 +36,7 @@ def load(search):
     out, after = [], None
     while True:
         data = s.gql(Q, {"after": after, "q": search, "pub": PUBLICATION})["products"]
-        out += [p for p in data["nodes"] if not p.get("isGiftCard")]  # gift cards have no Amazon.ae page: never hidden by this script
+        out += [p for p in data["nodes"] if not p.get("isGiftCard") and not s.is_manual(p)]  # gift cards and hand-sourced products (tag source-manuelle) have no Amazon.ae page: never hidden by this script
         if not data["pageInfo"]["hasNextPage"]:
             return out
         after = data["pageInfo"]["endCursor"]

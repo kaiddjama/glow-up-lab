@@ -20,7 +20,7 @@ MAX_FLIPS = 150  # more than this at once = something is off with the data: repo
 
 Q = """query($after:String){ products(first:50, after:$after, query:"status:active"){
   pageInfo{hasNextPage endCursor}
-  nodes{ id handle isGiftCard
+  nodes{ id handle isGiftCard tags
     ref: metafield(namespace:"internal", key:"supplier_ref"){value}
     spreadr: metafield(namespace:"global", key:"spreadr-asin"){value}
     variants(first:100){ nodes{ id title sku inventoryPolicy } } } } }"""
@@ -34,7 +34,7 @@ def main():
     while True:
         data = s.gql(Q, {"after": after})["products"]
         for p in data["nodes"]:
-            if p.get("isGiftCard"):  # gift card: no ASIN by design
+            if p.get("isGiftCard") or s.is_manual(p):  # gift card / hand-sourced product (source-manuelle): no ASIN by design
                 continue
             variants = p["variants"]["nodes"]
             product_asin = None
