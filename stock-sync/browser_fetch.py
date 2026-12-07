@@ -124,7 +124,19 @@ class BrowserReader:
         if self.location_ok():
             return
         p.click(LOCATION_LINK)
-        p.wait_for_selector("#GLUXCityWithDistrictCityInput", state="visible", timeout=10000)
+        try:
+            p.wait_for_selector("#GLUXCityWithDistrictCityInput", state="visible", timeout=10000)
+        except Exception:
+            import pathlib
+            out = pathlib.Path("out"); out.mkdir(exist_ok=True)
+            n = len(list(out.glob("diag-*.png")))
+            p.screenshot(path=str(out / f"diag-{n}.png"), full_page=False)
+            (out / f"diag-{n}.html").write_text(p.content())
+            print("DIAG title:", p.title(), "| url:", p.url, "| location:", self.location_text())
+            print("DIAG GLUX:", p.evaluate("() => [...document.querySelectorAll('[id^=GLUX]')].map(e => e.id + (e.offsetParent ? '' : '(h)'))"))
+            print("DIAG popover:", re.sub(r"\s+", " ", p.evaluate("() => { const d = document.querySelector('.a-popover'); return d ? d.innerText : 'none'; }"))[:600])
+            print("DIAG body:", re.sub(r"\s+", " ", p.inner_text("body"))[:400])
+            raise
         self._fill_city_and_district()
         p.wait_for_timeout(2500)
         for sel in ("#GLUXConfirmClose", "input#GLUXConfirmClose", "button:has-text('Continue')"):  # success dialog
