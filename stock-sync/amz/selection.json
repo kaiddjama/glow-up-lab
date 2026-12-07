@@ -2858,5 +2858,109 @@
     "img": "https://m.media-amazon.com/images/I/511jFJJ41YL._AC_SL1500_.jpg"
    }
   ]
+ },
+ {
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-bienetre",
+  "option": "Title",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "rayon:complements-vitamines",
+   "sub:cp-bienetre",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "handle": "now-foods-maca-500-mg-100-capsules-vegetales",
+  "title": "NOW Foods maca 500 mg, 100 capsules végétales",
+  "vendor": "NOW Foods",
+  "weight_g": 150,
+  "intro": "La maca NOW Foods en capsules végétales : une racine des Andes péruviennes traditionnellement utilisée pour soutenir l'énergie, l'endurance et l'équilibre hormonal, pour elle comme pour lui. À prendre à raison de 1 capsule, 1 à 3 fois par jour.",
+  "points": [
+   "500 mg de racine de maca (Lepidium meyenii) par capsule",
+   "Capsule végétale (hypromellose), sans gélatine animale",
+   "100 capsules, 1 à 3 par jour"
+  ],
+  "seo_desc": "Maca NOW Foods 500 mg, 100 capsules végétales : énergie, endurance et équilibre hormonal. Disponible chez Aimé Essentials à Djibouti.",
+  "seo_title": "NOW Foods maca 500 mg, 100 capsules végétales",
+  "variants": [
+   {
+    "asin": "B003G70U3G",
+    "label": "Default Title",
+    "aed": 42.99,
+    "img": "https://m.media-amazon.com/images/I/71SCmwHFlyL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-bienetre",
+  "option": "Title",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "rayon:complements-vitamines",
+   "sub:cp-bienetre",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "handle": "natures-way-maca-racine-525-mg-100-capsules-vegetales",
+  "title": "Nature's Way maca racine 525 mg, 100 capsules végétales",
+  "vendor": "Nature's Way",
+  "weight_g": 150,
+  "intro": "La maca Nature's Way, une racine péruvienne traditionnellement utilisée pour l'énergie, l'endurance et l'équilibre hormonal, pour les femmes comme pour les hommes. Capsules d'origine végétale, adaptées aux régimes végétaliens. À prendre à raison de 1 capsule, 3 fois par jour.",
+  "points": [
+   "525 mg de racine de maca par capsule",
+   "Capsule d'origine végétale (hypromellose), sans gélatine animale",
+   "Vérifié Non-GMO Project",
+   "100 capsules"
+  ],
+  "seo_desc": "Maca Nature's Way 525 mg, 100 capsules végétales : énergie, endurance et équilibre hormonal. Disponible chez Aimé Essentials à Djibouti.",
+  "seo_title": "Nature's Way maca racine 525 mg, 100 capsules",
+  "variants": [
+   {
+    "asin": "B0009DVHYG",
+    "label": "Default Title",
+    "aed": 59.89,
+    "img": "https://m.media-amazon.com/images/I/71UClqBLvbL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-bienetre",
+  "option": "Title",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "rayon:complements-vitamines",
+   "sub:cp-bienetre",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "handle": "organic-traditions-poudre-de-maca-bio-x-6-150-g",
+  "title": "Organic Traditions poudre de maca bio X-6, 150 g",
+  "vendor": "Organic Traditions",
+  "weight_g": 200,
+  "intro": "Une poudre de maca biologique qui réunit les trois racines péruviennes (noire, rouge et jaune), concentrée 6 pour 1. Traditionnellement utilisée pour soutenir l'énergie, l'endurance et l'équilibre hormonal. Au goût de noisette, elle se mélange facilement à un smoothie, un yaourt ou un porridge.",
+  "points": [
+   "Maca noire, rouge et jaune biologiques",
+   "Poudre concentrée 6:1, certifiée bio USDA",
+   "Racine seule, sans capsule ni gélatine",
+   "Sachet de 150 g"
+  ],
+  "seo_desc": "Poudre de maca bio Organic Traditions X-6, 150 g : énergie, endurance et équilibre hormonal. Disponible chez Aimé Essentials à Djibouti.",
+  "seo_title": "Organic Traditions poudre de maca bio X-6, 150 g",
+  "variants": [
+   {
+    "asin": "B00AVIV05K",
+    "label": "Default Title",
+    "aed": 17.99,
+    "img": "https://m.media-amazon.com/images/I/71teuBKFUKL._AC_SL1500_.jpg"
+   }
+  ]
  }
 ]
