@@ -25,7 +25,8 @@ TERMS = [x.strip() for x in os.environ["TERMS"].split(",")] if os.environ.get("T
 PAGES = (1,) if os.environ.get("BRAND_KEYS") == "kb" else (1, 2, 3)
 JS = """() => [...document.querySelectorAll('div[data-component-type="s-search-result"]')].map(d => ({
   asin: d.getAttribute('data-asin'),
-  title: (d.querySelector('h2') || {}).innerText || '',
+  title: ((d.querySelector('h2') || {}).getAttribute && d.querySelector('h2').getAttribute('aria-label')) || (d.querySelector('h2') || {}).innerText || '',
+  text: d.innerText.replace(/\\s+/g, ' ').slice(0, 260),
   price: ((d.querySelector('.a-price .a-offscreen') || {}).textContent || ''),
   sponsored: /Sponsored/i.test(d.innerText.slice(0, 200)),
   more: (d.innerText.match(/\\+\\s*\\d+\\s*(colou?rs?|sizes?|options?)/i) || [''])[0]
