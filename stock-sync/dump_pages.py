@@ -45,7 +45,12 @@ def summary(asin, html):
 os.makedirs(sys.argv[1], exist_ok=True)
 a.start_browser()
 for asin in sys.argv[2:]:
-    html = a.fetch(asin)
+    try:
+        html = a.fetch(asin)
+    except Exception as e:  # a page that times out must not stop the dump
+        print("SUMMARY " + json.dumps({"asin": asin, "fetch_error": str(e)[:100]}), flush=True)
+        time.sleep(10)
+        continue
     with gzip.open(os.path.join(sys.argv[1], f"{asin}.html.gz"), "wt", encoding="utf-8") as f:
         f.write(html)
     print(asin, len(html), flush=True)
