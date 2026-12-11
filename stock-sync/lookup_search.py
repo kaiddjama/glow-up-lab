@@ -31,7 +31,8 @@ for asin in os.environ.get("ASINS", "").split():
           "twister": re.findall(r'"variationValues"\s*:\s*(\{.*?\})', html, re.S)[:1]}, ensure_ascii=False), flush=True)
     try:
         pg = a.read_page(asin)
-        print("READ", asin, json.dumps({k: pg.get(k) for k in ("title", "price", "available", "seller", "days", "eta", "error", "variation")}, ensure_ascii=False, default=str), flush=True)
+        print("READ", asin, json.dumps({k: v for k, v in pg.items() if k not in ("html", "listOffers")}, ensure_ascii=False, default=str)[:2500], flush=True)
+        print("IMG", asin, json.dumps(list(dict.fromkeys(re.findall(r'"hiRes":"(https[^"]+)"', html)))[:8]), flush=True)
     except Exception as e:  # noqa: BLE001
         print("READERR", asin, e, flush=True)
     time.sleep(6)
