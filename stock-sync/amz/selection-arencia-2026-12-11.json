@@ -1,0 +1,428 @@
+[
+ {
+  "handle": "arencia-holy-hyssop-masque-tissu-eclat-5-masques",
+  "title": "Arencia Holy Hyssop masque tissu éclat, 5 masques",
+  "vendor": "Arencia",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:eclat",
+   "eclat",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-masques",
+   "sub:kb-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-masques",
+  "sub": "sub:kb-masques",
+  "weight_g": 150,
+  "option": "Title",
+  "intro": "Un masque en tissu gorgé d'essence, à la niacinamide et aux vitamines A, C et E, pour redonner de l'éclat et du confort à une peau terne. Posez-le 15 à 20 minutes sur une peau propre, retirez-le puis massez le surplus.",
+  "points": [
+   "Niacinamide et complexe vitamines A, C, E",
+   "Peau plus lumineuse et hydratée",
+   "Boîte de 5 masques individuels"
+  ],
+  "seo_desc": "Un masque en tissu gorgé d'essence, à la niacinamide et aux vitamines A, C et E, pour redonner de l'éclat et du confort à une peau terne. Posez-le 15 à 20 minutes sur une peau propre, retirez-le puis massez le surplus. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DBPQHTSR",
+    "label": "Default Title",
+    "aed": 35.6,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0DBPQHTSR.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "arencia-green-tea-lha-rice-cake-nettoyant-pores-150-g",
+  "title": "Arencia Rice Cake nettoyant thé vert et LHA pour pores, 150 g",
+  "vendor": "Arencia",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "acne",
+   "concern:acne",
+   "pores",
+   "nouveau",
+   "rayon:k-beaute-nettoyants",
+   "sub:kb-nettoyants",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-nettoyants",
+  "sub": "sub:kb-nettoyants",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Un nettoyant visage au thé vert et à l'acide LHA, qui exfolie en douceur et désobstrue les pores sans dessécher. Idéal pour les peaux mixtes à grasses sujettes aux points noirs et aux imperfections ; massez sur peau humide, puis rincez.",
+  "points": [
+   "Thé vert et LHA/BHA pour déboucher les pores",
+   "Exfoliation douce, usage quotidien",
+   "Évitez le contour des yeux"
+  ],
+  "seo_desc": "Un nettoyant visage au thé vert et à l'acide LHA, qui exfolie en douceur et désobstrue les pores sans dessécher. Idéal pour les peaux mixtes à grasses sujettes aux points noirs et aux imperfections ; massez sur peau humide, puis rincez. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DXD5CTY4",
+    "label": "Default Title",
+    "aed": 58.04,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0DXD5CTY4.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "arencia-red-collagen-jello-masque-hydrogel-4-masques",
+  "title": "Arencia Red Collagen Jello masque hydrogel rebondissant, 4 masques",
+  "vendor": "Arencia",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:eclat",
+   "eclat",
+   "nouveau",
+   "rayon:k-beaute-masques",
+   "sub:kb-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-masques",
+  "sub": "sub:kb-masques",
+  "weight_g": 150,
+  "option": "Title",
+  "intro": "Un masque hydrogel au collagène rouge, aux 5 peptides et à 2 % de niacinamide, qui repulpe et hydrate la peau. Sa texture gelée adhère au visage ; laissez poser 20 à 30 minutes, puis massez le surplus.",
+  "points": [
+   "Collagène, 5 peptides et niacinamide 2 %",
+   "Effet peau repulpée et éclatante",
+   "Boîte de 4 masques hydrogel"
+  ],
+  "seo_desc": "Un masque hydrogel au collagène rouge, aux 5 peptides et à 2 % de niacinamide, qui repulpe et hydrate la peau. Sa texture gelée adhère au visage ; laissez poser 20 à 30 minutes, puis massez le surplus. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FJM67Z96",
+    "label": "Default Title",
+    "aed": 42.99,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0FJM67Z96.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "arencia-blue-collagen-cryo-jello-masque-pdrn-4-masques",
+  "title": "Arencia Blue Collagen Cryo Jello masque hydrogel rafraîchissant, 4 masques",
+  "vendor": "Arencia",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-masques",
+   "sub:kb-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-masques",
+  "sub": "sub:kb-masques",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Un masque hydrogel au PDRN, au collagène et à l'eau glaciaire, à l'effet frais qui apaise et hydrate. Très agréable après le soleil ou sur une peau qui tire ; laissez poser 20 à 30 minutes.",
+  "points": [
+   "PDRN, collagène et eau glaciaire",
+   "Sensation de fraîcheur, peau apaisée et souple",
+   "Boîte de 4 masques hydrogel de 35 g"
+  ],
+  "seo_desc": "Un masque hydrogel au PDRN, au collagène et à l'eau glaciaire, à l'effet frais qui apaise et hydrate. Très agréable après le soleil ou sur une peau qui tire ; laissez poser 20 à 30 minutes. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GT1SPYRT",
+    "label": "Default Title",
+    "aed": 45.49,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0GT1SPYRT.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "arencia-vitamin-c-booster-shot-masque-tissu-5-masques",
+  "title": "Arencia Vitamin C Booster Shot masque tissu éclat, 5 masques",
+  "vendor": "Arencia",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:eclat",
+   "eclat",
+   "concern:taches",
+   "taches",
+   "nouveau",
+   "rayon:k-beaute-masques",
+   "sub:kb-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-masques",
+  "sub": "sub:kb-masques",
+  "weight_g": 150,
+  "option": "Title",
+  "intro": "Un masque en tissu à la vitamine C et au glutathion, pensé pour unifier le teint et illuminer les peaux ternes ou marquées de taches. Appliquez-le 15 à 20 minutes sur peau propre ; en journée, pensez à la crème solaire.",
+  "points": [
+   "Vitamine C (5 %) et glutathion",
+   "Aide à unifier le teint et à lisser le grain de peau",
+   "Boîte de 5 masques individuels"
+  ],
+  "seo_desc": "Un masque en tissu à la vitamine C et au glutathion, pensé pour unifier le teint et illuminer les peaux ternes ou marquées de taches. Appliquez-le 15 à 20 minutes sur peau propre ; en journée, pensez à la crème solaire. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GXHJHNX5",
+    "label": "Default Title",
+    "aed": 46.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0GXHJHNX5.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "arencia-vita-collagen-radiance-jello-masque-hydrogel-4-masques",
+  "title": "Arencia Vita Collagen Radiance Jello masque hydrogel éclat, 4 masques",
+  "vendor": "Arencia",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:eclat",
+   "eclat",
+   "concern:taches",
+   "taches",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-masques",
+   "sub:kb-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-masques",
+  "sub": "sub:kb-masques",
+  "weight_g": 170,
+  "option": "Title",
+  "intro": "Un masque hydrogel à la vitamine C et au glutathion qui donne un coup d'éclat et de fraîcheur aux peaux ternes. Laissez-le poser 20 à 30 minutes sur peau propre, puis massez le surplus.",
+  "points": [
+   "Vitamine C et glutathion",
+   "Éclat et hydratation, effet frais",
+   "Boîte de 4 masques hydrogel"
+  ],
+  "seo_desc": "Un masque hydrogel à la vitamine C et au glutathion qui donne un coup d'éclat et de fraîcheur aux peaux ternes. Laissez-le poser 20 à 30 minutes sur peau propre, puis massez le surplus. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GXJPMMMN",
+    "label": "Default Title",
+    "aed": 51.08,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0GXJPMMMN.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "arencia-rice-lha-pore-control-rice-cake-nettoyant-150-ml",
+  "title": "Arencia Rice Cake nettoyant riz et LHA contrôle des pores, 150 ml",
+  "vendor": "Arencia",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "acne",
+   "concern:acne",
+   "pores",
+   "nouveau",
+   "rayon:k-beaute-nettoyants",
+   "sub:kb-nettoyants",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-nettoyants",
+  "sub": "sub:kb-nettoyants",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Un nettoyant visage au riz et à l'acide salicylique (BHA/LHA), qui nettoie en profondeur et affine le grain de peau. Convient à tous les types de peau ; massez sur peau humide puis rincez.",
+  "points": [
+   "Riz, LHA et BHA pour dégager les pores",
+   "Exfolie en douceur",
+   "Se rince facilement, sans effet qui tire"
+  ],
+  "seo_desc": "Un nettoyant visage au riz et à l'acide salicylique (BHA/LHA), qui nettoie en profondeur et affine le grain de peau. Convient à tous les types de peau ; massez sur peau humide puis rincez. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0F7X5Z6P4",
+    "label": "Default Title",
+    "aed": 75.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0F7X5Z6P4.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "arencia-deep-water-surge-creme-apaisante-110-ml",
+  "title": "Arencia Deep Water Surge crème apaisante hydratante, 110 ml",
+  "vendor": "Arencia",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-cremes",
+   "sub:kb-cremes",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-cremes",
+  "sub": "sub:kb-cremes",
+  "weight_g": 260,
+  "option": "Title",
+  "intro": "Une crème gel fraîche à l'acide hyaluronique, au PDRN de centella et aux céramides, qui hydrate en profondeur et apaise la peau. Elle se porte matin et soir, sur toutes les peaux, même sensibles ou déshydratées par la chaleur.",
+  "points": [
+   "Acide hyaluronique, cica PDRN et céramides",
+   "Hydratation longue durée, fini frais",
+   "Grand pot de 110 ml"
+  ],
+  "seo_desc": "Une crème gel fraîche à l'acide hyaluronique, au PDRN de centella et aux céramides, qui hydrate en profondeur et apaise la peau. Elle se porte matin et soir, sur toutes les peaux, même sensibles ou déshydratées par la chaleur. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FLCHBZBH",
+    "label": "Default Title",
+    "aed": 51.99,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0FLCHBZBH.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "arencia-eraser-soothing-cream-creme-apaisante-50-ml",
+  "title": "Arencia Eraser Soothing Cream crème apaisante barrière, 50 ml",
+  "vendor": "Arencia",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:sensible",
+   "sensible",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-cremes",
+   "sub:kb-cremes",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-cremes",
+  "sub": "sub:kb-cremes",
+  "weight_g": 110,
+  "option": "Title",
+  "intro": "Une crème légère à la centella et aux céramides, qui calme les rougeurs et renforce la barrière de la peau fragilisée ou sensible. Elle hydrate sans laisser de film gras, matin et soir.",
+  "points": [
+   "Centella et céramides",
+   "Apaise les peaux sensibles ou irritées",
+   "Texture légère, non gras"
+  ],
+  "seo_desc": "Une crème légère à la centella et aux céramides, qui calme les rougeurs et renforce la barrière de la peau fragilisée ou sensible. Elle hydrate sans laisser de film gras, matin et soir. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GTB2GRX2",
+    "label": "Default Title",
+    "aed": 43.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0GTB2GRX2.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "arencia-vitamin-c-glutathione-booster-shot-essence-95-ml",
+  "title": "Arencia Vitamin C Glutathione Booster Shot essence éclat, 95 ml",
+  "vendor": "Arencia",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:eclat",
+   "eclat",
+   "concern:taches",
+   "taches",
+   "nouveau",
+   "rayon:k-beaute-toners",
+   "sub:kb-lotions",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-toners",
+  "sub": "sub:kb-lotions",
+  "weight_g": 180,
+  "option": "Title",
+  "intro": "Une essence à la vitamine C, au glutathion et à la niacinamide, qui illumine le teint et aide à atténuer l'aspect des taches brunes. Après le nettoyage, appliquez-la sur tout le visage, puis votre crème ; le jour, terminez toujours par une crème solaire.",
+  "points": [
+   "Vitamine C, glutathion et niacinamide",
+   "Teint plus lumineux et plus uniforme",
+   "Texture légère qui pénètre vite"
+  ],
+  "seo_desc": "Une essence à la vitamine C, au glutathion et à la niacinamide, qui illumine le teint et aide à atténuer l'aspect des taches brunes. Après le nettoyage, appliquez-la sur tout le visage, puis votre crème ; le jour, terminez toujours par une crème solaire. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GS46DRQY",
+    "label": "Default Title",
+    "aed": 61.93,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0GS46DRQY.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "arencia-rice-mochi-nettoyant-visage-120-g",
+  "title": "Arencia Rice Mochi nettoyant visage au riz, 120 g",
+  "vendor": "Arencia",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "acne",
+   "concern:acne",
+   "concern:hydratation",
+   "hydratation",
+   "pores",
+   "nouveau",
+   "rayon:k-beaute-nettoyants",
+   "sub:kb-nettoyants",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-nettoyants",
+  "sub": "sub:kb-nettoyants",
+  "weight_g": 260,
+  "option": "Parfum",
+  "intro": "Un nettoyant mochi au riz, à mi-chemin entre la mousse et le gommage doux, qui nettoie en profondeur tout en laissant la peau souple. Choisissez votre parfum : massez sur peau humide, puis rincez.",
+  "points": [
+   "Poudre et eau de riz, texture mochi",
+   "Nettoie et exfolie sans dessécher",
+   "Plusieurs parfums au choix"
+  ],
+  "seo_desc": "Un nettoyant mochi au riz, à mi-chemin entre la mousse et le gommage doux, qui nettoie en profondeur tout en laissant la peau souple. Choisissez votre parfum : massez sur peau humide, puis rincez. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0C1BM4YGX",
+    "label": "Églantine",
+    "aed": 50.03,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0C1BM4YGX.jpg"
+   },
+   {
+    "asin": "B0C1BMYK58",
+    "label": "Calendula",
+    "aed": 44.68,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0C1BMYK58.jpg"
+   },
+   {
+    "asin": "B0C1BN3QWG",
+    "label": "Hysope bleue",
+    "aed": 40.7,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0C1BN3QWG.jpg"
+   },
+   {
+    "asin": "B0DVBR1VT9",
+    "label": "Thé noir",
+    "aed": 62.9,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/8b6b3499a893df337b89eea65fe20ded6b3390ab/tmp-photos/B0DVBR1VT9.jpg"
+   }
+  ]
+ }
+]
