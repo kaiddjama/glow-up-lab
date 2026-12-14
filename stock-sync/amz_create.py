@@ -42,7 +42,7 @@ def html(p):
     return f"<p>{p['intro']}</p><ul>{items}</ul>"
 
 
-def white_square(raw, crop=None, wipe=None):
+def white_square(raw, crop=None, wipe=None, enlarge=False):
     """Main photo -> 1600 px square, pure white (#FFFFFF) background, product centred with a margin.
     crop = [left, top, right, bottom] in pixels of the source photo (to cut a texture smear or a packaging shadow);
     wipe = [[x0, y0, x1, y1], ...] in source pixels: light-grey pixels (> 200) of those boxes become white (texture smear);
@@ -57,7 +57,7 @@ def white_square(raw, crop=None, wipe=None):
                     pw[x, y] = (255, 255, 255)
     if crop:
         im = im.crop(tuple(crop))
-    if max(im.size) < 1000:
+    if max(im.size) < 1000 or enlarge:
         k = 1480 / max(im.size)
         im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 80, 2))
     im.thumbnail((1480, 1480), Image.LANCZOS)
@@ -106,7 +106,7 @@ def upload(data, name):
 
 def photo_file(p, v):
     raw = download(v["img"])
-    return {"originalSource": upload(white_square(raw, v.get("crop"), v.get("wipe")), f"{v['asin']}.jpg"), "alt": f"{p['title']} - {v['label']}",
+    return {"originalSource": upload(white_square(raw, v.get("crop"), v.get("wipe"), v.get("enlarge", False)), f"{v['asin']}.jpg"), "alt": f"{p['title']} - {v['label']}",
             "contentType": "IMAGE"}
 
 

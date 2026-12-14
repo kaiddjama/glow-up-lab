@@ -323,7 +323,8 @@
     "label": "200 ml",
     "aed": 103.0,
     "img": "https://m.media-amazon.com/images/I/51QTDdGugsL._AC_SL1500_.jpg",
-    "weight_g": 260
+    "weight_g": 260,
+    "enlarge": true
    }
   ]
  },
