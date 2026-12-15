@@ -138,8 +138,8 @@ def link_photos(p, pid, vs, sku_to_id, by_alt):
 
 
 def tags_of(p):
-    base = ["cat:maquillage", "concern:maquillage", "maquillage", "nouveau", p["rayon"], p["sub"], "stock:sur-commande",
-            "sur-commande", s.OUT_TAG]
+    base = p.get("base_tags") or ["cat:maquillage", "concern:maquillage", "maquillage"]  # non-makeup entries give their own
+    base = base + ["nouveau", p["rayon"], p["sub"], "stock:sur-commande", "sur-commande", s.OUT_TAG]
     return base + [t for t in p.get("tags", []) if t not in base]
 
 
@@ -259,7 +259,7 @@ def main():
             errors += 1
             continue
         inp = {
-            "title": p["title"], "handle": p["handle"], "vendor": p["vendor"], "productType": PRODUCT_TYPE, "status": "DRAFT",
+            "title": p["title"], "handle": p["handle"], "vendor": p["vendor"], "productType": p.get("product_type", PRODUCT_TYPE), "status": "DRAFT",
             "tags": tags_of(p), "descriptionHtml": html(p),
             "seo": {"title": p.get("seo_title") or p["title"][:60], "description": p["seo_desc"]},
             "productOptions": [{"name": p.get("option", "Teinte"), "values": [{"name": v["label"]} for v in p["variants"]]}],
