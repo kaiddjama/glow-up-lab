@@ -1,5 +1,71 @@
 [
  {
+  "handle": "olaplex-n4-curl-shampooing-hydratant-boucles-250-ml",
+  "title": "Olaplex N°4 Curl shampooing hydratant pour boucles 250 ml",
+  "vendor": "Olaplex",
+  "product_type": "Cheveux",
+  "tags_base": [
+   "cat:cheveux",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:cheveux-shampoings",
+   "rayon:cheveux-boucles",
+   "sub:ch-shampoings"
+  ],
+  "weight_g": 310,
+  "option": "Format",
+  "intro": "Un shampooing crème-gel hydratant pensé pour les cheveux bouclés, frisés et crépus. Il nettoie en douceur, renforce le cheveu et aide à mieux définir les boucles. Massez sur cheveux mouillés, rincez, puis poursuivez avec l'après-shampooing N°5 Curl.",
+  "points": [
+   "Pour cheveux bouclés, ondulés, frisés et crépus",
+   "Aide à hydrater, renforcer et définir les boucles",
+   "Flacon de 250 ml"
+  ],
+  "seo_desc": "Le shampooing Olaplex N°4 Curl hydrate, renforce et définit les boucles. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GTMLSNK4",
+    "label": "250 ml",
+    "aed": 68.0,
+    "weight_g": 310,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/claude/project-thread-j828a4/stock-sync/amz/photos/B0GTMLSNK4.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "olaplex-n5-curl-apres-shampooing-hydratant-boucles-250-ml",
+  "title": "Olaplex N°5 Curl après-shampooing hydratant pour boucles 250 ml",
+  "vendor": "Olaplex",
+  "product_type": "Cheveux",
+  "tags_base": [
+   "cat:cheveux",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:cheveux-apres-shampoings",
+   "rayon:cheveux-boucles",
+   "sub:ch-shampoings"
+  ],
+  "weight_g": 310,
+  "option": "Format",
+  "intro": "Un après-shampooing riche et onctueux qui hydrate, assouplit et facilite le démêlage des boucles, des cheveux frisés et crépus. Après le shampooing, appliquez sur les longueurs et les pointes, laissez poser puis rincez.",
+  "points": [
+   "Pour cheveux bouclés, ondulés, frisés et crépus",
+   "Aide à hydrater, assouplir et démêler",
+   "Flacon de 250 ml"
+  ],
+  "seo_desc": "L'après-shampooing Olaplex N°5 Curl hydrate et démêle les boucles et cheveux crépus. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GTMT74KZ",
+    "label": "250 ml",
+    "aed": 68.0,
+    "weight_g": 310,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/claude/project-thread-j828a4/stock-sync/amz/photos/B0GTMT74KZ.jpg"
+   }
+  ]
+ },
+ {
   "handle": "olaplex-lot-n4-n5-shampooing-apres-shampooing-2-x-250-ml",
   "title": "Olaplex Lot N°4 + N°5 shampooing et après-shampooing réparateurs 2 x 250 ml",
   "vendor": "Olaplex",
