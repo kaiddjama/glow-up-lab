@@ -16,11 +16,15 @@ BRAND_URGENCY = 100.0                    # pulls brands with many products left 
 TYPE_URGENCY = 40.0
 WIDE_BRAND_W = 5.0                       # same brand 7 to 12 places back: still a bit too close
 PAGE = 24                                # the storefront shows 24 products per page: a brand appears once per page 1
-POP_BONUS = 18.0                         # best-sellers come earlier, but never at the cost of a brand block
+POP_BONUS = 10.0                         # best-sellers come a little earlier, but never at the cost of a brand block
+POP_QUOTA_W = 22.0                       # best-sellers are spread over EVERY page: pulled forward when a page is behind
+POP_AHEAD_W = 12.0                       # ... and pushed back when the pages so far already hold more than their share
+NOISE_W = 8.0                            # variety between weekly rebuilds (the salt changes the near-ties)
+POP_NEAR_W = 6.0                         # two best-sellers side by side (insert): slightly penalised
 
 
-def _noise(key):
-    return int(hashlib.sha1(key.encode()).hexdigest()[:6], 16) / 0xFFFFFF  # 0..1, stable
+def _noise(key, salt=""):
+    return int(hashlib.sha1((salt + key).encode()).hexdigest()[:6], 16) / 0xFFFFFF  # 0..1, stable per salt
 
 
 def _back_penalty(p, order, scale_gap=None):
@@ -52,7 +56,9 @@ def _back_penalty(p, order, scale_gap=None):
     return pen
 
 
-def build(products):
+def build(products, salt=""):
+    """Full order. `salt` (e.g. the ISO week) changes the near-ties so that each weekly rebuild looks different
+    while staying brand-mixed and keeping best-sellers spread over every page."""
     left = sorted(products, key=lambda p: p["key"])
     order = []
     total = len(left)
@@ -60,10 +66,15 @@ def build(products):
     for p in left:
         brand_left[p["brand"]] = brand_left.get(p["brand"], 0) + 1
         type_left[p["type"]] = type_left.get(p["type"], 0) + 1
+    pop_share = sum(1 for p in left if p["pop"]) / max(total, 1)
+    pop_placed = 0
     while left:
         remaining = len(left)
         pos = total - remaining
         front = 1.0 - 0.7 * pos / max(total, 1)
+        # best-sellers owed so far if they were evenly spread, with a small head start on page 1
+        owed = pop_share * pos + (min(2.0, pop_share * PAGE * 0.4) if pos < PAGE else 0.0)
+        gap_pop = owed - pop_placed   # > 0: the pages so far are short of best-sellers
         best, best_score = None, None
         for p in left:
             gap = remaining / brand_left[p["brand"]]
@@ -71,11 +82,14 @@ def build(products):
                      + BRAND_URGENCY * brand_left[p["brand"]] / remaining
                      + TYPE_URGENCY * type_left[p["type"]] / remaining
                      + POP_BONUS * p["pop"] * front / 2
-                     + _noise(p["key"]))
+                     + (POP_QUOTA_W * min(gap_pop, 2.0) if p["pop"] and gap_pop > 0 else 0.0)
+                     - (POP_AHEAD_W * min(-gap_pop, 2.0) if p["pop"] and gap_pop < 0 else 0.0)
+                     + NOISE_W * _noise(p["key"], salt))
             if best_score is None or score > best_score:
                 best, best_score = p, score
         left.remove(best)
         order.append(best)
+        pop_placed += 1 if best["pop"] else 0
         brand_left[best["brand"]] -= 1
         type_left[best["type"]] -= 1
     return order
@@ -94,6 +108,8 @@ def _slot_cost(p, order, i):
                     cost += TYPE_W[k]
                 if k < len(LINE_W) and q["line"] and q["line"] == p["line"]:
                     cost += LINE_W[k]
+                if k <= 3 and p["pop"] and q["pop"]:
+                    cost += POP_NEAR_W
     return cost
 
 
@@ -104,8 +120,12 @@ def insert(placed, new):
     for p in sorted(new, key=lambda p: (-p["pop"], p["key"])):
         n = len(order)
         target = _noise(p["key"])
+        # popular products are spread over the whole list (a best-seller on page 9 is still found), the rarer
+        # best-sellers go to the emptiest part of the list
         if p["pop"]:
-            target *= 0.5  # popular products land in the first half
+            counts = [sum(1 for q in order[i:i + PAGE] if q["pop"]) for i in range(0, n, PAGE)] or [0]
+            emptiest = counts.index(min(counts))
+            target = (emptiest + _noise(p["key"])) * PAGE / max(n, 1)
         best_i, best = 0, None
         for i in range(n + 1):
             c = _slot_cost(p, order, i) + 3.0 * abs(i / max(n, 1) - target)
@@ -134,6 +154,7 @@ def metrics(order, page=PAGE):
         if any(order[j]["brand"] == p["brand"] for j in range(max(0, i - 4), i)):
             within4 += 1
     first = order[:page]
-    return {"n": len(order), "adjacent_same_brand": adj, "same_brand_within_4": within4,
+    pop_pages = [sum(1 for p in order[i:i + page] if p["pop"]) for i in range(0, len(order), page)]
+    return {"pop_per_page": pop_pages, "pages_without_best_seller": sum(1 for c in pop_pages if c == 0), "n": len(order), "adjacent_same_brand": adj, "same_brand_within_4": within4,
             "longest_brand_run": brand_run, "longest_type_run": type_run,
             "brands_on_first_page": len({p["brand"] for p in first}), "first_page_size": len(first)}

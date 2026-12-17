@@ -6,6 +6,7 @@ Usage: python3 -I reorder_collections.py [results_dir]
 Settings come from environment variables (GitHub Actions secrets and variables): SHOPIFY_STORE and
 SHOPIFY_CLIENT_ID / SHOPIFY_CLIENT_SECRET (or SHOPIFY_TOKEN). Optional:
   DRY_RUN=1    compute and report only, write nothing (default 0)
+  SALT=x       variety seed of a full rebuild (default: the ISO week, so every weekly rebuild is different)
   FULL=1       rebuild every collection from scratch (default: keep the existing order, slot in only the
                products that are new to a collection or that came back in stock)
   ONLY=a,b     only these collection handles
@@ -31,6 +32,7 @@ import ordering  # noqa: E402
 API = "2025-07"
 DRY_RUN = os.environ.get("DRY_RUN", "0") == "1"
 FULL = os.environ.get("FULL", "0") == "1"
+SALT = os.environ.get("SALT") or time.strftime("%G-W%V")  # ISO week: each weekly rebuild looks different
 ONLY = {h for h in os.environ.get("ONLY", "").split(",") if h}
 EXCLUDE = {"frontpage", "eligible-welcome10"} | {h for h in os.environ.get("EXCLUDE", "").split(",") if h}
 KEEP_SORTS = {"PRICE_ASC", "PRICE_DESC"}  # price-ordered by design
@@ -238,7 +240,7 @@ def main():
         fresh = [p for p in visible if p["key"] not in known]
         before = ordering.metrics([p for g in current for p in [products.get(g)] if p and p["visible"]])
         if FULL or num(col["id"]) not in state or len(fresh) > NEW_SHARE_FULL * len(visible):
-            mode, order = "rebuilt", ordering.build(visible)
+            mode, order = "rebuilt", ordering.build(visible, SALT)
         else:
             placed = [p for g in current for p in [products.get(g)] if p and p["visible"] and p["key"] in known]
             mode = f"{len(fresh)} inserted" if fresh else "unchanged"
@@ -259,7 +261,8 @@ def main():
               f"{after['adjacent_same_brand']:<3} within4 {before['same_brand_within_4']:3}->"
               f"{after['same_brand_within_4']:<3} run {before['longest_brand_run']:2}->"
               f"{after['longest_brand_run']:<2} brands/page1 {before['brands_on_first_page']:2}->"
-              f"{after['brands_on_first_page']}")
+              f"{after['brands_on_first_page']} pages w/o best-seller {before['pages_without_best_seller']}->"
+              f"{after['pages_without_best_seller']}")
     if not DRY_RUN:
         save_state(shop_id, new_state)
     with open(os.path.join(out_dir, "report.json"), "w") as f:
@@ -268,13 +271,14 @@ def main():
     if summary:
         with open(summary, "a") as f:
             f.write(f"### Collection order ({'dry run' if DRY_RUN else 'applied'})\n\n"
-                    "| collection | action | products | adjacent same brand | longest brand run | brands on page 1 |\n"
-                    "|---|---|---|---|---|---|\n")
+                    "| collection | action | products | adjacent same brand | longest brand run | brands on page 1 | pages without best-seller |\n"
+                    "|---|---|---|---|---|---|---|\n")
             for r in report:
                 f.write(f"| {r['handle']} | {r['mode']} | {r['after']['n']} | {r['before']['adjacent_same_brand']} → "
                         f"{r['after']['adjacent_same_brand']} | {r['before']['longest_brand_run']} → "
                         f"{r['after']['longest_brand_run']} | {r['before']['brands_on_first_page']} → "
-                        f"{r['after']['brands_on_first_page']} |\n")
+                        f"{r['after']['brands_on_first_page']} | "
+                        f"{r['before']['pages_without_best_seller']} → {r['after']['pages_without_best_seller']} |\n")
 
 
 if __name__ == "__main__":

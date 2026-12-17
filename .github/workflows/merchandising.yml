@@ -4,10 +4,11 @@ name: Collection order (brand mix)
 # Run it by hand with "Run workflow": dry_run=true computes and reports only.
 on:
   push:
-    branches: ["claude/project-thread-nocgev"]
+    branches: ["claude/project-thread-5njw5n"]
     paths: ["merchandising/request.env"]
   schedule:
-    - cron: "20 * * * *"
+    - cron: "20 * * * *"   # every hour: slot new products into the existing order (incremental)
+    - cron: "30 0 * * 1"   # Monday 03:30 Djibouti: full rebuild with a new weekly seed (customers rediscover products)
   workflow_dispatch:
     inputs:
       dry_run:
@@ -43,7 +44,7 @@ jobs:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || env.DRY_RUN || '0' }}
-          FULL: ${{ github.event_name == 'workflow_dispatch' && inputs.full && '1' || env.FULL || '0' }}
+          FULL: ${{ (github.event_name == 'workflow_dispatch' && inputs.full && '1') || (github.event_name == 'schedule' && github.event.schedule == '30 0 * * 1' && '1') || env.FULL || '0' }}
           ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.only || env.ONLY || '' }}
         run: python3 -I reorder_collections.py results
       - uses: actions/upload-artifact@v4
