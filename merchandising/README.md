@@ -6,7 +6,7 @@ removed or hidden. Nothing private is stored here: credentials are repository se
 
 - `ordering.py`: the ordering rules (pure functions, no Shopify calls).
 - `reorder_collections.py`: reads products and collections, orders each collection, writes the order.
-- `.github/workflows/merchandising.yml`: runs every hour on `main`, or by hand ("Run workflow").
+- `.github/workflows/merchandising.yml`: every hour on `main` (new products slotted in), every Monday 03:30 Djibouti (full rebuild with a new seed = the ISO week, so customers rediscover products), or by hand ("Run workflow").
 
 ## How a collection is ordered
 
@@ -17,6 +17,8 @@ removed or hidden. Nothing private is stored here: credentials are repository se
   product type, product line or price band is among the last places, pulled forward if its brand still has many
   products to place, and rewarded if it is a best-seller (`best-seller`, `incontournable` tags), more so near the top.
   Page 1 (24 products) shows each brand once when the collection has enough brands.
+  Best-sellers are spread over EVERY page (a quota per page), so a best-seller is not lost on page 9; the report shows
+  the number of pages without a best-seller.
 - Later runs (default): products already placed keep their place. A product that is new to a collection, or came
   back in stock, is slotted at the cheapest place (no same brand nearby), never automatically at the top.
   The ids placed in each collection are kept in the app-owned shop metafield `$app:merch.placed`.
@@ -31,3 +33,5 @@ run and number of brands on page 1, before and after.
 Locally: `SHOPIFY_STORE=… SHOPIFY_CLIENT_ID=… SHOPIFY_CLIENT_SECRET=… DRY_RUN=1 python3 -I reorder_collections.py`.
 
 `request.env` only exists to start the workflow from the work branch before it is merged; ignore it afterwards.
+
+The weekly rebuild changes the near-ties with `SALT` (default: ISO week, e.g. `2026-W51`), so the order is different each week but stays mixed.
