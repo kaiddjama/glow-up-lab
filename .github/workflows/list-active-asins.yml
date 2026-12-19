@@ -1,7 +1,7 @@
 name: List active ASINs (temporary)
 on:
   push:
-    branches: [claude/project-thread-orlzg7]
+    branches: [claude/project-thread-qzvz75]
 permissions:
   contents: read
 jobs:
