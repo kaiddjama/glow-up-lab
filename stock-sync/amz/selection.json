@@ -1,207 +1,11 @@
 [
  {
-  "handle": "eucerin-even-pigment-perfector-serum-creme-duo-anti-taches-30-ml",
-  "title": "Eucerin Even Pigment Perfector sérum-crème duo anti-taches, 30 ml",
-  "vendor": "Eucerin",
-  "product_type": "Skincare européen",
-  "tags_base": [
-   "cat:europeen",
-   "cat:parapharmacie",
-   "cat:pharmacie-europe",
-   "concern:taches",
-   "nouveau",
-   "stock:sur-commande",
-   "sur-commande",
-   "taches",
-   "rayon:parapharmacie-serums",
-   "sub:eu-serums"
-  ],
-  "rayon": "rayon:parapharmacie-serums",
-  "sub": "sub:eu-serums",
-  "weight_g": 120,
-  "option": "Title",
-  "intro": "Un soin visage en double formule, sérum et crème dans un même flacon, pensé pour atténuer les taches pigmentaires et unifier le teint. Il contient du Thiamidol, l'actif anti-taches signature d'Eucerin. Matin et soir, appliquez une à deux pressions sur le visage propre.",
-  "points": [
-   "Aide à réduire visiblement les taches brunes et à unifier le teint",
-   "Texture à la fois sérum et crème, absorption rapide",
-   "Convient à tous les types de peau",
-   "Flacon double compartiment de 30 ml"
-  ],
-  "seo_desc": "Soin visage duo sérum et crème Eucerin pour atténuer les taches pigmentaires et unifier le teint. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B09GVYZZST",
-    "label": "Default Title",
-    "aed": 122.5,
-    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/64a4e778d0e131994b5a3ea3258c4588d351c08d/tmp-photos/eucerin-epp-serum-creme.jpg"
-   }
-  ]
- },
- {
-  "handle": "eucerin-even-pigment-perfector-creme-de-jour-spf-30-50-ml",
-  "title": "Eucerin Even Pigment Perfector crème de jour anti-taches SPF 30, 50 ml",
-  "vendor": "Eucerin",
-  "product_type": "Skincare européen",
-  "tags_base": [
-   "cat:europeen",
-   "cat:parapharmacie",
-   "cat:pharmacie-europe",
-   "concern:taches",
-   "nouveau",
-   "stock:sur-commande",
-   "sur-commande",
-   "taches",
-   "solaire",
-   "concern:solaire",
-   "rayon:parapharmacie-cremes-visage",
-   "sub:eu-cremes"
-  ],
-  "rayon": "rayon:parapharmacie-cremes-visage",
-  "sub": "sub:eu-cremes",
-  "weight_g": 140,
-  "option": "Title",
-  "intro": "Une crème de jour qui hydrate, protège du soleil avec un SPF 30 et aide à atténuer les taches pigmentaires tout en prévenant leur retour. Elle contient du Thiamidol. Appliquez chaque matin sur le visage et le cou, avant le maquillage.",
-  "points": [
-   "Réduit les taches brunes et aide à éviter leur réapparition",
-   "Protection UVA/UVB SPF 30",
-   "Texture non grasse, absorption rapide, convient à tous les types de peau",
-   "Flacon pompe de 50 ml"
-  ],
-  "seo_desc": "Crème de jour Eucerin SPF 30 pour atténuer les taches pigmentaires et protéger la peau. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B07ZMNN5CS",
-    "label": "Default Title",
-    "aed": 91.99,
-    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/64a4e778d0e131994b5a3ea3258c4588d351c08d/tmp-photos/eucerin-epp-creme-jour.jpg"
-   }
-  ]
- },
- {
-  "handle": "eucerin-even-pigment-perfector-creme-mains-anti-taches-spf-30-75-ml",
-  "title": "Eucerin Even Pigment Perfector crème mains anti-taches SPF 30, 75 ml",
-  "vendor": "Eucerin",
-  "product_type": "Skincare européen",
-  "tags_base": [
-   "cat:europeen",
-   "cat:parapharmacie",
-   "cat:pharmacie-europe",
-   "concern:taches",
-   "nouveau",
-   "stock:sur-commande",
-   "sur-commande",
-   "taches",
-   "solaire",
-   "concern:solaire",
-   "rayon:parapharmacie-levres-mains",
-   "sub:eu-cibles"
-  ],
-  "rayon": "rayon:parapharmacie-levres-mains",
-  "sub": "sub:eu-cibles",
-  "weight_g": 120,
-  "option": "Title",
-  "intro": "Une crème pour les mains qui hydrate, protège du soleil (SPF 30) et aide à atténuer les taches brunes des mains pour une peau plus uniforme. Elle contient du Thiamidol et de l'acide hyaluronique. Appliquez-la dans la journée, aussi souvent que nécessaire.",
-  "points": [
-   "Aide à réduire les taches pigmentaires des mains",
-   "Protection UVA/UVB SPF 30",
-   "Absorption rapide, toucher non gras",
-   "Tube de 75 ml"
-  ],
-  "seo_desc": "Crème mains Eucerin SPF 30 pour atténuer les taches brunes et hydrater. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B09L1MPP1P",
-    "label": "Default Title",
-    "aed": 87.99,
-    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/64a4e778d0e131994b5a3ea3258c4588d351c08d/tmp-photos/eucerin-epp-creme-mains.jpg"
-   }
-  ]
- },
- {
-  "handle": "eucerin-even-pigment-perfector-gel-nettoyant-exfoliant-aha-200-ml",
-  "title": "Eucerin Even Pigment Perfector gel nettoyant exfoliant doux aux AHA, 200 ml",
-  "vendor": "Eucerin",
-  "product_type": "Skincare européen",
-  "tags_base": [
-   "cat:europeen",
-   "cat:parapharmacie",
-   "cat:pharmacie-europe",
-   "concern:taches",
-   "nouveau",
-   "stock:sur-commande",
-   "sur-commande",
-   "taches",
-   "rayon:parapharmacie-nettoyants",
-   "sub:eu-nettoyants"
-  ],
-  "rayon": "rayon:parapharmacie-nettoyants",
-  "sub": "sub:eu-nettoyants",
-  "weight_g": 280,
-  "option": "Title",
-  "intro": "Un gel nettoyant visage qui élimine les impuretés et exfolie en douceur grâce à 2 % d'AHA, pour un teint plus lumineux et des taches moins visibles. Il se rince facilement et convient à tous les types de peau. Massez sur peau humide, puis rincez à l'eau.",
-  "points": [
-   "Complexe exfoliant AHA à 2 %",
-   "Aide à rendre les taches moins visibles et le teint plus uniforme",
-   "Texture gel rose avec pompe, 200 ml",
-   "À associer au sérum et à la crème de jour de la même gamme"
-  ],
-  "seo_desc": "Gel nettoyant exfoliant Eucerin aux AHA pour un teint plus uniforme et lumineux. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B0D41LG15Z",
-    "label": "Default Title",
-    "aed": 84.35,
-    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/64a4e778d0e131994b5a3ea3258c4588d351c08d/tmp-photos/eucerin-epp-gel-nettoyant.jpg"
-   }
-  ]
- },
- {
-  "handle": "eucerin-anti-pigment-creme-corps-zones-ciblees-200-ml",
-  "title": "Eucerin Anti-Pigment crème corps pour zones ciblées, 200 ml",
+  "handle": "eucerin-sun-photoaging-control-fluide-solaire-anti-age-spf-50-50-ml",
+  "title": "Eucerin Sun Photoaging Control fluide solaire visage anti-âge SPF 50, 50 ml",
   "vendor": "Eucerin",
   "product_type": "Parapharmacie & hygiène",
   "tags_base": [
    "cat:parapharmacie",
-   "concern:taches",
-   "concern:hydratation",
-   "hydratation",
-   "nouveau",
-   "stock:sur-commande",
-   "sur-commande",
-   "taches",
-   "rayon:parapharmacie-corps-eclat",
-   "sub:pa-corps"
-  ],
-  "rayon": "rayon:parapharmacie-corps-eclat",
-  "sub": "sub:pa-corps",
-  "weight_g": 260,
-  "option": "Title",
-  "intro": "Une crème pour le corps qui cible les zones où les taches s'installent (coudes, genoux, aisselles, plis) pour une peau plus uniforme et plus douce. Elle contient du Thiamidol et exfolie délicatement. Appliquez une fois par jour sur les zones concernées, en massant.",
-  "points": [
-   "Aide à atténuer les taches brunes sur les zones ciblées",
-   "Exfolie doucement, peau plus douce et plus uniforme",
-   "Tube de 200 ml",
-   "Format corps pratique, texture facile à étaler"
-  ],
-  "seo_desc": "Crème corps Eucerin pour atténuer les taches brunes sur les zones ciblées. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B0CRTXFV9J",
-    "label": "Default Title",
-    "aed": 106.0,
-    "img": "https://m.media-amazon.com/images/I/41XBKeGuVGL._AC_SL1200_.jpg"
-   }
-  ]
- },
- {
-  "handle": "eucerin-sun-oil-control-clear-skin-lotion-solaire-visage-spf-50-75-ml",
-  "title": "Eucerin Sun Oil Control Clear Skin lotion solaire visage SPF 50, 75 ml",
-  "vendor": "Eucerin",
-  "product_type": "Skincare européen",
-  "tags_base": [
-   "acne",
-   "cat:parapharmacie",
-   "concern:acne",
    "concern:solaire",
    "nouveau",
    "solaire",
@@ -214,20 +18,278 @@
   "sub": "sub:eu-solaires",
   "weight_g": 130,
   "option": "Title",
-  "intro": "Une lotion solaire visage pour peaux grasses et à tendance acnéique : elle protège avec un SPF 50 et laisse un fini matifié grâce à ses minéraux absorbeurs de sébum. Elle ne bouche pas les pores. Appliquez en quantité généreuse sur le visage avant l'exposition, et renouvelez régulièrement.",
+  "intro": "Un fluide solaire léger pour le visage qui protège des UVA et UVB avec un indice 50 et aide à prévenir les signes du vieillissement dû au soleil, comme les rides et les taches. Sa texture n'est ni grasse ni collante. Appliquez-le sur le visage et le cou avant l'exposition, et renouvelez-le régulièrement.",
   "points": [
-   "Protection SPF 50 à large spectre",
-   "Minéraux qui absorbent l'excès de sébum, fini mat",
-   "Non comédogène, hypoallergénique",
-   "Flacon de 75 ml"
+   "Protection très haute SPF 50 contre les UVA et UVB",
+   "À l'acide hyaluronique, aide à prévenir rides et photovieillissement",
+   "Texture fluide, non grasse, absorption rapide",
+   "Flacon pompe de 50 ml"
   ],
-  "seo_desc": "Lotion solaire visage Eucerin SPF 50 pour peaux grasses, fini mat. Disponible chez Aimé Essentials à Djibouti.",
+  "seo_desc": "Fluide solaire visage Eucerin SPF 50 anti-âge, texture légère. Disponible chez Aimé Essentials à Djibouti.",
   "variants": [
    {
-    "asin": "B09MJG6X4W",
+    "asin": "B01C3W6HZY",
     "label": "Default Title",
-    "aed": 74.94,
-    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/64a4e778d0e131994b5a3ea3258c4588d351c08d/tmp-photos/eucerin-sun-oil-control-clear-skin-75.jpg"
+    "aed": 74.99,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/e3ced27df05c1ecab3c67147be1c0a183a69df28/tmp-photos/eucerin-sun-photoaging-control.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "eucerin-sun-oil-control-serum-solaire-uv-ultra-leger-spf-50-30-ml",
+  "title": "Eucerin Sun Oil Control sérum solaire UV ultra-léger SPF 50+, 30 ml",
+  "vendor": "Eucerin",
+  "product_type": "Parapharmacie & hygiène",
+  "tags_base": [
+   "cat:parapharmacie",
+   "concern:solaire",
+   "nouveau",
+   "solaire",
+   "stock:sur-commande",
+   "sur-commande",
+   "acne",
+   "concern:acne",
+   "rayon:parapharmacie-solaires",
+   "sub:eu-solaires"
+  ],
+  "rayon": "rayon:parapharmacie-solaires",
+  "sub": "sub:eu-solaires",
+  "weight_g": 120,
+  "option": "Title",
+  "intro": "Un sérum solaire ultra-léger pour peaux grasses et à tendance acnéique : il protège avec un SPF 50+ et matifie sans laisser de film gras. Son flacon compte-gouttes se dose facilement. Secouez, appliquez sur le visage et le cou avant l'exposition, et renouvelez souvent.",
+  "points": [
+   "Protection très haute SPF 50+ UVA/UVB",
+   "Fini invisible et matifiant, réduit les brillances",
+   "Convient aux peaux grasses, mixtes et sujettes aux boutons",
+   "Flacon compte-gouttes de 30 ml"
+  ],
+  "seo_desc": "Sérum solaire visage Eucerin SPF 50+ ultra-léger pour peaux grasses. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0H1XD88ZX",
+    "label": "Default Title",
+    "aed": 94.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/e3ced27df05c1ecab3c67147be1c0a183a69df28/tmp-photos/eucerin-sun-oil-control-uv-serum.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "eucerin-sun-age-defense-lotion-solaire-visage-spf-50-75-ml",
+  "title": "Eucerin Sun Age Defense lotion solaire visage SPF 50, 75 ml",
+  "vendor": "Eucerin",
+  "product_type": "Parapharmacie & hygiène",
+  "tags_base": [
+   "cat:parapharmacie",
+   "concern:solaire",
+   "nouveau",
+   "solaire",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:parapharmacie-solaires",
+   "sub:eu-solaires"
+  ],
+  "rayon": "rayon:parapharmacie-solaires",
+  "sub": "sub:eu-solaires",
+  "weight_g": 130,
+  "option": "Title",
+  "intro": "Une lotion solaire visage SPF 50 enrichie en acide hyaluronique, qui protège des UVA et UVB et aide à défendre la peau contre les signes visibles du vieillissement dus au soleil. Texture légère, fini sec, non comédogène. Appliquez généreusement avant l'exposition.",
+  "points": [
+   "Protection SPF 50 à large spectre",
+   "À l'acide hyaluronique et à 5 antioxydants",
+   "Légère, fini sec, non comédogène, convient aux peaux sensibles",
+   "Flacon de 75 ml"
+  ],
+  "seo_desc": "Lotion solaire visage Eucerin SPF 50 à l'acide hyaluronique, fini sec. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09MJGJS5V",
+    "label": "Default Title",
+    "aed": 79.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/e3ced27df05c1ecab3c67147be1c0a183a69df28/tmp-photos/eucerin-sun-age-defense.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dalba-waterfull-essence-creme-solaire-spf-50-50-ml",
+  "title": "d'Alba Waterfull Essence crème solaire légère SPF 50+ PA++++, 50 ml",
+  "vendor": "d'Alba",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:solaire",
+   "nouveau",
+   "solaire",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:k-beaute-solaires",
+   "sub:kb-solaires"
+  ],
+  "rayon": "rayon:k-beaute-solaires",
+  "sub": "sub:kb-solaires",
+  "weight_g": 90,
+  "option": "Title",
+  "intro": "Une crème solaire coréenne à la texture fraîche et aqueuse, qui hydrate et protège des UVA et UVB avec un indice SPF 50+ PA++++. Elle s'étale facilement et laisse la peau confortable. Appliquez-la en dernière étape de la routine du matin, et renouvelez dans la journée.",
+  "points": [
+   "Protection SPF 50+ PA++++ contre les UVA et UVB",
+   "Texture légère et rafraîchissante, hydratante",
+   "Convient en base avant le maquillage",
+   "Tube de 50 ml"
+  ],
+  "seo_desc": "Crème solaire coréenne d'Alba SPF 50+ légère et hydratante. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07PHGRMKG",
+    "label": "Default Title",
+    "aed": 103.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/e3ced27df05c1ecab3c67147be1c0a183a69df28/tmp-photos/dalba-waterfull-essence-sun-cream.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dalba-waterfull-tone-up-creme-solaire-violette-spf-50-50-ml",
+  "title": "d'Alba Waterfull Tone-Up crème solaire correctrice violette SPF 50+, 50 ml",
+  "vendor": "d'Alba",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:solaire",
+   "nouveau",
+   "solaire",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:k-beaute-solaires",
+   "sub:kb-solaires"
+  ],
+  "rayon": "rayon:k-beaute-solaires",
+  "sub": "sub:kb-solaires",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Une crème solaire coréenne qui protège avec un SPF 50+ PA++++ et unifie le teint grâce à sa teinte violette qui neutralise les reflets jaunâtres et ternes. Elle peut servir de base avant le maquillage. Appliquez-la le matin sur peau propre et hydratée.",
+  "points": [
+   "Protection SPF 50+ PA++++ UVA/UVB",
+   "Effet tone-up : teint plus uni et éclatant",
+   "Texture légère, idéale en base de maquillage",
+   "Tube de 50 ml"
+  ],
+  "seo_desc": "Crème solaire d'Alba tone-up violette SPF 50+ pour un teint unifié. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DZ5RTSYR",
+    "label": "Default Title",
+    "aed": 101.25,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/e3ced27df05c1ecab3c67147be1c0a183a69df28/tmp-photos/dalba-waterfull-tone-up-violet.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dalba-waterfull-tone-up-serum-solaire-rose-spf-50-50-ml",
+  "title": "d'Alba Waterfull Tone-Up sérum solaire rose éclat SPF 50+, 50 ml",
+  "vendor": "d'Alba",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:solaire",
+   "nouveau",
+   "solaire",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:k-beaute-solaires",
+   "sub:kb-solaires"
+  ],
+  "rayon": "rayon:k-beaute-solaires",
+  "sub": "sub:kb-solaires",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Un sérum solaire coréen à la teinte rosée qui protège des UVA et UVB (SPF 50+) et donne un effet bonne mine immédiat en unifiant le teint. Sa texture fluide convient aux peaux ternes et sert de base avant le maquillage. Appliquez-le le matin, en dernière étape de soin.",
+  "points": [
+   "Protection SPF 50+ à large spectre",
+   "Teinte rosée : teint uniforme et lumineux, effet peau éclatante",
+   "Texture légère, convient en base avant le maquillage",
+   "Tube de 50 ml"
+  ],
+  "seo_desc": "Sérum solaire d'Alba tone-up rosé SPF 50+ pour un teint lumineux. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DKJ3BX2F",
+    "label": "Default Title",
+    "aed": 100.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/e3ced27df05c1ecab3c67147be1c0a183a69df28/tmp-photos/dalba-waterfull-tone-up-rose.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "cerave-fluide-solaire-invisible-toucher-sec-spf-50-50-ml",
+  "title": "CeraVe fluide solaire invisible toucher sec SPF 50+, 50 ml",
+  "vendor": "CeraVe",
+  "product_type": "Parapharmacie & hygiène",
+  "tags_base": [
+   "cat:parapharmacie",
+   "concern:solaire",
+   "nouveau",
+   "solaire",
+   "stock:sur-commande",
+   "sur-commande",
+   "concern:sensible",
+   "rayon:parapharmacie-solaires",
+   "sub:eu-solaires"
+  ],
+  "rayon": "rayon:parapharmacie-solaires",
+  "sub": "sub:eu-solaires",
+  "weight_g": 120,
+  "option": "Title",
+  "intro": "Un fluide solaire invisible pour peaux normales à grasses, qui protège des UVA et UVB (SPF 50+) et laisse un fini mat sans film gras. Il contient 3 céramides essentiels et de la niacinamide. Appliquez-le généreusement sur le visage et le cou avant l'exposition, et renouvelez toutes les 2 heures.",
+  "points": [
+   "Protection très haute SPF 50+, anti-pollution",
+   "3 céramides et niacinamide, fini mat qui contrôle le brillant",
+   "Non comédogène, sans parfum",
+   "Pot de 50 ml"
+  ],
+  "seo_desc": "Fluide solaire CeraVe SPF 50+ toucher sec pour peaux normales à grasses. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0G1NB8GT8",
+    "label": "Default Title",
+    "aed": 73.0,
+    "img": "https://m.media-amazon.com/images/I/61KSor2HRJL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "cerave-fluide-solaire-invisible-hydratant-spf-50-50-ml",
+  "title": "CeraVe fluide solaire invisible hydratant SPF 50, 50 ml",
+  "vendor": "CeraVe",
+  "product_type": "Parapharmacie & hygiène",
+  "tags_base": [
+   "cat:parapharmacie",
+   "concern:solaire",
+   "nouveau",
+   "solaire",
+   "stock:sur-commande",
+   "sur-commande",
+   "concern:sensible",
+   "concern:hydratation",
+   "hydratation",
+   "rayon:parapharmacie-solaires",
+   "sub:eu-solaires"
+  ],
+  "rayon": "rayon:parapharmacie-solaires",
+  "sub": "sub:eu-solaires",
+  "weight_g": 130,
+  "option": "Title",
+  "intro": "Un fluide solaire invisible et hydratant pour peaux normales à sèches, qui protège des UVA et UVB (SPF 50) et apporte une hydratation légère et confortable. Il contient 3 céramides essentiels et de la technologie MVE. Appliquez-le généreusement sur le visage et le cou avant l'exposition.",
+  "points": [
+   "Protection très haute SPF 50, anti-pollution",
+   "3 céramides, hydratation légère toute la journée",
+   "Non comédogène, sans parfum, fini invisible",
+   "Pot de 50 ml"
+  ],
+  "seo_desc": "Fluide solaire CeraVe SPF 50 hydratant pour peaux normales à sèches. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0G1NHVHPF",
+    "label": "Default Title",
+    "aed": 84.1,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/e3ced27df05c1ecab3c67147be1c0a183a69df28/tmp-photos/cerave-invisible-hydrating-fluid.jpg"
    }
   ]
  }
