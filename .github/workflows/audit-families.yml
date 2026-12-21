@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+        shard: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,7 +27,7 @@ jobs:
         env:
           DELAY: "6"
           PYTHONUNBUFFERED: "1"
-        run: python3 -I audit_families.py ${{ matrix.shard }} 14 out
+        run: python3 -I audit_families.py ${{ matrix.shard }} 6 out
       - uses: actions/upload-artifact@v4
         if: always()
         with:
