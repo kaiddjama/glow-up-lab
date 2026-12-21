@@ -2858,5 +2858,123 @@
     "img": "https://m.media-amazon.com/images/I/511jFJJ41YL._AC_SL1500_.jpg"
    }
   ]
+ },
+ {
+  "handle": "maybelline-sky-high-mascara",
+  "extend": "maybelline-sky-high-mascara",
+  "title": "Maybelline Sky High mascara",
+  "vendor": "Maybelline",
+  "weight_g": 200,
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B08P4YPB8Q",
+    "label": "Very Black",
+    "aed": 55.0,
+    "img": "https://m.media-amazon.com/images/I/7148XTp6KrL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B09NQHCKJK",
+    "label": "Cosmic Black (lavable)",
+    "aed": 32.05,
+    "img": "https://m.media-amazon.com/images/I/515RdJzicsL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08H3JPH74",
+    "label": "Blackest Black (lavable)",
+    "aed": 47.82,
+    "img": "https://m.media-amazon.com/images/I/71Q+MCFRkTL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08H4FSGDW",
+    "label": "Very Black (lavable)",
+    "aed": 59.68,
+    "img": "https://m.media-amazon.com/images/I/71hFqakMG1L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08H46YXYH",
+    "label": "Very Black (waterproof)",
+    "aed": 34.74,
+    "img": "https://m.media-amazon.com/images/I/71frVkTEtHL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08H43738R",
+    "label": "Brownish Black (waterproof)",
+    "aed": 61.0,
+    "img": "https://m.media-amazon.com/images/I/71EbhLKjO8L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BNJ6XS8Y",
+    "label": "Brown (brun)",
+    "aed": 51.65,
+    "img": "https://m.media-amazon.com/images/I/71s1rzlYTJL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B09VCXH9GF",
+    "label": "True Brown (lavable)",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/71xix2ag6SL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CJ5FPMN3",
+    "label": "Burgundy Haze (bordeaux)",
+    "aed": 59.85,
+    "img": "https://m.media-amazon.com/images/I/71rBCZiYyvL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D1PH5J8S",
+    "label": "Burgundy Haze (lavable)",
+    "aed": 59.28,
+    "img": "https://m.media-amazon.com/images/I/71A9zLLQ4RL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CJ5GBZPC",
+    "label": "Blue Mist (bleu)",
+    "aed": 40.0,
+    "img": "https://m.media-amazon.com/images/I/61+Qd1xeb-L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FY76R4M6",
+    "label": "Navy Blue (bleu marine)",
+    "aed": 74.66,
+    "img": "https://m.media-amazon.com/images/I/618JsXD8CtL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CJ5GZQ3C",
+    "label": "Pink Air (rose)",
+    "aed": 77.0,
+    "img": "https://m.media-amazon.com/images/I/71se9wW0OxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DHCYMWG8",
+    "label": "Cherry Sky (violet foncé)",
+    "aed": 56.0,
+    "img": "https://m.media-amazon.com/images/I/71yoZ3G-DJL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0F5BWVK9R",
+    "label": "Plum Twilight (lavable)",
+    "aed": 96.8,
+    "img": "https://m.media-amazon.com/images/I/81cEjhYBBFL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DHCX41WF",
+    "label": "Green Altitude (vert)",
+    "aed": 79.76,
+    "img": "https://m.media-amazon.com/images/I/71i8ZkHS8WL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DHCYMVQJ",
+    "label": "Space Diamond (pailleté)",
+    "aed": 73.54,
+    "img": "https://m.media-amazon.com/images/I/71Ab4S+HAvL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FGJDSZKM",
+    "label": "Gold Glitz (pailleté doré)",
+    "aed": 73.93,
+    "img": "https://m.media-amazon.com/images/I/71ZQ2JMhRIL._AC_SL1500_.jpg"
+   }
+  ]
  }
 ]
