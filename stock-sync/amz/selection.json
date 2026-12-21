@@ -1,59 +1,5 @@
 [
  {
-  "handle": "essence-hydra-kiss-encre-levres-4-ml",
-  "title": "Essence Hydra Kiss encre à lèvres teintée, 4 ml",
-  "vendor": "essence",
-  "rayon": "rayon:maquillage-rouges-levres",
-  "sub": "sub:mk-levres",
-  "weight_g": 40,
-  "option": "Teinte",
-  "intro": "Une encre à lèvres teintée à l'effet naturel et brillant, pour une couleur qui dure.",
-  "points": [
-   "Effet coloré naturel et brillant",
-   "Tenue longue durée",
-   "Formule vegan"
-  ],
-  "seo_desc": "Une encre à lèvres teintée à l'effet naturel et brillant, pour une couleur qui dure. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B0FK5KVNR9",
-    "label": "01 Nude",
-    "aed": 11.25,
-    "img": "https://m.media-amazon.com/images/I/618rK0googL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B0FK5PDC1D",
-    "label": "02 Vintage Rose",
-    "aed": 11.25,
-    "img": "https://m.media-amazon.com/images/I/611YYq3uB4L._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B0FKC34P3D",
-    "label": "04 Classy Red",
-    "aed": 15.0,
-    "img": "https://m.media-amazon.com/images/I/613+lnuBnYL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B0FKC3SNQ9",
-    "label": "06 Berry Crush",
-    "aed": 11.25,
-    "img": "https://m.media-amazon.com/images/I/61JU+uKPBlL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B0FKC282YW",
-    "label": "07 Hazelnut Haze",
-    "aed": 15.0,
-    "img": "https://m.media-amazon.com/images/I/61Qf1Cco81L._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B0FK5MBBT8",
-    "label": "Rosy Blossom",
-    "aed": 11.25,
-    "img": "https://m.media-amazon.com/images/I/611K1SgrNTL._AC_SL1500_.jpg"
-   }
-  ]
- },
- {
   "handle": "essence-line-n-stain-crayon-levres-tatouage",
   "title": "Essence Line n' Stain! crayon à lèvres tatouage",
   "vendor": "essence",
@@ -681,30 +627,6 @@
   ]
  },
  {
-  "handle": "essence-i-love-extreme-mascara-volume-12-ml",
-  "title": "Essence I Love Extreme mascara volume, 12 ml",
-  "vendor": "essence",
-  "rayon": "rayon:maquillage-mascaras",
-  "sub": "sub:mk-yeux",
-  "weight_g": 30,
-  "option": "Title",
-  "intro": "Un mascara qui donne un maximum de volume aux cils, avec une brosse flexible.",
-  "points": [
-   "Volume extrême",
-   "Brosse flexible",
-   "Format 12 ml"
-  ],
-  "seo_desc": "Un mascara qui donne un maximum de volume aux cils, avec une brosse flexible. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B00GSUCEJ6",
-    "label": "Default Title",
-    "aed": 9.34,
-    "img": "https://m.media-amazon.com/images/I/61YUBhHDyHL._AC_SL1500_.jpg"
-   }
-  ]
- },
- {
   "handle": "essence-i-love-extreme-mascara-bleu",
   "title": "Essence I Love Extreme mascara bleu",
   "vendor": "essence",
@@ -1155,27 +1077,6 @@
   ]
  },
  {
-  "handle": "essence-make-me-brow-eyebrow-gel-mascara-3-8-ml",
-  "title": "Essence Make Me Brow mascara sourcils teinté, 3,8 ml",
-  "vendor": "essence",
-  "rayon": "rayon:maquillage-eyeliners-sourcils",
-  "sub": "sub:mk-sourcils",
-  "weight_g": 25,
-  "option": "Teinte",
-  "intro": "",
-  "points": [],
-  "seo_desc": "",
-  "variants": [
-   {
-    "asin": "B0DQTV5CX2",
-    "label": "07 Dark Browny Brows",
-    "aed": 9.47,
-    "img": "https://m.media-amazon.com/images/I/61P3XGcWOcL._AC_SL1500_.jpg"
-   }
-  ],
-  "extend": "essence-make-me-brow-eyebrow-gel-mascara-3-8-ml"
- },
- {
   "handle": "essence-mascara-courbe-et-volume",
   "title": "Essence mascara courbe et volume",
   "vendor": "essence",
@@ -1369,30 +1270,6 @@
   ]
  },
  {
-  "handle": "elf-pinceau-de-fondu",
-  "title": "e.l.f. pinceau de fondu",
-  "vendor": "e.l.f.",
-  "rayon": "rayon:maquillage-pinceaux-eponges",
-  "sub": "sub:mk-accessoires",
-  "weight_g": 50,
-  "option": "Title",
-  "intro": "Un pinceau pour fondre et estomper le maquillage.",
-  "points": [
-   "Fondu parfait",
-   "Poils doux",
-   "Usage polyvalent"
-  ],
-  "seo_desc": "Un pinceau pour fondre et estomper le maquillage. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B01D1DRA3C",
-    "label": "Default Title",
-    "aed": 30.72,
-    "img": "https://m.media-amazon.com/images/I/51-aJzkowRL._AC_SL1500_.jpg"
-   }
-  ]
- },
- {
   "handle": "elf-pro-recourbe-cils",
   "title": "e.l.f. Pro recourbe-cils",
   "vendor": "e.l.f.",
@@ -1461,42 +1338,6 @@
     "label": "Default Title",
     "aed": 30.39,
     "img": "https://m.media-amazon.com/images/I/51BmOkk9k6L._AC_SL1500_.jpg"
-   }
-  ]
- },
- {
-  "handle": "essence-the-super-peptide-soin-levres-glossy-10-ml",
-  "title": "Essence The Super Peptide soin lèvres glossy, 10 ml",
-  "vendor": "essence",
-  "rayon": "rayon:maquillage-gloss-levres",
-  "sub": "sub:mk-levres",
-  "weight_g": 30,
-  "option": "Teinte",
-  "intro": "Un soin glossy pour les lèvres, au fini brillant lissant et à la touche de couleur.",
-  "points": [
-   "Effet lissant",
-   "Fini glossy",
-   "Touche de couleur"
-  ],
-  "seo_desc": "Un soin glossy pour les lèvres, au fini brillant lissant et à la touche de couleur. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B0DQ5C8QM8",
-    "label": "02 Pinkified!",
-    "aed": 15.0,
-    "img": "https://m.media-amazon.com/images/I/51rHTBEEjxL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B0GJQBTVT8",
-    "label": "05",
-    "aed": 17.0,
-    "img": "https://m.media-amazon.com/images/I/61fTtvXZ8yL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B0GJQF5RS9",
-    "label": "06",
-    "aed": 15.0,
-    "img": "https://m.media-amazon.com/images/I/61uCt8VNqfL._AC_SL1500_.jpg"
    }
   ]
  },
@@ -1701,30 +1542,6 @@
     "label": "20",
     "aed": 12.75,
     "img": "https://m.media-amazon.com/images/I/71sh8c8YZlL._AC_SL1500_.jpg"
-   }
-  ]
- },
- {
-  "handle": "essence-baby-got-glow-illuminateur-liquide-10-ml",
-  "title": "Essence Baby Got Glow illuminateur liquide, 10 ml",
-  "vendor": "essence",
-  "rayon": "rayon:maquillage-bronzer-eclat",
-  "sub": "sub:mk-joues",
-  "weight_g": 30,
-  "option": "Title",
-  "intro": "Un illuminateur liquide pour un éclat naturel sur les pommettes.",
-  "points": [
-   "Éclat naturel",
-   "Facile à estomper",
-   "Séchage rapide"
-  ],
-  "seo_desc": "Un illuminateur liquide pour un éclat naturel sur les pommettes. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B0CQKGYCNJ",
-    "label": "Default Title",
-    "aed": 11.37,
-    "img": "https://m.media-amazon.com/images/I/61wXoZ9ByuL._AC_SL1500_.jpg"
    }
   ]
  },
@@ -2761,105 +2578,6 @@
   ]
  },
  {
-  "handle": "e-l-f-hydrating-camo-concealer",
-  "extend": "e-l-f-hydrating-camo-concealer",
-  "title": "e.l.f. Hydrating Camo correcteur couvrant",
-  "vendor": "e.l.f.",
-  "rayon": "rayon:maquillage-anticernes",
-  "sub": "sub:mk-correcteurs",
-  "weight_g": 200,
-  "option": "Teinte",
-  "intro": "",
-  "points": [],
-  "seo_desc": "",
-  "variants": [
-   {
-    "asin": "B07ZR19DJC",
-    "label": "Light Beige",
-    "aed": 41.06,
-    "img": "https://m.media-amazon.com/images/I/51rmFxAo9pL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B07ZQZVMRW",
-    "label": "Light Ivory",
-    "aed": 48.6,
-    "img": "https://m.media-amazon.com/images/I/51boP0bIF4L._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B07ZR14WBZ",
-    "label": "Light Sand",
-    "aed": 48.99,
-    "img": "https://m.media-amazon.com/images/I/51HHN1HGgFL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B07ZR1DXGX",
-    "label": "Fair Warm",
-    "aed": 49.0,
-    "img": "https://m.media-amazon.com/images/I/511GYrzUABL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B085P3CCPQ",
-    "label": "Tan Sand",
-    "aed": 42.0,
-    "img": "https://m.media-amazon.com/images/I/61WxTGviNML._AC_SL1500_.jpg"
-   }
-  ]
- },
- {
-  "handle": "elf-16hr-camo-concealer-correcteur-6-ml",
-  "title": "e.l.f. 16HR Camo Concealer correcteur couvrant mat, 6 ml",
-  "vendor": "e.l.f.",
-  "rayon": "rayon:maquillage-anticernes",
-  "sub": "sub:mk-correcteurs",
-  "weight_g": 200,
-  "option": "Teinte",
-  "intro": "Le correcteur couvrant e.l.f. au fini mat, très pigmenté, pour cacher cernes, rougeurs et imperfections jusqu'à 16 heures.",
-  "points": [
-   "Couvrance totale, très pigmenté",
-   "Fini mat longue tenue (16 h)",
-   "Corrige, contourne et illumine"
-  ],
-  "seo_desc": "Le correcteur couvrant e.l.f. au fini mat, très pigmenté, pour cacher cernes, rougeurs et imperfections. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B07ZR1CQHS",
-    "label": "Light Ivory",
-    "aed": 48.23,
-    "img": "https://m.media-amazon.com/images/I/41YKOWgEpLS._AC_SL1000_.jpg"
-   },
-   {
-    "asin": "B07V78WB6B",
-    "label": "Light Sand",
-    "aed": 48.89,
-    "img": "https://m.media-amazon.com/images/I/61hV0ogNLoL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B07MWSRNQB",
-    "label": "Light Peach",
-    "aed": 54.0,
-    "img": "https://m.media-amazon.com/images/I/51oWnZQFZuL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B07MWSX7J3",
-    "label": "Medium Sand",
-    "aed": 44.0,
-    "img": "https://m.media-amazon.com/images/I/61tWx4O6AAL._AC_SL1500_.jpg"
-   },
-   {
-    "asin": "B08LHGJW76",
-    "label": "Tan Neutral",
-    "aed": 48.0,
-    "img": "https://m.media-amazon.com/images/I/41Rn9+WOkfS._AC_SL1000_.jpg"
-   },
-   {
-    "asin": "B07ZVWYPG6",
-    "label": "Tan Sand",
-    "aed": 44.0,
-    "img": "https://m.media-amazon.com/images/I/511jFJJ41YL._AC_SL1500_.jpg"
-   }
-  ]
- },
- {
   "handle": "maybelline-sky-high-mascara",
   "extend": "maybelline-sky-high-mascara",
   "title": "Maybelline Sky High mascara",
@@ -2980,6 +2698,1990 @@
     "label": "Gold Glitz (pailleté doré)",
     "aed": 73.93,
     "img": "https://m.media-amazon.com/images/I/71ZQ2JMhRIL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "e-l-f-camo-liquid-blush-4-ml",
+  "extend": "e-l-f-camo-liquid-blush-4-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B004IQNH9S",
+    "label": "Mint",
+    "aed": 40.2,
+    "img": "https://m.media-amazon.com/images/I/61haVjRnFeL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "e-l-f-glow-reviver-huile-a-levres-7-6-ml",
+  "extend": "e-l-f-glow-reviver-huile-a-levres-7-6-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0CMJZVT5P",
+    "label": "Honey Talks",
+    "aed": 41.77,
+    "img": "https://m.media-amazon.com/images/I/610BzlDTpDL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CLRPWT11",
+    "label": "Red Delicious",
+    "aed": 37.0,
+    "img": "https://m.media-amazon.com/images/I/615Nsg6BoML._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "revolution-pout-tint-3-ml",
+  "extend": "revolution-pout-tint-3-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0CT47M46T",
+    "label": "Pink",
+    "aed": 34.0,
+    "img": "https://m.media-amazon.com/images/I/71OIbd30ZaL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CT479B3G",
+    "label": "Purple",
+    "aed": 53.0,
+    "img": "https://m.media-amazon.com/images/I/71-aY71Ie-L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-sunkisser-blush-liquide-4-7-ml",
+  "extend": "maybelline-sunkisser-blush-liquide-4-7-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0CWRZ8QS8",
+    "label": "City Sizzle",
+    "aed": 28.15,
+    "img": "https://m.media-amazon.com/images/I/71148wsioRL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-paris-infaillible-more-than-concealer-anti-cernes-11-ml",
+  "extend": "loreal-paris-infaillible-more-than-concealer-anti-cernes-11-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B07MR3N2PK",
+    "label": "Biscuit",
+    "aed": 97.63,
+    "img": "https://m.media-amazon.com/images/I/51Rm19zNkIL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B09RQ6C54M",
+    "label": "328.5 - Creme Brulee",
+    "aed": 63.69,
+    "img": "https://m.media-amazon.com/images/I/51fJlrlaQ1L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07MR214BC",
+    "label": "320 - Porcelain",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/41CmjdoXrDL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B007P4ZGPI",
+    "label": "328 - Linen",
+    "aed": 61.0,
+    "img": "https://m.media-amazon.com/images/I/51fSis9Vj-L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B07N4CVQZC",
+    "label": "324 - Oatmeal",
+    "aed": 64.0,
+    "img": "https://m.media-amazon.com/images/I/612mEWVLkCL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07M9KG789",
+    "label": "332 Amber",
+    "aed": 57.56,
+    "img": "https://m.media-amazon.com/images/I/61Yxf6gNH1L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07N3Y6QZ7",
+    "label": "Fawn",
+    "aed": 64.0,
+    "img": "https://m.media-amazon.com/images/I/41EwV2rHV3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07MR3SZ8D",
+    "label": "325 - Bisque",
+    "aed": 68.23,
+    "img": "https://m.media-amazon.com/images/I/612xv5IlrzL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "tirtir-mask-fit-red-cushion",
+  "extend": "tirtir-mask-fit-red-cushion",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0D2L45BVX",
+    "label": "40N Cinnamon",
+    "aed": 45.22,
+    "img": "https://m.media-amazon.com/images/I/715vPe5pwML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D58H8PVY",
+    "label": "51N Fudge - 18g",
+    "aed": 29.1,
+    "img": "https://m.media-amazon.com/images/I/71d2EUY89sL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DBZKKG5H",
+    "label": "beige",
+    "aed": 81.45,
+    "img": "https://m.media-amazon.com/images/I/71qYxmRW4aL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D2L39Y4P",
+    "label": "Red",
+    "aed": 85.95,
+    "img": "https://m.media-amazon.com/images/I/71xjNRy+bbL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-superstay-matte-ink",
+  "extend": "maybelline-superstay-matte-ink",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B077NDT2ZQ",
+    "label": "60 Poet",
+    "aed": 65.59,
+    "img": "https://m.media-amazon.com/images/I/51u+qF3pHGL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07VFPNV4T",
+    "label": "Pathfinder",
+    "aed": 75.42,
+    "img": "https://m.media-amazon.com/images/I/513PgkN3MeL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0816PBHHF",
+    "label": "Warm Blush Pink",
+    "aed": 68.69,
+    "img": "https://m.media-amazon.com/images/I/41VVIKK9szL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0816PS5NR",
+    "label": "Light Fuchsia",
+    "aed": 49.99,
+    "img": "https://m.media-amazon.com/images/I/51oDKtmkyXL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07D7LXBQX",
+    "label": "120 Artist",
+    "aed": 79.04,
+    "img": "https://m.media-amazon.com/images/I/61rK9q-bBxL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-soft-matte-lip-cream-8-ml",
+  "extend": "nyx-soft-matte-lip-cream-8-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B00IAK9VGG",
+    "label": "Prague",
+    "aed": 39.5,
+    "img": "https://m.media-amazon.com/images/I/41KI0vqSqAL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B01A4BOYRO",
+    "label": "Purple",
+    "aed": 38.0,
+    "img": "https://m.media-amazon.com/images/I/41biUhkq+7L._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07B4QVY6P",
+    "label": "Deep Purple",
+    "aed": 74.19,
+    "img": "https://m.media-amazon.com/images/I/61-IJ1eIGRL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01C6VRCS8",
+    "label": "red",
+    "aed": 66.86,
+    "img": "https://m.media-amazon.com/images/I/41KtrC7tJOL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B019YRFDZ6",
+    "label": "Vancouver",
+    "aed": 42.98,
+    "img": "https://m.media-amazon.com/images/I/418y22IiMkL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B004LXJO68",
+    "label": "Stockholm",
+    "aed": 38.85,
+    "img": "https://m.media-amazon.com/images/I/61RZWIAFr6S._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B004LXMLFE",
+    "label": "Antwerp",
+    "aed": 52.56,
+    "img": "https://m.media-amazon.com/images/I/61+2z-IaBwS._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-buttermelt-blush-poudre",
+  "extend": "nyx-buttermelt-blush-poudre",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0CZ63J96Q",
+    "label": "tan",
+    "aed": 67.53,
+    "img": "https://m.media-amazon.com/images/I/71CZACiUZ1L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "l-oreal-paris-infaillible-matte-resistance-rouge-a-levres-liquide",
+  "extend": "l-oreal-paris-infaillible-matte-resistance-rouge-a-levres-liquide",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0CXF8HKL7",
+    "label": "600 First Kiss",
+    "aed": 99.48,
+    "img": "https://m.media-amazon.com/images/I/61qUYslROiL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "e-l-f-power-grip-dewy-setting-spray-80-ml",
+  "extend": "e-l-f-power-grip-dewy-setting-spray-80-ml",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B0GVGCKV53",
+    "label": "rose",
+    "aed": 60.0,
+    "img": "https://m.media-amazon.com/images/I/61cOzGB0WTL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "klar"
+ },
+ {
+  "handle": "stardw-pochette-zippee-fleurs-en-relief",
+  "extend": "stardw-pochette-zippee-fleurs-en-relief",
+  "option": "Coloris",
+  "variants": [
+   {
+    "asin": "B0C1NFTV9B",
+    "label": "Brown Leopard",
+    "aed": 49.87,
+    "img": "https://m.media-amazon.com/images/I/81JJMt8dExL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NJGL3L",
+    "label": "Green Mushrooms",
+    "aed": 41.81,
+    "img": "https://m.media-amazon.com/images/I/81ISpXOddNL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NLRLQ4",
+    "label": "Purple Flora",
+    "aed": 55.84,
+    "img": "https://m.media-amazon.com/images/I/81SjGy-iTqL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CHW8663R",
+    "label": "Purple Florals",
+    "aed": 55.34,
+    "img": "https://m.media-amazon.com/images/I/714xHsbWZEL._AC_SL1001_.jpg"
+   },
+   {
+    "asin": "B0C1NKK5T5",
+    "label": "Yellow Floral",
+    "aed": 39.0,
+    "img": "https://m.media-amazon.com/images/I/81RvwhQTWdL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NFSYLJ",
+    "label": "Red Mushroom",
+    "aed": 89.51,
+    "img": "https://m.media-amazon.com/images/I/81pfOboGf5L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NJB671",
+    "label": "Green Flowers",
+    "aed": 29.68,
+    "img": "https://m.media-amazon.com/images/I/81Yg3y8HdmL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DDBW44F9",
+    "label": "Berry Green",
+    "aed": 25.59,
+    "img": "https://m.media-amazon.com/images/I/71HXpbnHzjL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CHS547Y6",
+    "label": "Rainbow",
+    "aed": 30.91,
+    "img": "https://m.media-amazon.com/images/I/81Mywc1chvL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C3CM8PRD",
+    "label": "Colorful Stripes",
+    "aed": 55.08,
+    "img": "https://m.media-amazon.com/images/I/71lxxhkxCvL._AC_SL1097_.jpg"
+   },
+   {
+    "asin": "B0C1NHHNN9",
+    "label": "Pink Flowers",
+    "aed": 52.14,
+    "img": "https://m.media-amazon.com/images/I/81r50DjIKUL._AC_SL1445_.jpg"
+   },
+   {
+    "asin": "B0CBMRNHYW",
+    "label": "Oil Painting Style",
+    "aed": 65.1,
+    "img": "https://m.media-amazon.com/images/I/91GJNLcaFxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NGC2XJ",
+    "label": "Checkered",
+    "aed": 24.88,
+    "img": "https://m.media-amazon.com/images/I/81fb0Zq-aoL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C45T645R",
+    "label": "Yellow Mushroom",
+    "aed": 44.55,
+    "img": "https://m.media-amazon.com/images/I/91G0qpg-IxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D7MMDXW6",
+    "label": "Butterfly White",
+    "aed": 72.44,
+    "img": "https://m.media-amazon.com/images/I/8157+jtg6bL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NHP3PY",
+    "label": "Red Floral",
+    "aed": 29.87,
+    "img": "https://m.media-amazon.com/images/I/81I8QulsVIL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CKXRB6P5",
+    "label": "Rose Red",
+    "aed": 47.3,
+    "img": "https://m.media-amazon.com/images/I/71HKE-p7iZL._AC_SL1463_.jpg"
+   },
+   {
+    "asin": "B0C1NGF7C8",
+    "label": "Gray Leopard",
+    "aed": 28.99,
+    "img": "https://m.media-amazon.com/images/I/814fW9q8jsL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NJ77ZV",
+    "label": "Colorful Daisies",
+    "aed": 28.2,
+    "img": "https://m.media-amazon.com/images/I/81jmLzm5MwL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NJ99YL",
+    "label": "Embossed Flowers",
+    "aed": 31.0,
+    "img": "https://m.media-amazon.com/images/I/71VoxY7FVZL._AC_SL1239_.jpg"
+   },
+   {
+    "asin": "B0CHW9TVRM",
+    "label": "Tulip White",
+    "aed": 19.8,
+    "img": "https://m.media-amazon.com/images/I/61SSDpixFUL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NGTH14",
+    "label": "Vintage Flowers",
+    "aed": 57.11,
+    "img": "https://m.media-amazon.com/images/I/81j1zxL4lML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NGKT9G",
+    "label": "Garden",
+    "aed": 27.71,
+    "img": "https://m.media-amazon.com/images/I/81QyNVPVHSL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D7MLPQGG",
+    "label": "Butterfly Black",
+    "aed": 45.0,
+    "img": "https://m.media-amazon.com/images/I/81teVqtrNRL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CZKXZHJP",
+    "label": "Fresh",
+    "aed": 45.0,
+    "img": "https://m.media-amazon.com/images/I/81G5o8QAGjL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NHPWBY",
+    "label": "Pink Heart",
+    "aed": 31.0,
+    "img": "https://m.media-amazon.com/images/I/913LCWNZkaL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NHFFG6",
+    "label": "Green Flora",
+    "aed": 51.52,
+    "img": "https://m.media-amazon.com/images/I/81bohptsZUL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CCVQM5KX",
+    "label": "Dandelion Blue",
+    "aed": 54.26,
+    "img": "https://m.media-amazon.com/images/I/81xt3kNloLL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D87CM44B",
+    "label": "Berry",
+    "aed": 29.99,
+    "img": "https://m.media-amazon.com/images/I/81s39zsV+ML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CHW7NQBT",
+    "label": "Embossed Rose",
+    "aed": 30.09,
+    "img": "https://m.media-amazon.com/images/I/81PDR+3PHWL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NFVQF4",
+    "label": "White Flowers",
+    "aed": 90.58,
+    "img": "https://m.media-amazon.com/images/I/81SHaNZcurL._AC_SL1443_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "tirtir-waterism-tinted-lip-gloss-mini",
+  "extend": "tirtir-waterism-tinted-lip-gloss-mini",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DSBTRD2P",
+    "label": "07 Cassis Plum",
+    "aed": 35.2,
+    "img": "https://m.media-amazon.com/images/I/51LU8IlW+AL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0DSBVQR8T",
+    "label": "04 Fig Peach",
+    "aed": 35.2,
+    "img": "https://m.media-amazon.com/images/I/51XZAvLkeqL._AC_SL1080_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "elf-pinceau-de-fondu",
+  "extend": "elf-pinceau-de-fondu",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B07FL52RCJ",
+    "label": "Rose",
+    "aed": 41.18,
+    "img": "https://m.media-amazon.com/images/I/71WykxXu6ML._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Black"
+ },
+ {
+  "handle": "essence-baby-got-glow-illuminateur-liquide-10-ml",
+  "extend": "essence-baby-got-glow-illuminateur-liquide-10-ml",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B0CQKH7VC4",
+    "label": "10 Sassy in Silk",
+    "aed": 39.54,
+    "img": "https://m.media-amazon.com/images/I/51khkMYLC8L._AC_SL1200_.jpg"
+   }
+  ],
+  "first_label": "20 Rose and Shine"
+ },
+ {
+  "handle": "elf-16hr-camo-concealer-correcteur-6-ml",
+  "extend": "elf-16hr-camo-concealer-correcteur-6-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B07MWMSKQJ",
+    "label": "Fair Warm",
+    "aed": 43.79,
+    "img": "https://m.media-amazon.com/images/I/61EOHzGqtuL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08LHH6PJC",
+    "label": "Deep Candy",
+    "aed": 45.25,
+    "img": "https://m.media-amazon.com/images/I/41DwFxJzGCL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07MWTLT64",
+    "label": "medium beige",
+    "aed": 40.2,
+    "img": "https://m.media-amazon.com/images/I/61JxyhHcJVL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "revolution-kiss-drip-lip-tint-3-ml",
+  "extend": "revolution-kiss-drip-lip-tint-3-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0GQBCC1MQ",
+    "label": "Peach Fizz",
+    "aed": 46.0,
+    "img": "https://m.media-amazon.com/images/I/61MXOUD8oKL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-paris-infaillible-serum-teinte-24h",
+  "extend": "loreal-paris-infaillible-serum-teinte-24h",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0F2MQX83N",
+    "label": "1-2 ROSY LIGHT",
+    "aed": 60.24,
+    "img": "https://m.media-amazon.com/images/I/41qbZJ3j-oL._AC_SL1080_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-true-match-foundation-30-ml",
+  "extend": "loreal-true-match-foundation-30-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B01CQLIVS8",
+    "label": "Rose",
+    "aed": 77.45,
+    "img": "https://m.media-amazon.com/images/I/61vzyB8NwEL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH53P4V",
+    "label": "C8, Medium Deep",
+    "aed": 61.27,
+    "img": "https://m.media-amazon.com/images/I/61B5XQTfm+L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07CS444QJ",
+    "label": "9N Truffle",
+    "aed": 55.21,
+    "img": "https://m.media-amazon.com/images/I/51rCa9iXdsL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07ZH4FDSR",
+    "label": "No. 12.N Ebony",
+    "aed": 46.64,
+    "img": "https://m.media-amazon.com/images/I/71MHhxuSrDL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08XYK3NZM",
+    "label": "No, 11.N Cafe Profond",
+    "aed": 59.97,
+    "img": "https://m.media-amazon.com/images/I/51F5w+azGIL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCGZ5NZF",
+    "label": "W10 TRUE",
+    "aed": 68.43,
+    "img": "https://m.media-amazon.com/images/I/71KBU0w+2gL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCGX374T",
+    "label": "Medium Deep",
+    "aed": 69.52,
+    "img": "https://m.media-amazon.com/images/I/61QzDCeBM6L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH41Y8G",
+    "label": "W2.5",
+    "aed": 59.98,
+    "img": "https://m.media-amazon.com/images/I/61qu6zcmjpL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH2CZTJ",
+    "label": "C3, Light Medium",
+    "aed": 70.76,
+    "img": "https://m.media-amazon.com/images/I/61OEb2wnRcL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH6Y3D7",
+    "label": "N2, Light",
+    "aed": 64.67,
+    "img": "https://m.media-amazon.com/images/I/61cOefjV+WL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BFRV3GCS",
+    "label": "C5, Medium",
+    "aed": 67.2,
+    "img": "https://m.media-amazon.com/images/I/61ShxXjdNzL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH488X6",
+    "label": "C7, Medium Deep",
+    "aed": 71.28,
+    "img": "https://m.media-amazon.com/images/I/61iqdGMP2zL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH5PTQ3",
+    "label": "W3, Light Medium",
+    "aed": 51.93,
+    "img": "https://m.media-amazon.com/images/I/610-9cikGXL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01CQLIW78",
+    "label": "Cappucino 8N",
+    "aed": 70.16,
+    "img": "https://m.media-amazon.com/images/I/71jGz24DIcL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B015JBF1RQ",
+    "label": "Medium Beige",
+    "aed": 50.7,
+    "img": "https://m.media-amazon.com/images/I/61TDt7B+haL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BFRVQGXH",
+    "label": "N1, Light",
+    "aed": 74.36,
+    "img": "https://m.media-amazon.com/images/I/61tCOo29PlL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCGXNC3Z",
+    "label": "W9, Medium Deep",
+    "aed": 59.02,
+    "img": "https://m.media-amazon.com/images/I/61v1W8t3jUL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BFRVV836",
+    "label": "W5, Medium",
+    "aed": 58.17,
+    "img": "https://m.media-amazon.com/images/I/61Lu6Wbj3IL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH4MQ7Z",
+    "label": "C9",
+    "aed": 59.75,
+    "img": "https://m.media-amazon.com/images/I/61EqlVW4i7L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCJ1FM5W",
+    "label": "w10.5",
+    "aed": 82.89,
+    "img": "https://m.media-amazon.com/images/I/61jOqM3zP9L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01K7XNUVA",
+    "label": "Light, Pinkish-Beige",
+    "aed": 94.71,
+    "img": "https://m.media-amazon.com/images/I/51zm6K4vzxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0751M54C3",
+    "label": "8,5 W Toffee",
+    "aed": 76.41,
+    "img": "https://m.media-amazon.com/images/I/616N5WVDO3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07C2NKKW1",
+    "label": "Nr. 8R/8C",
+    "aed": 65.01,
+    "img": "https://m.media-amazon.com/images/I/61-gi6w96UL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH2G9HD",
+    "label": "N5",
+    "aed": 72.9,
+    "img": "https://m.media-amazon.com/images/I/61HkauHj47L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01GHP58C6",
+    "label": "Tan Skin Tone 10R Espresso",
+    "aed": 38.42,
+    "img": "https://m.media-amazon.com/images/I/61oM7BPVvTL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH4W84N",
+    "label": "C1.5, Light",
+    "aed": 60.67,
+    "img": "https://m.media-amazon.com/images/I/61QMWGaex9L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01GHP57S6",
+    "label": "9R Deep Cool Tan Skin Tone",
+    "aed": 48.52,
+    "img": "https://m.media-amazon.com/images/I/51uxX+oSdGL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07XNM7BQT",
+    "label": "Desert (6.5.N)",
+    "aed": 56.28,
+    "img": "https://m.media-amazon.com/images/I/61C5s+uYPCL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH2ZL1X",
+    "label": "N0.5",
+    "aed": 58.85,
+    "img": "https://m.media-amazon.com/images/I/61moGAyL7eL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH33BRJ",
+    "label": "C2.5, Light Medium",
+    "aed": 61.07,
+    "img": "https://m.media-amazon.com/images/I/61TYh7cu7AL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCGZ5KRL",
+    "label": "C1, Light",
+    "aed": 62.13,
+    "img": "https://m.media-amazon.com/images/I/610pHKLLVAL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH357LC",
+    "label": "W4, Light Medium",
+    "aed": 77.76,
+    "img": "https://m.media-amazon.com/images/I/61dP+BMqb7L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0751NGPVX",
+    "label": "9.5W Mahogany",
+    "aed": 68.49,
+    "img": "https://m.media-amazon.com/images/I/51SPfFbt4UL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH31JQW",
+    "label": "W6",
+    "aed": 59.98,
+    "img": "https://m.media-amazon.com/images/I/61HV1xUVd0L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH2254Q",
+    "label": "C6, Medium",
+    "aed": 69.05,
+    "img": "https://m.media-amazon.com/images/I/61+fkpoIUOL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCGZZ87B",
+    "label": "W8, Medium Deep",
+    "aed": 52.72,
+    "img": "https://m.media-amazon.com/images/I/613z-tEBwWL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B013P9MKMI",
+    "label": "No. 4.N Beige",
+    "aed": 66.7,
+    "img": "https://m.media-amazon.com/images/I/61cWRPMyt3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH4G43F",
+    "label": "W4.5, Light Medium",
+    "aed": 57.91,
+    "img": "https://m.media-amazon.com/images/I/61HAP7Iu0ML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH5WVW6",
+    "label": "N4",
+    "aed": 59.98,
+    "img": "https://m.media-amazon.com/images/I/61HQORM1HlL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH6GVJ1",
+    "label": "C2",
+    "aed": 56.87,
+    "img": "https://m.media-amazon.com/images/I/61AhfAQ0FgL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH5X963",
+    "label": "Light",
+    "aed": 59.88,
+    "img": "https://m.media-amazon.com/images/I/61Yl4kIwK3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH4XLDD",
+    "label": "N6, Medium",
+    "aed": 63.0,
+    "img": "https://m.media-amazon.com/images/I/61+EaqclonL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCGZZ62V",
+    "label": "Light medium",
+    "aed": 56.51,
+    "img": "https://m.media-amazon.com/images/I/61RZCypbaYL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-fat-oil-lip-drip-4-8-ml",
+  "extend": "nyx-fat-oil-lip-drip-4-8-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0BL8J88L1",
+    "label": "black / black",
+    "aed": 30.0,
+    "img": "https://m.media-amazon.com/images/I/61mr3EQxl0L._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0BL8CPW6R",
+    "label": "brown",
+    "aed": 31.0,
+    "img": "https://m.media-amazon.com/images/I/51ZIbBOnbDL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0BL8HY2QP",
+    "label": "flower butterfly lily:pink",
+    "aed": 31.0,
+    "img": "https://m.media-amazon.com/images/I/61-H2fFdM1L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-make-me-brow-eyebrow-gel-mascara-3-8-ml",
+  "extend": "essence-make-me-brow-eyebrow-gel-mascara-3-8-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DQDFMG45",
+    "label": "08 Black Brows",
+    "aed": 37.54,
+    "img": "https://m.media-amazon.com/images/I/61jas4pnloL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-gentle-vitamin-c-serum-30-ml",
+  "extend": "dr-althea-gentle-vitamin-c-serum-30-ml",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B0C1MZ3RPH",
+    "label": "Vitamin C Boosting RENEWED",
+    "aed": 62.34,
+    "img": "https://m.media-amazon.com/images/I/61F7nG+Gm9L._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Gentle Vitamin C"
+ },
+ {
+  "handle": "nyx-epic-wear-liner-stick",
+  "extend": "nyx-epic-wear-liner-stick",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B08B22KXVD",
+    "label": "Dusty Mauve",
+    "aed": 51.98,
+    "img": "https://m.media-amazon.com/images/I/51CHBxts9AL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08B23FD8F",
+    "label": "Magenta Shock",
+    "aed": 40.0,
+    "img": "https://m.media-amazon.com/images/I/615GKKIVMML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0856DKH9M",
+    "label": "r.blue",
+    "aed": 61.0,
+    "img": "https://m.media-amazon.com/images/I/61HKBUpXyLL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "l-oreal-paris-telescopic-mascara-noir",
+  "extend": "l-oreal-paris-telescopic-mascara-noir",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B004BCZ5SU",
+    "label": "Washable Black",
+    "aed": 66.98,
+    "img": "https://m.media-amazon.com/images/I/61We5mY8dsL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-make-em-wonder-fond-de-teint-mat-24h-30-ml",
+  "extend": "nyx-make-em-wonder-fond-de-teint-mat-24h-30-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0FZCFPXS6",
+    "label": "28 Cinnamon",
+    "aed": 76.94,
+    "img": "https://m.media-amazon.com/images/I/615Cb1OdNjL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-cant-stop-wont-stop-correcteur-contour",
+  "extend": "nyx-cant-stop-wont-stop-correcteur-contour",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B07KBCRMSD",
+    "label": "Tan",
+    "aed": 65.71,
+    "img": "https://m.media-amazon.com/images/I/41XemMrLhXL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07KBX3BS8",
+    "label": "light",
+    "aed": 41.63,
+    "img": "https://m.media-amazon.com/images/I/61AUzlZDfoL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07KB9XT4Q",
+    "label": "gold**",
+    "aed": 54.94,
+    "img": "https://m.media-amazon.com/images/I/51gSDbxjzqL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07KBLB984",
+    "label": "Golden Honey",
+    "aed": 87.94,
+    "img": "https://m.media-amazon.com/images/I/51H2MAsxfWL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "medicube-jelly-mist-serum-pink-pdrn-100-ml",
+  "extend": "medicube-jelly-mist-serum-pink-pdrn-100-ml",
+  "option": "Parfum",
+  "variants": [
+   {
+    "asin": "B0FYN9CJKC",
+    "label": "PDRN Collagen 2.02 fl.oz",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/61dJ3ERlczL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "PDRN Collagen 3.38 fl.oz"
+ },
+ {
+  "handle": "essence-i-love-extreme-mascara-volume-12-ml",
+  "extend": "essence-i-love-extreme-mascara-volume-12-ml",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B012XYSK1G",
+    "label": "Black Waterproof",
+    "aed": 15.0,
+    "img": "https://m.media-amazon.com/images/I/61ahnYKLPvL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Black"
+ },
+ {
+  "handle": "revolution-anticernes-conceal-define-irl-filter",
+  "extend": "revolution-anticernes-conceal-define-irl-filter",
+  "option": "Modèle",
+  "variants": [
+   {
+    "asin": "B08CTCXG31",
+    "label": "F16.5",
+    "aed": 83.98,
+    "img": "https://m.media-amazon.com/images/I/71NHmMMe2hL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B091CPVQZ9",
+    "label": "F6",
+    "aed": 81.0,
+    "img": "https://m.media-amazon.com/images/I/61HgR4cfJTL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08GJBZF3R",
+    "label": "F1",
+    "aed": 66.64,
+    "img": "https://m.media-amazon.com/images/I/61hx8WKg87L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B079DQT2YW",
+    "label": "C14",
+    "aed": 59.9,
+    "img": "https://m.media-amazon.com/images/I/617YBbx2-JS._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07KV3B4VD",
+    "label": "F10.5",
+    "aed": 38.76,
+    "img": "https://m.media-amazon.com/images/I/41qKyXCT+mL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B079DQ64W9",
+    "label": "C4",
+    "aed": 50.0,
+    "img": "https://m.media-amazon.com/images/I/714iqAZqx1S._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B079DQ4SX1",
+    "label": "C9",
+    "aed": 49.68,
+    "img": "https://m.media-amazon.com/images/I/71fZsvix1SS._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08GM1QTDQ",
+    "label": "Universal",
+    "aed": 65.85,
+    "img": "https://m.media-amazon.com/images/I/5169nHuggNL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07KV3B4VP",
+    "label": "Dark with red undertone",
+    "aed": 57.0,
+    "img": "https://m.media-amazon.com/images/I/71AmUk3mzOS._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B078YDRH72",
+    "label": "bright",
+    "aed": 36.98,
+    "img": "https://m.media-amazon.com/images/I/71zoz2z86WS._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07KV9FFD2",
+    "label": "F7",
+    "aed": 68.04,
+    "img": "https://m.media-amazon.com/images/I/61hQu8N9deL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07N9C1GGJ",
+    "label": "c8.5",
+    "aed": 58.93,
+    "img": "https://m.media-amazon.com/images/I/71KjsE8EGqS._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07KVBMCVS",
+    "label": "F6.5",
+    "aed": 87.58,
+    "img": "https://m.media-amazon.com/images/I/717f-pk1+AS._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-sunkisser-enlumineur-liquide-4-7-ml",
+  "extend": "maybelline-sunkisser-enlumineur-liquide-4-7-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DGQTYZYG",
+    "label": "Rose Gold",
+    "aed": 22.6,
+    "img": "https://m.media-amazon.com/images/I/51O3rreyMZL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-paris-infaillible-laque-resistance-rouge-a-levres-liquide",
+  "extend": "loreal-paris-infaillible-laque-resistance-rouge-a-levres-liquide",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DXGVWJ1C",
+    "label": "Red Bisou",
+    "aed": 85.0,
+    "img": "https://m.media-amazon.com/images/I/51z5SAQ1F3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DXGCRJW1",
+    "label": "Le Nu Rose",
+    "aed": 85.49,
+    "img": "https://m.media-amazon.com/images/I/41dm+4ZvT4L._AC_SL1280_.jpg"
+   },
+   {
+    "asin": "B0DXGG8NMZ",
+    "label": "Pink Oulala",
+    "aed": 49.5,
+    "img": "https://m.media-amazon.com/images/I/518L-xJvbaL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DXG941LG",
+    "label": "Cafe Parisien",
+    "aed": 99.0,
+    "img": "https://m.media-amazon.com/images/I/51IRjnySRmL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DXGLP4XL",
+    "label": "Berry Bordeaux",
+    "aed": 76.33,
+    "img": "https://m.media-amazon.com/images/I/51ixu9IdoGL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DXGZ2ZR7",
+    "label": "Drink In Rose",
+    "aed": 99.0,
+    "img": "https://m.media-amazon.com/images/I/51zDy6dPWbL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "rom-nd-juicy-lasting-tint",
+  "extend": "rom-nd-juicy-lasting-tint",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0C2TN3FZR",
+    "label": "31 BARE APRICOT",
+    "aed": 98.4,
+    "img": "https://m.media-amazon.com/images/I/61pP7tVkRvL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0B2RG29WD",
+    "label": "Milk Grocery (28 BARE FIG)",
+    "aed": 75.85,
+    "img": "https://m.media-amazon.com/images/I/51CsgGBaHLL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0923ZBKSK",
+    "label": "Pink/Grapefruit",
+    "aed": 73.84,
+    "img": "https://m.media-amazon.com/images/I/51xzMJ0kUtL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B081S1CPZ3",
+    "label": "Purple",
+    "aed": 60.0,
+    "img": "https://m.media-amazon.com/images/I/61mMWa16sfL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08MTXNFQ1",
+    "label": "Deep Sangria",
+    "aed": 63.83,
+    "img": "https://m.media-amazon.com/images/I/61E4xt6VLML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C2TN72H6",
+    "label": "BARE VINE",
+    "aed": 88.79,
+    "img": "https://m.media-amazon.com/images/I/51Md-kG-rXL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07ZKC767Z",
+    "label": "#12 Cherry Bomb",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/718XEkPr-XL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B087BHZQQV",
+    "label": "LITCHI CORAL",
+    "aed": 55.97,
+    "img": "https://m.media-amazon.com/images/I/418X8sw5QgL._AC_SL1024_.jpg"
+   },
+   {
+    "asin": "B0B2RK3R85",
+    "label": "29 PAPAYA JAM",
+    "aed": 59.13,
+    "img": "https://m.media-amazon.com/images/I/41pO--T3kSL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B08MTQMHGT",
+    "label": "18 MULLED PEACH",
+    "aed": 56.11,
+    "img": "https://m.media-amazon.com/images/I/610wQLskqVL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0924128FW",
+    "label": "Red with a touch of white",
+    "aed": 62.02,
+    "img": "https://m.media-amazon.com/images/I/61hX1CL94iL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-infallible-32h-fresh-wear-foundation",
+  "extend": "loreal-infallible-32h-fresh-wear-foundation",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B09QCXGW47",
+    "label": "225 Beige Sand",
+    "aed": 99.73,
+    "img": "https://m.media-amazon.com/images/I/415NYn9J3bL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07D7LSG6M",
+    "label": "365 Deep Golden",
+    "aed": 66.25,
+    "img": "https://m.media-amazon.com/images/I/51M8RcUseVL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07DSSQYSL",
+    "label": "110 cool",
+    "aed": 75.0,
+    "img": "https://m.media-amazon.com/images/I/61IEXImwIdL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07D7QR973",
+    "label": "375 Deep Amber",
+    "aed": 83.88,
+    "img": "https://m.media-amazon.com/images/I/51gBOTzJYIS._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07DSHXN5P",
+    "label": "320 Toffee",
+    "aed": 97.0,
+    "img": "https://m.media-amazon.com/images/I/41y80BNddpL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-suede-matte-lip-liner-1-g",
+  "extend": "nyx-suede-matte-lip-liner-1-g",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B07GXGLQQ7",
+    "label": "Brown",
+    "aed": 41.42,
+    "img": "https://m.media-amazon.com/images/I/41s4l99pPeL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B06VXDV35C",
+    "label": "Amethyst",
+    "aed": 49.49,
+    "img": "https://m.media-amazon.com/images/I/411vIO9rgCL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B06WD76Q85",
+    "label": "Orange County 05",
+    "aed": 33.0,
+    "img": "https://m.media-amazon.com/images/I/51qLKduOQeL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07GXGC4BL",
+    "label": "STFU 17",
+    "aed": 32.34,
+    "img": "https://m.media-amazon.com/images/I/61+SLHO1iKL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B06WRVYTV3",
+    "label": "Sao Paulo 29",
+    "aed": 70.0,
+    "img": "https://m.media-amazon.com/images/I/51odTftzWIL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-bare-with-me-hydrating-jelly-primer-40-ml",
+  "extend": "nyx-bare-with-me-hydrating-jelly-primer-40-ml",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B08MRF16MK",
+    "label": "Peach Tinted",
+    "aed": 43.85,
+    "img": "https://m.media-amazon.com/images/I/71sa06GuzIL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Bare With Me Jelly"
+ },
+ {
+  "handle": "nyx-jumbo-eye-pencil",
+  "extend": "nyx-jumbo-eye-pencil",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B002QI4ST8",
+    "label": "636 Donut (Lilac)",
+    "aed": 29.83,
+    "img": "https://m.media-amazon.com/images/I/81KWYOI9O+L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI6KYE",
+    "label": "642 Eggplant (Violet)",
+    "aed": 38.65,
+    "img": "https://m.media-amazon.com/images/I/512Tf1MLTqL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI2V0Q",
+    "label": "Frosting",
+    "aed": 39.48,
+    "img": "https://m.media-amazon.com/images/I/51PmTAHHePL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI2V3S",
+    "label": "639 Cupcake",
+    "aed": 35.93,
+    "img": "https://m.media-amazon.com/images/I/81jCZmUAMlL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0B5814DJP",
+    "label": "Milk and Black Bean",
+    "aed": 65.92,
+    "img": "https://m.media-amazon.com/images/I/61uOsFs7NtL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI4SW0",
+    "label": "Blue",
+    "aed": 42.42,
+    "img": "https://m.media-amazon.com/images/I/510qCjnTzFL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI8KYW",
+    "label": "635 Sherbet",
+    "aed": 35.98,
+    "img": "https://m.media-amazon.com/images/I/51jMgU05uqL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI4SVG",
+    "label": "Frappe",
+    "aed": 30.47,
+    "img": "https://m.media-amazon.com/images/I/51WT7LhCK8L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI2V06",
+    "label": "Iced Latte",
+    "aed": 25.64,
+    "img": "https://m.media-amazon.com/images/I/51R3d5vwApL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI8LFA",
+    "label": "green",
+    "aed": 36.2,
+    "img": "https://m.media-amazon.com/images/I/81twfzZXmYL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-skin-focus-fond-de-teint-poudre",
+  "extend": "sheglam-skin-focus-fond-de-teint-poudre",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0CG974TFJ",
+    "label": "Warm Vanilla",
+    "aed": 83.6,
+    "img": "https://m.media-amazon.com/images/I/61IW4-mTt9L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "revolution-pout-bomb-gloss-repulpant",
+  "extend": "revolution-pout-bomb-gloss-repulpant",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B087S7Y983",
+    "label": "Glaze Clear",
+    "aed": 54.55,
+    "img": "https://m.media-amazon.com/images/I/61nQoWPPgML._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "skin1004-madagascar-centella-retinol-0-2-boosting-shot-ampoule-30-ml",
+  "extend": "skin1004-madagascar-centella-retinol-0-2-boosting-shot-ampoule-30-ml",
+  "option": "Parfum",
+  "variants": [
+   {
+    "asin": "B0FDTVXBXS",
+    "label": "Unscented",
+    "aed": 89.45,
+    "img": "https://m.media-amazon.com/images/I/51UPFQxc8GL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Retinol 0.2%"
+ },
+ {
+  "handle": "peripera-ink-velvet-lip-tint",
+  "extend": "peripera-ink-velvet-lip-tint",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DNF336YC",
+    "label": "029 COCOA NUDE (NEW)",
+    "aed": 58.94,
+    "img": "https://m.media-amazon.com/images/I/614A9rEazaL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09PYMVKGT",
+    "label": "Strawberry Nude",
+    "aed": 54.94,
+    "img": "https://m.media-amazon.com/images/I/51dYSw0FRJL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DMW5LC3D",
+    "label": "CLASSY PLUM ROSE (#20)",
+    "aed": 57.74,
+    "img": "https://m.media-amazon.com/images/I/61GUTJT57SL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DK6ZPTD8",
+    "label": "02 CELEB DEEP ROSE",
+    "aed": 47.0,
+    "img": "https://m.media-amazon.com/images/I/61DH+w2UB-L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09PYMSK7Q",
+    "label": "Nude",
+    "aed": 49.94,
+    "img": "https://m.media-amazon.com/images/I/61rhrsAgR7L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0F24KHBGW",
+    "label": "25 CINNAMON NUDE",
+    "aed": 82.0,
+    "img": "https://m.media-amazon.com/images/I/61bQx9r+z1L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DK4TH16T",
+    "label": "MAUVEFUL NUDE (#28)",
+    "aed": 58.0,
+    "img": "https://m.media-amazon.com/images/I/517hfxKzdgL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DNF61M41",
+    "label": "PINK BEIGE NUDE (#45)",
+    "aed": 63.15,
+    "img": "https://m.media-amazon.com/images/I/51NFuR5cCRL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DK8BLMPR",
+    "label": "WELL-MADE NUDE (#26)",
+    "aed": 59.54,
+    "img": "https://m.media-amazon.com/images/I/61h8WsjhoSL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DHRRZS78",
+    "label": "41 COOL OFF ROSY",
+    "aed": 57.98,
+    "img": "https://m.media-amazon.com/images/I/51cNCQ7fwrL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DNF59LQZ",
+    "label": "HEART FUCHSIA PINK (#16)",
+    "aed": 60.88,
+    "img": "https://m.media-amazon.com/images/I/61zAa5q2rdL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0F24KRFZX",
+    "label": "023 Nutty Nude",
+    "aed": 59.49,
+    "img": "https://m.media-amazon.com/images/I/61NU6wP5rHL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DK6X2Z7G",
+    "label": "18 STAR CILM PINK",
+    "aed": 61.88,
+    "img": "https://m.media-amazon.com/images/I/61Maj-PvjKL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09J14XLCY",
+    "label": "022 BOUQUET NUDE",
+    "aed": 50.95,
+    "img": "https://m.media-amazon.com/images/I/51O7ylWy65L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07V2YGJV6",
+    "label": "red",
+    "aed": 64.62,
+    "img": "https://m.media-amazon.com/images/I/61Btf-1OwiL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DHRBHKV4",
+    "label": "40 CALM ROSY",
+    "aed": 59.85,
+    "img": "https://m.media-amazon.com/images/I/61I-+1Xbt1L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DK6YX3HG",
+    "label": "031 NUDE WINE (NEW)",
+    "aed": 58.08,
+    "img": "https://m.media-amazon.com/images/I/61711-QaFlL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0B2QWRQVL",
+    "label": "pink",
+    "aed": 44.99,
+    "img": "https://m.media-amazon.com/images/I/51mg9Qu+qcL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09HMSRHYV",
+    "label": "Coral Red",
+    "aed": 80.0,
+    "img": "https://m.media-amazon.com/images/I/614O3Umy2uL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09PYLBZJN",
+    "label": "Cinnamon Nude",
+    "aed": 47.0,
+    "img": "https://m.media-amazon.com/images/I/61bQx9r+z1L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DNF6G92L",
+    "label": "CHESTNUT NUDE (#44)",
+    "aed": 82.0,
+    "img": "https://m.media-amazon.com/images/I/51Yo8VzliZL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DHRS81DQ",
+    "label": "VITALITY CORAL RED (#21)",
+    "aed": 59.37,
+    "img": "https://m.media-amazon.com/images/I/61RlY1x064L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0FT7HF11G",
+    "label": "Last RED (#49)",
+    "aed": 78.1,
+    "img": "https://m.media-amazon.com/images/I/61chywgVxpL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09PYSKXFL",
+    "label": "Milky Nude",
+    "aed": 56.2,
+    "img": "https://m.media-amazon.com/images/I/61FzTy1QVGL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DNF5B33N",
+    "label": "CLASSIC NUDE (#30)",
+    "aed": 62.91,
+    "img": "https://m.media-amazon.com/images/I/61v78-p5VJL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0F24LLLS5",
+    "label": "24 Milky Nude",
+    "aed": 71.84,
+    "img": "https://m.media-amazon.com/images/I/61FzTy1QVGL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DLNMB8GH",
+    "label": "BOUQUET NUIDE(#22)",
+    "aed": 64.99,
+    "img": "https://m.media-amazon.com/images/I/61dFNrazCWL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0F24J2DDN",
+    "label": "CAFFEINE NUDE (#43)",
+    "aed": 60.16,
+    "img": "https://m.media-amazon.com/images/I/51lUZAwC9QL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B08XWHJLT6",
+    "label": "17 OLD",
+    "aed": 44.94,
+    "img": "https://m.media-amazon.com/images/I/615i-YKxjFL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09J14K5T6",
+    "label": "Nutty Nude",
+    "aed": 46.96,
+    "img": "https://m.media-amazon.com/images/I/61KHR5AJ7HL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "e-l-f-hydrating-camo-concealer",
+  "extend": "e-l-f-hydrating-camo-concealer",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B085P2FRHT",
+    "label": "brunette",
+    "aed": 59.12,
+    "img": "https://m.media-amazon.com/images/I/61nuVal9cFL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07ZR18532",
+    "label": "Peach Medium",
+    "aed": 41.0,
+    "img": "https://m.media-amazon.com/images/I/516TbCT2koL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B085P2VVKV",
+    "label": "Brown",
+    "aed": 40.53,
+    "img": "https://m.media-amazon.com/images/I/61tvVAk6-TL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B085P2924W",
+    "label": "Medium Neutral",
+    "aed": 61.1,
+    "img": "https://m.media-amazon.com/images/I/51PAcw1oefL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07ZR15BY5",
+    "label": "Medium Beige",
+    "aed": 40.53,
+    "img": "https://m.media-amazon.com/images/I/51MjdOA3WcL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "revlon-colorstay-foundation-peau-mixte-a-grasse-spf-15-30-ml",
+  "extend": "revlon-colorstay-foundation-peau-mixte-a-grasse-spf-15-30-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B07GF9N4HZ",
+    "label": "cashew",
+    "aed": 76.48,
+    "img": "https://m.media-amazon.com/images/I/71WHuaHP0eL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maitys-lot-de-12-houppettes-triangle-noires",
+  "extend": "maitys-lot-de-12-houppettes-triangle-noires",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B09P4P9H3T",
+    "label": "Black, White, Pink",
+    "aed": 10.49,
+    "img": "https://m.media-amazon.com/images/I/61vhqFWw9mL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Black, Small"
+ },
+ {
+  "handle": "tirtir-niacinamide-20-serum-30-ml",
+  "extend": "tirtir-niacinamide-20-serum-30-ml",
+  "option": "Parfum",
+  "variants": [
+   {
+    "asin": "B0DZNSTMY9",
+    "label": "Azelaic",
+    "aed": 74.25,
+    "img": "https://m.media-amazon.com/images/I/41iXLy4MtXL._AC_SL1080_.jpg"
+   }
+  ],
+  "first_label": "Unscented"
+ },
+ {
+  "handle": "revolution-pout-lip-gloss-et-stick",
+  "extend": "revolution-pout-lip-gloss-et-stick",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0F94G7VDY",
+    "label": "Cherrylicious",
+    "aed": 49.8,
+    "img": "https://m.media-amazon.com/images/I/61Oh7VSM-xL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-paris-infaillible-grip-eye-liner-gel-automatique-noir",
+  "extend": "loreal-paris-infaillible-grip-eye-liner-gel-automatique-noir",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B09NQGNVMB",
+    "label": "Brown Denim",
+    "aed": 28.75,
+    "img": "https://m.media-amazon.com/images/I/41Ze8IDlZfL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B09NQGQ472",
+    "label": "Green",
+    "aed": 63.14,
+    "img": "https://m.media-amazon.com/images/I/31PVuNUDFJL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-fit-me-matte-poreless-foundation",
+  "extend": "maybelline-fit-me-matte-poreless-foundation",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B01NAMG86Z",
+    "label": "Sun Beige",
+    "aed": 57.34,
+    "img": "https://m.media-amazon.com/images/I/610zZW2FjjL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01N6K5YUZ",
+    "label": "104 Soft Ivory",
+    "aed": 59.11,
+    "img": "https://m.media-amazon.com/images/I/51r-w-QXiJL._AC_SL1130_.jpg"
+   },
+   {
+    "asin": "B01GHP583K",
+    "label": "105 Matural Ivory",
+    "aed": 39.69,
+    "img": "https://m.media-amazon.com/images/I/61TyT4pfCtL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B078J4QTXY",
+    "label": "tan",
+    "aed": 65.45,
+    "img": "https://m.media-amazon.com/images/I/515ZdbQy2xL._AC_SL1130_.jpg"
+   },
+   {
+    "asin": "B01N0U5SUK",
+    "label": "Caramel",
+    "aed": 68.36,
+    "img": "https://m.media-amazon.com/images/I/61UKGgYdefL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B078J6B8YB",
+    "label": "364 Deep Bronze",
+    "aed": 58.0,
+    "img": "https://m.media-amazon.com/images/I/510DKEozGCL._AC_SL1130_.jpg"
+   },
+   {
+    "asin": "B01LQBJJ8U",
+    "label": "Brown with Subtom Warmes",
+    "aed": 67.89,
+    "img": "https://m.media-amazon.com/images/I/61-mrHcOGpL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B076SBVTQY",
+    "label": "Rich Tan",
+    "aed": 73.58,
+    "img": "https://m.media-amazon.com/images/I/61k2lv++N3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B078J1Q7SG",
+    "label": "242 Light Honey",
+    "aed": 66.0,
+    "img": "https://m.media-amazon.com/images/I/419Tq+iwn7L._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-true-match-lumi-glotion-40-ml",
+  "extend": "loreal-true-match-lumi-glotion-40-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B074PTZL9L",
+    "label": "Deep",
+    "aed": 73.55,
+    "img": "https://m.media-amazon.com/images/I/71gc9mNcPVL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B074PTZCNW",
+    "label": "Light Glow",
+    "aed": 73.07,
+    "img": "https://m.media-amazon.com/images/I/61la3CTLK4L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B074PQ14XV",
+    "label": "gold",
+    "aed": 70.0,
+    "img": "https://m.media-amazon.com/images/I/61+-BhX7NxL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "wet-n-wild-megaglo-poudre-illuminatrice-blossom-glow",
+  "extend": "wet-n-wild-megaglo-poudre-illuminatrice-blossom-glow",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B071DTM5L8",
+    "label": "Precious Petals",
+    "aed": 16.5,
+    "img": "https://m.media-amazon.com/images/I/71RJ85Paf8L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-duck-plump-gloss-repulpant",
+  "extend": "nyx-duck-plump-gloss-repulpant",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DM9MMWQ8",
+    "label": "silver",
+    "aed": 44.39,
+    "img": "https://m.media-amazon.com/images/I/81pMtHKfixL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CM57Q316",
+    "label": "PICK ME PINK",
+    "aed": 35.79,
+    "img": "https://m.media-amazon.com/images/I/71a3Kk4fSxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DM9PHJGM",
+    "label": "Plump",
+    "aed": 40.2,
+    "img": "https://m.media-amazon.com/images/I/81bQXf9NPfL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DM9L5DYZ",
+    "label": "orange",
+    "aed": 61.04,
+    "img": "https://m.media-amazon.com/images/I/81mXn2II8oL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-mascara-2-en-1-volume-et-longueur-waterproof",
+  "extend": "sheglam-mascara-2-en-1-volume-et-longueur-waterproof",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B0G2XTCC6Y",
+    "label": "24k Black",
+    "aed": 29.99,
+    "img": "https://m.media-amazon.com/images/I/51VwfXbEXUL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DSKZ9SHR",
+    "label": "Waterproof Macchiato",
+    "aed": 28.0,
+    "img": "https://m.media-amazon.com/images/I/61WgxDlqf0L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GVX5J3X7",
+    "label": "Tubing Black",
+    "aed": 24.99,
+    "img": "https://m.media-amazon.com/images/I/61z7+EXoqJL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DSL3R8JW",
+    "label": "Waterproof Blue",
+    "aed": 29.99,
+    "img": "https://m.media-amazon.com/images/I/51rEnO7eN7L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DSL4MT26",
+    "label": "Waterproof Burgundy",
+    "aed": 31.4,
+    "img": "https://m.media-amazon.com/images/I/51zpMJB1fJL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0C6KRJK7G",
+    "label": "black",
+    "aed": 24.99,
+    "img": "https://m.media-amazon.com/images/I/51kCwkIzWeL._AC_SL1200_.jpg"
+   }
+  ],
+  "first_label": "Waterproof Black"
+ },
+ {
+  "handle": "sheglam-matte-fresh-spray-fixateur",
+  "extend": "sheglam-matte-fresh-spray-fixateur",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B0CWL6G5RD",
+    "label": "Green",
+    "aed": 23.75,
+    "img": "https://m.media-amazon.com/images/I/51ZpsJbcd8L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DPG1MVZX",
+    "label": "purple",
+    "aed": 31.99,
+    "img": "https://m.media-amazon.com/images/I/51cemgw+fpL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Yellow"
+ },
+ {
+  "handle": "tirtir-reflect-glow-prep-primer-30-ml",
+  "extend": "tirtir-reflect-glow-prep-primer-30-ml",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B0GPX4WJD8",
+    "label": "White",
+    "aed": 96.8,
+    "img": "https://m.media-amazon.com/images/I/51lR-buuosL._AC_SL1080_.jpg"
+   }
+  ],
+  "first_label": "Red"
+ },
+ {
+  "handle": "eachy-trousse-maquillage-ouverture-a-plat-taille-m",
+  "extend": "eachy-trousse-maquillage-ouverture-a-plat-taille-m",
+  "option": "Coloris",
+  "variants": [
+   {
+    "asin": "B0C1B86935",
+    "label": "White-4",
+    "aed": 42.0,
+    "img": "https://m.media-amazon.com/images/I/71rLwaQxADL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BRR6Z13D",
+    "label": "Pink",
+    "aed": 42.0,
+    "img": "https://m.media-amazon.com/images/I/61gviL-J6oL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C9PXS9LX",
+    "label": "G-Pink",
+    "aed": 65.0,
+    "img": "https://m.media-amazon.com/images/I/61J-lMZcRVL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-hydra-kiss-encre-levres-4-ml",
+  "extend": "essence-hydra-kiss-encre-levres-4-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0FLQ47MF8",
+    "label": "08 Poppy Pink",
+    "aed": 31.98,
+    "img": "https://m.media-amazon.com/images/I/61lH57B6qrL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FLQ4QTRF",
+    "label": "05 Chocolate Brown",
+    "aed": 35.21,
+    "img": "https://m.media-amazon.com/images/I/61iDvUdl2OL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-the-super-peptide-soin-levres-glossy-10-ml",
+  "extend": "essence-the-super-peptide-soin-levres-glossy-10-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DQ59KY5Z",
+    "label": "Brown",
+    "aed": 14.53,
+    "img": "https://m.media-amazon.com/images/I/5171Ia6V6nL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "revolution-blush-palettes",
+  "extend": "revolution-blush-palettes",
+  "option": "Modèle",
+  "variants": [
+   {
+    "asin": "B0DXL3SPSZ",
+    "label": "My Cherry Truth",
+    "aed": 61.65,
+    "img": "https://m.media-amazon.com/images/I/61+PAb5lNAL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DXL57BJT",
+    "label": "Authentic Peach",
+    "aed": 65.36,
+    "img": "https://m.media-amazon.com/images/I/81tnh8duxTL._AC_SL1500_.jpg"
    }
   ]
  }

@@ -24,7 +24,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PRODUCT_TYPE = "Maquillage"
 
 FIND_Q = """query($q:String!){ products(first:5, query:$q){ nodes{ id handle title status
-  options{ id name optionValues{ id name } } variants(first:100){ nodes{ id sku } } } } }"""
+  options{ id name optionValues{ id name } } w: metafield(namespace:"internal", key:"weight_g"){ value }
+  variants(first:100){ nodes{ id sku } } } } }"""
 OPTION_M = """mutation($p:ID!,$o:OptionUpdateInput!,$u:[OptionValueUpdateInput!]){
   productOptionUpdate(productId:$p, option:$o, optionValuesToUpdate:$u){ userErrors{ field message } } }"""
 VARIANTS_M = """mutation($p:ID!,$v:[ProductVariantsBulkInput!]!){ productVariantsBulkCreate(productId:$p, variants:$v){
@@ -183,6 +184,9 @@ def name_option(p, prod):
 
 
 def extend(p, prod, now, dry):
+    if not p.get("weight_g"):  # the weight the robots use for the price of this product
+        p["weight_g"] = int(float((prod.get("w") or {}).get("value") or 100))
+    p.setdefault("title", prod["title"])
     have = {v["sku"] for v in prod["variants"]["nodes"]}
     new = [v for v in p["variants"] if v["asin"] not in have]
     print(("DRY RUN: would extend " if dry else "extending ") + f"{prod['handle']} with {len(new)} variants: "
