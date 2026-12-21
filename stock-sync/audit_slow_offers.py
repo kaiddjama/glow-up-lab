@@ -18,6 +18,7 @@ def short(o):
 
 
 def main():
+    os.makedirs(os.path.dirname(sys.argv[1]) or ".", exist_ok=True)
     out = open(sys.argv[1], "w", encoding="utf-8")
     a.start_browser()
     for asin in sys.argv[2:]:
