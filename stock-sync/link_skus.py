@@ -36,11 +36,11 @@ def main():
                 upd.append({"id": v["id"], "inventoryItem": {"sku": asin}})
         r = {"handle": e["handle"], "to_write": len(upd), "missing": miss}
         if write:
+            if e.get("hold") and "bloque" not in p["tags"]:  # hold first, so no robot sees a linked product before the hold
+                r["tag_errors"] = s.gql(TAG, {"id": p["id"], "t": ["bloque"]})["tagsAdd"]["userErrors"]
             if upd:
                 errs = s.gql(M, {"p": p["id"], "v": upd})["productVariantsBulkUpdate"]["userErrors"]
                 r["errors"] = errs
-            if e.get("hold") and "bloque" not in p["tags"]:
-                r["tag_errors"] = s.gql(TAG, {"id": p["id"], "t": ["bloque"]})["tagsAdd"]["userErrors"]
         report.append(r)
         print(r, flush=True)
     os.makedirs("out", exist_ok=True)
