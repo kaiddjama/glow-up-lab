@@ -73,6 +73,7 @@ jobs:
           PYTHONUNBUFFERED: "1"
           ASINS: ${{ inputs.asins }}
           MODE: ${{ inputs.mode }}
+          ALWAYS_OFFERS: "1"
         run: |
           if [ "$MODE" = "dump" ]; then python3 -I dump_pages.py out $ASINS
           elif [ "$MODE" = "images" ]; then python3 -I images.py ${{ matrix.shard }} 6 out
