@@ -772,6 +772,15 @@ def test_audit_sources():
     assert "| En rupture sur Amazon.ae | 2 | 1 |" in table and "| Stock presque fini sur Amazon.ae | 1 | 0 |" in table, table
     assert "| Livraison à Dubaï en 4 jours ou plus | 1 | 0 |" in table and "| Total | 6 | 1 |" in table, table
     assert "| Variante sans ASIN | 1 | 0 |" in table and "Motif pas encore noté" in table, table
+    # held by hand (tag bloque / bloque:ASIN / seller-hold.json): never read, so no reason is written: counted as "retenue"
+    held_table = "\n".join(audit.reasons_table([
+        {"status": "DRAFT", "tags": ["epuise-auto", "bloque:b0aaaaaaaa"], "isGiftCard": False,
+         "variants": {"nodes": [var(), var(sku="B0AAAAAAAB")]}},
+        {"status": "ACTIVE", "tags": ["bloque"], "isGiftCard": False, "variants": {"nodes": [var(sku="B0AAAAAAAC")]}},
+        {"status": "ACTIVE", "tags": [], "isGiftCard": False, "variants": {"nodes": [var(sku="B0AAAAAAAD"), var(sku="B0AAAAAAAE")]}}],
+        held={"B0AAAAAAAE"}))
+    assert "| Retenue à la main (étiquette bloque ou seller-hold.json) | 3 | 1 |" in held_table, held_table
+    assert "| Motif pas encore noté (variante pas relue depuis l'ajout du motif) | 2 | 0 |" in held_table, held_table
 
 
 def test_extended_days():
