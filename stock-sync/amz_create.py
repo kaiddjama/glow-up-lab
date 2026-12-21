@@ -39,7 +39,9 @@ STAGED_M = """mutation($i:[StagedUploadInput!]!){ stagedUploadsCreate(input:$i){
 
 def html(p):
     items = "".join(f"<li>{x}</li>" for x in p["points"])
-    return f"<p>{p['intro']}</p><ul>{items}</ul>"
+    note = p.get("glue_note")  # faux cils: red line "Colle incluse" / "Colle non incluse" / "Sans colle" (rule of Hoodo, 2 Dec)
+    red = f'<p style="color:#d0021b;font-weight:700;font-size:1.05em;margin:0 0 12px">{note}</p>' if note else ""
+    return f"{red}<p>{p['intro']}</p><ul>{items}</ul>"
 
 
 def white_square(raw):
@@ -47,6 +49,9 @@ def white_square(raw):
     from PIL import Image  # installed by the workflow
     im = Image.open(io.BytesIO(raw)).convert("RGB")
     im.thumbnail((1480, 1480), Image.LANCZOS)
+    if max(im.size) < 1400:  # small source photo: scale it up so the pack fills the square (not a tiny pack in white)
+        k = 1480 / max(im.size)
+        im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
     px = im.load()
     for y in range(im.height):  # near-white pixels (Amazon backgrounds are 250-255) become exactly 255
         for x in range(im.width):
@@ -106,6 +111,7 @@ def variant_input(p, v, now, bulk=False):
         "metafields": [{"namespace": "internal", "key": "cost_aed", "type": "number_decimal", "value": f"{v['aed']:.2f}"}]}
     if bulk:
         out["inventoryItem"]["sku"] = out.pop("sku")
+        out["inventoryPolicy"] = "DENY"  # variant added to a live product: not sellable until the targeted check has read it
     return out
 
 
