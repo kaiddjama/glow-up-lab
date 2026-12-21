@@ -1,0 +1,136 @@
+[
+ {
+  "handle": "skin1004-madagascar-centella-ampoule-55-ml",
+  "map": {
+   "55 ml": "B07ZKHPV9Y",
+   "100 ml": "B08FBDTVRV"
+  },
+  "hold": true
+ },
+ {
+  "handle": "sheamoisture-gel-douche-corps",
+  "map": {
+   "Raw Shea Butter 384 ml": "B005C2NBD4",
+   "Coco et hibiscus 384 ml": "B005C2NBKC",
+   "Sel rose de l'Himalaya 384 ml": "B08WCQYWC7",
+   "Raw Shea Deeply Moisturizing 532 ml": "B0DB6DDGGK",
+   "Savon noir africain Calm & Clearing 532 ml": "B0DB6BQ798"
+  },
+  "hold": true
+ },
+ {
+  "handle": "tree-hut-shea-sugar-scrub-gommage-corps-510-g",
+  "map": {
+   "Vanilla": "B0BX2TZZWG",
+   "Watermelon": "B08Y5X8GJ9",
+   "Vitamin C": "B07VW3YSWH",
+   "Cotton Candy": "B08ZC23NLD",
+   "Tangerine": "B0D9PC2X1Z",
+   "Raspberry Fizz": "B0D9P7D922",
+   "Peach Sorbet": "B0BVPG4BS7",
+   "Dragon Fruit": "B0CXGMWSDR"
+  },
+  "hold": true
+ },
+ {
+  "handle": "tree-hut-whipped-shea-body-butter-240-g",
+  "map": {
+   "Moroccan Rose": "B0BKCN9WRX",
+   "Vanilla": "B0BX4RXP3C",
+   "Sweet Cream": "B0CGCYJLDB",
+   "Lotus Water": "B0DPJJGLWD"
+  },
+  "hold": true
+ },
+ {
+  "handle": "tree-hut-foaming-gel-wash-gel-douche-532-ml",
+  "map": {
+   "Coco Colada": "B0C1RWKNCS",
+   "Watermelon": "B0C1RX3L8K",
+   "Palm Grove": "B0F8DYFXYC"
+  },
+  "hold": true
+ },
+ {
+  "handle": "eos-shea-better-lait-corps-24h-473-ml",
+  "map": {
+   "Vanilla Cashmere": "B08KT2Z93D",
+   "Fresh & Cozy": "B0BZGRCBY4",
+   "Coconut Waters": "B08KT5HM98",
+   "Crème de Pistachio": "B0F8RCW6PN",
+   "Toasted Marshmallow": "B0H72HV997",
+   "Beach Waves": "B0H727SZR3"
+  },
+  "hold": true
+ },
+ {
+  "handle": "eos-shea-better-cashmere-gel-douche",
+  "map": {
+   "Pink Champagne": "B0CRRDHK2N",
+   "Coconut Waters": "B0CRRFF6DS"
+  },
+  "hold": true
+ },
+ {
+  "handle": "eos-baume-a-levres-stick-au-karite",
+  "map": {
+   "Coconut Milk": "B09MZMJQGJ",
+   "Birthday Cake": "B0B2TKJVDH"
+  },
+  "hold": true
+ },
+ {
+  "handle": "naturium-gel-douche-corps-500-ml",
+  "map": {
+   "The Glow Getter, multi-huiles hydratant": "B0DJFWCGVJ",
+   "The Smoother, acide glycolique": "B0B1PFCGZ8",
+   "The Perfector, acide salicylique": "B0B1PFTB6C",
+   "The Brightener, vitamine C": "B0B1P8DWGD",
+   "The Purifier, niacinamide": "B0CG6NT483",
+   "The Calmer, céramides sans parfum": "B0GDJNPXLB",
+   "Acide mandélique": "B0D84FT7MR"
+  },
+  "hold": true
+ },
+ {
+  "handle": "naturium-serum-vitamin-c-complex",
+  "map": {
+   "30 ml": "B07Y469VXX",
+   "60 ml": "B0B2X4PMDC"
+  },
+  "hold": true
+ },
+ {
+  "handle": "naturium-tranexamic-topical-acid-5",
+  "map": {
+   "30 ml": "B086YZRHH7",
+   "60 ml": "B0BVWYTWGS"
+  },
+  "hold": true
+ },
+ {
+  "handle": "naturium-azelaic-topical-acid-10",
+  "map": {
+   "30 ml": "B086Z6T13D",
+   "60 ml": "B0BVX2SLWM"
+  },
+  "hold": true
+ },
+ {
+  "handle": "naturium-serum-multi-peptide-advanced",
+  "map": {
+   "30 ml": "B0CQTSM65J",
+   "60 ml": "B0F7SYV4YS"
+  },
+  "hold": true
+ },
+ {
+  "handle": "naturium-retinaldehyde-cream-serum",
+  "map": {
+   "0,05 %": "B0BJL2W71K",
+   "0,10 %": "B0C3PW1FY1",
+   "0,15 %": "B0F69GDNGL"
+  },
+  "hold": true
+ }
+]
