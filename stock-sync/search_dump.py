@@ -13,7 +13,8 @@ import amazon_sync as a  # noqa: E402
 
 JS = """() => [...document.querySelectorAll('div[data-component-type="s-search-result"]')].map(d => ({
   asin: d.getAttribute('data-asin'),
-  title: (d.querySelector('h2') || {}).innerText || '',
+  title: (d.querySelector('h2') || {}).getAttribute('aria-label') || (d.querySelector('h2') || {}).innerText || '',
+  text: d.innerText.replace(/\\s+/g, ' ').slice(0, 260),
   price: ((d.querySelector('.a-price .a-offscreen') || {}).textContent || ''),
   sponsored: /Sponsored/i.test(d.innerText.slice(0, 200)),
   more: (d.innerText.match(/\\+\\s*\\d+\\s*(colou?rs?|sizes?|options?|styles?|flavou?rs?|scents?)/i) || [''])[0],
