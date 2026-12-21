@@ -2868,6 +2868,12 @@
   "option": "Couleur",
   "variants": [
    {
+    "asin": "B08WR5CPNB",
+    "label": "Black (noir)",
+    "aed": 36.41,
+    "img": "https://m.media-amazon.com/images/I/51uiuG3lo9L._AC_SL1500_.jpg"
+   },
+   {
     "asin": "B08P4YPB8Q",
     "label": "Very Black",
     "aed": 55.0,
