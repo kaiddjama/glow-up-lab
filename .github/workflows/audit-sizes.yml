@@ -1,0 +1,32 @@
+name: Audit sizes and references
+# Read-only: variants the stock robot cannot read, and sizes priced with one shared weight. Run by hand, or by a push of
+# stock-sync/audit-sizes.trigger on the work branch.
+on:
+  push:
+    branches: [claude/project-thread-pfqzzs]
+    paths: [stock-sync/audit-sizes.trigger]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: audit-sizes
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - working-directory: stock-sync
+        env:
+          SHOPIFY_STORE: ${{ secrets.SHOPIFY_STORE }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+        run: python3 -I audit_sizes.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sizes
+          path: stock-sync/out/
+          retention-days: 7
