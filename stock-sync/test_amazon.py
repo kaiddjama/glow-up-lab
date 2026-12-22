@@ -362,6 +362,15 @@ def test_low_stock_and_reasons():
     assert d["B0AAAAAAAI"]["policy"] == "CONTINUE" and "why" not in d["B0AAAAAAAI"]["state"]  # back on sale: reason dropped
 
 
+def test_order_links():
+    v = {"product": {"variantsCount": {"count": 3}, "tags": []}}
+    items = [{"title": "Mascara", "variantTitle": "Black (noir)", "sku": "B08WR5CPNB", "quantity": 2, "variant": v},
+             {"title": "Crème", "variantTitle": None, "sku": "", "quantity": 1, "variant": v}]
+    out = oc.links_text(items).split("\n")
+    assert out[0] == "2 x Mascara - Black (noir) : https://www.amazon.ae/dp/B08WR5CPNB"
+    assert "PAS D'ASIN" in out[1]
+
+
 def test_order_check():
     """The order check decides like the stock check, reads twice before saying "ko", and only keeps a variant Épuisé
     for a day when the reason is about stock."""
