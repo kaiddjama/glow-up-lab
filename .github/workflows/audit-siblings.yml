@@ -10,7 +10,7 @@ permissions:
 jobs:
   families:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 200
     strategy:
       fail-fast: false
       matrix:
@@ -22,10 +22,10 @@ jobs:
           python-version: "3.12"
       - run: .github/install-browser.sh
       - name: Read pages
-        timeout-minutes: 80
+        timeout-minutes: 190
         working-directory: stock-sync
         env:
-          DELAY: "4"
+          DELAY: "3"
           PYTHONUNBUFFERED: "1"
         run: python3 -I audit_siblings.py ${{ matrix.shard }} 6 out
       - uses: actions/upload-artifact@v4
