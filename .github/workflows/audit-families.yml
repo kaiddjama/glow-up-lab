@@ -1,0 +1,37 @@
+name: Audit variant families (read only)
+# Read-only: one Amazon.ae page per product and the family of variations it belongs to. No Shopify access.
+on:
+  push:
+    branches: [claude/project-thread-lo2k09]
+    paths: [stock-sync/audit-families.trigger]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  families:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: .github/install-browser.sh
+      - name: Read pages
+        timeout-minutes: 80
+        working-directory: stock-sync
+        env:
+          DELAY: "6"
+          PYTHONUNBUFFERED: "1"
+        run: python3 -I audit_families.py ${{ matrix.shard }} 6 out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fam-${{ matrix.shard }}
+          path: stock-sync/out/
+          if-no-files-found: ignore
+          retention-days: 7

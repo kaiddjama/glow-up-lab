@@ -1,0 +1,29 @@
+name: Search dump (read only)
+# Read-only: Amazon.ae search results for the lines of stock-sync/search-terms.txt. No Shopify access.
+on:
+  push:
+    branches: [claude/project-thread-lo2k09]
+    paths: [stock-sync/search-terms.txt]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: .github/install-browser.sh
+      - working-directory: stock-sync
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python3 -I search_dump.py out/search.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: search
+          path: stock-sync/out/
+          retention-days: 7

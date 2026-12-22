@@ -86,7 +86,20 @@ REASONS = (("rupture", "En rupture sur Amazon.ae"),
            ("sans-asin", "Variante sans ASIN"), ("?", "Motif pas encore noté (variante pas relue depuis l'ajout du motif)"))
 
 
-def reason_of(p, v):
+def held_by_hand(p, v, held=()):
+    """Pure: is this variant held by hand (tag bloque, tag bloque:ASIN, or the ASIN in seller-hold.json)? Same rule as the
+    rows of amazon_sync.load_rows. A held variant is never read, so no reason is ever written on it (21 Dec: 139 variants,
+    mostly those held by the authenticity checks, were counted as "reason not noted yet")."""
+    tags = {str(t).lower() for t in (p.get("tags") or [])}
+    m = s.ASIN_RE.search(v.get("sku") or "")
+    asin = m.group(1) if m else None
+    if not asin and len(p["variants"]["nodes"]) == 1 and p.get("ref"):
+        m = s.ASIN_RE.search(p["ref"]["value"])
+        asin = m.group(1) if m else None
+    return s.BLOCK_TAG in tags or bool(asin and (f"{s.BLOCK_TAG}:{asin.lower()}" in tags or asin in held))
+
+
+def reason_of(p, v, held=()):
     """Pure: why this Épuisé variant of an Amazon.ae product is not sold, as amazon_sync.why_out wrote it."""
     if not has_asin(p, v):
         return "sans-asin"
@@ -94,17 +107,19 @@ def reason_of(p, v):
         why = json.loads((v.get("st") or {}).get("value") or "{}").get("why")
     except (ValueError, AttributeError):
         why = None
+    if why not in dict(REASONS) and held_by_hand(p, v, held):
+        return "retenue"
     return why if why in dict(REASONS) else "?"
 
 
-def reasons_table(products):
+def reasons_table(products, held=()):
     """Pure: markdown lines counting the Épuisé Amazon.ae variants by reason, and the hidden products (draft + epuise-auto)
     by the reason most of their variants share."""
     by_var, by_prod = {}, {}
     for p in products:
         if p.get("isGiftCard"):
             continue
-        mine = [reason_of(p, v) for v in p["variants"]["nodes"]
+        mine = [reason_of(p, v, held) for v in p["variants"]["nodes"]
                 if v["inventoryPolicy"] == "DENY" and not suppliers.is_other_source(v.get("sku"))]
         for why in mine:
             by_var[why] = by_var.get(why, 0) + 1
@@ -184,7 +199,7 @@ def main():
                 L.append(f"- … et {len(handles) - limit} autres")
             L.append("")
 
-    L.extend(reasons_table(products))
+    L.extend(reasons_table(products, s.load_hold_list()))
     section("Suivi du stock désactivé (produits)", untracked_products)
     section("Échecs de correction du suivi", [f"{p['handle']}: {e}" for p, _, e in failed])
     section("Épuisé mais encore commandable", {p["handle"] for p, _ in deny_but_orderable})
