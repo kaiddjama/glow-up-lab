@@ -33,7 +33,7 @@ def own_grams(v):
 
 
 def main():
-    unlinked, weight, total, after = [], [], 0, None
+    unlinked, weight, orphans, total, after = [], [], [], 0, None
     while True:
         d = s.gql(Q, {"after": after})["products"]
         for p in d["nodes"]:
@@ -48,6 +48,9 @@ def main():
             rows = [{"id": v["id"], "title": v["title"], "sku": v["sku"], "price": v["price"], "policy": v["inventoryPolicy"],
                      "forSale": v["availableForSale"], "vref": (v.get("vref") or {}).get("value"),
                      "vweight": (v.get("vweight") or {}).get("value"), "grams": own_grams(v)} for v in vs]
+            if p["status"] == "DRAFT" and not {s.PARK_TAG, s.OUT_TAG} & {t.lower() for t in p["tags"]} \
+                    and any(s.ASIN_RE.search(r["sku"] or "") for r in rows):
+                orphans.append({**base, "variants": rows})  # no robot ever reads it: it can never come back
             product_asin = any(src and s.ASIN_RE.search(src) for src in (base["spreadr"], base["ref"]))
             lost = [r for r in rows if not suppliers.is_other_source(r["sku"]) and not s.ASIN_RE.search(r["sku"] or "")
                     and not (len(vs) == 1 and product_asin)]
@@ -60,9 +63,9 @@ def main():
             break
         after = d["pageInfo"]["endCursor"]
     os.makedirs("out", exist_ok=True)
-    json.dump({"products": total, "unlinked": unlinked, "weight": weight}, open("out/sizes.json", "w"), ensure_ascii=False)
+    json.dump({"products": total, "unlinked": unlinked, "weight": weight, "orphans": orphans}, open("out/sizes.json", "w"), ensure_ascii=False)
     print(f"{total} products read; {len(unlinked)} with a variant the robot cannot read "
-          f"({sum(len(p['lost']) for p in unlinked)} variants); {len(weight)} with one weight for several sizes")
+          f"({sum(len(p['lost']) for p in unlinked)} variants); {len(weight)} with one weight for several sizes; {len(orphans)} drafts no robot reads")
 
 
 if __name__ == "__main__":
