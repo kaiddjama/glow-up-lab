@@ -40,6 +40,9 @@ try:  # one secret "a,b,c" holds the price formula, so masking hides it as a who
     MARGIN_CUSTOMS, SHIPPING_AED_PER_KG, AED_TO_FDJ = (float(x) for x in os.environ.get("PRICE_FORMULA", "").split(","))
 except ValueError:
     MARGIN_CUSTOMS = SHIPPING_AED_PER_KG = AED_TO_FDJ = 0.0
+# Since 21 Dec (Hoodo: "raise all the shop prices by 5 %"): the whole formula is multiplied by this factor, so every price the
+# robots compute (stock check, MedX, PadelShop.ae, new products, order check) is 5 % above the old one. 1 = the old prices.
+PRICE_UPLIFT = float(os.environ.get("PRICE_UPLIFT", "1.05"))
 DEFAULT_WEIGHT_G = 200
 MAX_CHANGE = 1.50  # a price that would rise by more than this share (+150 %) is held until a later reading confirms it
 # Since 10 Nov: a price that would FALL by more than this share is held too (a misread price, a pack or a size that is not ours
@@ -550,7 +553,7 @@ def cost_of(page):
 
 
 def formula(aed, grams):
-    fdj = (aed * MARGIN_CUSTOMS + grams / 1000 * SHIPPING_AED_PER_KG) * AED_TO_FDJ
+    fdj = (aed * MARGIN_CUSTOMS + grams / 1000 * SHIPPING_AED_PER_KG) * AED_TO_FDJ * PRICE_UPLIFT
     return int(math.ceil(fdj / 50) * 50)
 
 

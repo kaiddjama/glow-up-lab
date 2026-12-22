@@ -3,6 +3,7 @@
 Run: python3 -I test_amazon.py   (no network, no Shopify). The pages are small skeletons carrying the same markers as
 the real pages studied on 10 and 11 Nov (ids of the buy box, delivery tags, identity markers, who ships the offer)."""
 import datetime as dt
+import math
 import os
 import sys
 
@@ -723,7 +724,7 @@ def test_order_price():
     low = s.formula(21.67, 200)  # paid on a price of 21.67 AED, Amazon.ae at 54 AED when the order arrives
     verdict, _, notes, _ = oc.check_item(item(float(low), qty=2), lambda a, again=False: good, {})
     assert verdict == "ok" and [t for t, _ in notes] == ["amazon-prix"], notes
-    assert "54.00 AED" in notes[0][1] and "22.00 AED" in notes[0][1] and "3200 Fdj" in notes[0][1], notes
+    assert "54.00 AED" in notes[0][1] and "21.86 AED" in notes[0][1] and "3350 Fdj" in notes[0][1], notes
     broken = {**item(float(low)), "originalUnitPriceSet": None}  # no price on the line: no comparison, the order is fine
     assert oc.check_item(broken, lambda a, again=False: good, {})[::2] == ("ok", [])
 
@@ -771,6 +772,15 @@ def test_audit_sources():
     assert "| En rupture sur Amazon.ae | 2 | 1 |" in table and "| Stock presque fini sur Amazon.ae | 1 | 0 |" in table, table
     assert "| Livraison à Dubaï en 4 jours ou plus | 1 | 0 |" in table and "| Total | 6 | 1 |" in table, table
     assert "| Variante sans ASIN | 1 | 0 |" in table and "Motif pas encore noté" in table, table
+    # held by hand (tag bloque / bloque:ASIN / seller-hold.json): never read, so no reason is written: counted as "retenue"
+    held_table = "\n".join(audit.reasons_table([
+        {"status": "DRAFT", "tags": ["epuise-auto", "bloque"], "isGiftCard": False,
+         "variants": {"nodes": [var(), var(sku="B0AAAAAAAB")]}},
+        {"status": "ACTIVE", "tags": ["bloque:b0aaaaaaac"], "isGiftCard": False, "variants": {"nodes": [var(sku="B0AAAAAAAC")]}},
+        {"status": "ACTIVE", "tags": [], "isGiftCard": False, "variants": {"nodes": [var(sku="B0AAAAAAAD"), var(sku="B0AAAAAAAE")]}}],
+        held={"B0AAAAAAAE"}))
+    assert "| Retenue à la main (étiquette bloque ou seller-hold.json) | 4 | 1 |" in held_table, held_table
+    assert "| Motif pas encore noté (variante pas relue depuis l'ajout du motif) | 1 | 0 |" in held_table, held_table
 
 
 def test_extended_days():
@@ -788,6 +798,18 @@ def test_extended_days():
     assert d["B0AAAAAAAD"]["policy"] == "DENY"  # five days: out even when tagged
     assert not s.offer_for(four, True)[1] and s.offer_for(four, True, True)[1]
     assert 4 > s.STANDARD_DAYS  # a tagged variant at 4 days is labelled "3-10" (delivery_range)
+
+
+def test_price_uplift():
+    """21 Dec: every computed price is the old formula x PRICE_UPLIFT (+5 %), rounded up to 50 Fdj; PRICE_UPLIFT=1 = old prices."""
+    assert s.PRICE_UPLIFT == 1.05
+    old = (54.0 * s.MARGIN_CUSTOMS + 0.2 * s.SHIPPING_AED_PER_KG) * s.AED_TO_FDJ
+    assert s.formula(54.0, 200) == int(math.ceil(old * 1.05 / 50) * 50)
+    s.PRICE_UPLIFT = 1.0
+    try:
+        assert s.formula(54.0, 200) == int(math.ceil(old / 50) * 50)
+    finally:
+        s.PRICE_UPLIFT = 1.05
 
 
 def test_manual_source():
