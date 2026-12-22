@@ -1,78 +1,4688 @@
 [
  {
-  "handle": "nivea-sun-kids-protect-care-spray-gachette-spf50-250-ml",
-  "title": "Nivea Sun Kids Protect & Care spray solaire SPF 50+ non collant, 250 ml",
-  "vendor": "Nivea",
-  "product_type": "Parapharmacie & hygiène",
-  "base_tags": ["cat:enfant", "concern:solaire", "solaire"],
-  "rayon": "rayon:enfant-soins",
-  "sub": "sub:en-soleil",
-  "weight_g": 330,
-  "option": "Format",
-  "intro": "Un spray solaire à gâchette pensé pour la peau délicate des enfants, avec une protection SPF 50+ contre les UVA et les UVB. Sa formule non collante s'étale vite et résiste très bien à l'eau. À appliquer généreusement avant l'exposition et à renouveler régulièrement, surtout après la baignade.",
-  "points": ["Très haute protection SPF 50+ UVA/UVB", "Formule non collante, absorption rapide", "Extra résistant à l'eau", "Au panthénol et aux vitamines E et C"],
-  "seo_desc": "Spray solaire enfant Nivea Sun Kids SPF 50+, non collant et extra résistant à l'eau. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [{"asin": "B0GNNDLJDH", "label": "250 ml", "aed": 75.05, "img": "https://m.media-amazon.com/images/I/51d5bbbCzWL._AC_SL1400_.jpg"}]
+  "handle": "essence-line-n-stain-crayon-levres-tatouage",
+  "title": "Essence Line n' Stain! crayon à lèvres tatouage",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 20,
+  "option": "Teinte",
+  "intro": "Un crayon à lèvres effet tatouage qui dessine le contour et colore la lèvre avec une tenue longue durée.",
+  "points": [
+   "Dessine et colore les lèvres",
+   "Tenue longue durée",
+   "Pointe précise"
+  ],
+  "seo_desc": "Un crayon à lèvres effet tatouage qui dessine le contour et colore la lèvre avec une tenue longue durée. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DQTQTBKH",
+    "label": "01 Red",
+    "aed": 13.0,
+    "img": "https://m.media-amazon.com/images/I/51Msmk-kxkL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DQTW2Q2D",
+    "label": "02 Brown",
+    "aed": 9.1,
+    "img": "https://m.media-amazon.com/images/I/51b0Z4i-tWL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DQTT9FYT",
+    "label": "03 Make A Mauve",
+    "aed": 13.0,
+    "img": "https://m.media-amazon.com/images/I/51tHp7GxcLL._AC_SL1500_.jpg"
+   }
+  ]
  },
  {
-  "handle": "nivea-sun-kids-sensitive-protect-spray-gachette-spf50-250-ml",
-  "title": "Nivea Sun Kids Sensitive Protect spray solaire SPF 50+ peaux sensibles, 250 ml",
-  "vendor": "Nivea",
-  "product_type": "Parapharmacie & hygiène",
-  "base_tags": ["cat:enfant", "concern:solaire", "concern:sensible", "sensible", "solaire"],
-  "rayon": "rayon:enfant-soins",
-  "sub": "sub:en-soleil",
-  "weight_g": 330,
-  "option": "Format",
-  "intro": "Un spray solaire à gâchette pour les enfants à la peau sensible, avec une protection SPF 50+ contre les UVA et les UVB. Il s'absorbe vite sans laisser de film collant et résiste à l'eau. À appliquer généreusement avant l'exposition et à renouveler après la baignade.",
-  "points": ["Très haute protection SPF 50+ UVA/UVB", "Adapté aux peaux sensibles des enfants", "Absorption rapide, sans effet collant", "Extra résistant à l'eau"],
-  "seo_desc": "Spray solaire enfant Nivea Sun Kids Sensitive SPF 50+ pour peaux sensibles, extra résistant à l'eau. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [{"asin": "B0GWR5FS83", "label": "250 ml", "aed": 78.2, "img": "https://m.media-amazon.com/images/I/61UIRjYPUaL._AC_SL1500_.jpg"}]
+  "handle": "essence-what-a-tint-teinte-levres-joues",
+  "title": "Essence What a Tint! teinte lèvres et joues",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 25,
+  "option": "Teinte",
+  "intro": "Une teinte légère à utiliser sur les lèvres et sur les joues pour une couleur naturelle et un effet repulpé de bonne mine.",
+  "points": [
+   "Lèvres et joues en un seul geste",
+   "Couleur modulable",
+   "Formule légère et longue tenue"
+  ],
+  "seo_desc": "Une teinte légère à utiliser sur les lèvres et sur les joues pour une couleur naturelle et un effet repulpé de bonne mine. Disponible chez Aimé Essentials ",
+  "variants": [
+   {
+    "asin": "B0B56TC2G5",
+    "label": "01 Kiss From a Rose",
+    "aed": 11.9,
+    "img": "https://m.media-amazon.com/images/I/61Zio5FtASL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DQDBP5XZ",
+    "label": "02 Coral Sunset",
+    "aed": 11.9,
+    "img": "https://m.media-amazon.com/images/I/71hjU8nEYFL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DQDBZNJS",
+    "label": "03 Peachy Vibes",
+    "aed": 17.0,
+    "img": "https://m.media-amazon.com/images/I/71Vwi+UBVTL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FK5KDMSV",
+    "label": "10 Raspberry Vibes",
+    "aed": 11.9,
+    "img": "https://m.media-amazon.com/images/I/717xR63AFYL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FLQ3YX24",
+    "label": "20 Grapefruit Bliss",
+    "aed": 10.73,
+    "img": "https://m.media-amazon.com/images/I/71Cv8yDHxYL._AC_SL1500_.jpg"
+   }
+  ]
  },
  {
-  "handle": "nivea-sun-babies-kids-sensitive-protect-lait-solaire-spf50-200-ml",
-  "title": "Nivea Sun Babies & Kids Sensitive Protect lait solaire SPF 50+, 200 ml",
-  "vendor": "Nivea",
-  "product_type": "Parapharmacie & hygiène",
-  "base_tags": ["cat:enfant", "concern:solaire", "concern:sensible", "sensible", "solaire"],
-  "rayon": "rayon:enfant-soins",
-  "sub": "sub:en-soleil",
-  "weight_g": 250,
-  "option": "Format",
-  "intro": "Un lait solaire doux pour les bébés et les enfants à la peau sensible, avec une très haute protection SPF 50+ contre les UVA et les UVB. Il s'applique facilement sur le visage et le corps. À renouveler régulièrement, surtout après la baignade ou en cas de transpiration.",
-  "points": ["Très haute protection SPF 50+ UVA/UVB", "Pour peaux sensibles, dès le plus jeune âge", "Soin 5 en 1 pour la peau"],
-  "seo_desc": "Lait solaire bébé et enfant Nivea Sun Sensitive Protect SPF 50+ pour peaux sensibles. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [{"asin": "B00SUNZYTG", "label": "200 ml", "aed": 89.72, "img": "https://m.media-amazon.com/images/I/51Wf3oGt5kL._AC_SL1200_.jpg"}]
+  "handle": "nyx-professional-makeup-pinceaux-pro",
+  "title": "NYX Professional Makeup pinceaux Pro",
+  "vendor": "NYX",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
+  "weight_g": 60,
+  "option": "Teinte",
+  "intro": "Des pinceaux de maquillage professionnels NYX pour appliquer précisément la poudre et les détails.",
+  "points": [
+   "Application précise",
+   "Poils doux",
+   "Usage quotidien"
+  ],
+  "seo_desc": "Des pinceaux de maquillage professionnels NYX pour appliquer précisément la poudre et les détails. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B01ED41EEO",
+    "label": "Flat Detail",
+    "aed": 37.33,
+    "img": "https://m.media-amazon.com/images/I/41TrWRH7tRL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B01ED819JA",
+    "label": "Powder 02",
+    "aed": 65.49,
+    "img": "https://m.media-amazon.com/images/I/51-13gr5gpL._AC_SL1000_.jpg"
+   }
+  ]
  },
  {
-  "handle": "nivea-sun-kids-ultra-protect-play-lait-solaire-spf50-150-ml",
-  "title": "Nivea Sun Kids Ultra Protect & Play lait solaire SPF 50+ plage et sport, 150 ml",
-  "vendor": "Nivea",
-  "product_type": "Parapharmacie & hygiène",
-  "base_tags": ["cat:enfant", "concern:solaire", "solaire"],
-  "rayon": "rayon:enfant-soins",
-  "sub": "sub:en-soleil",
-  "weight_g": 190,
-  "option": "Format",
-  "intro": "Un lait solaire pour les enfants qui passent leur journée à la plage, à la piscine ou à jouer dehors, avec une très haute protection SPF 50+ contre les UVA et les UVB. Sa formule résiste à l'eau, au sable et à la transpiration. À appliquer généreusement avant l'exposition et à renouveler après chaque baignade.",
-  "points": ["Très haute protection SPF 50+ UVA/UVB", "Plus longue résistance à l'eau", "Résiste au sable et à la transpiration"],
-  "seo_desc": "Lait solaire enfant Nivea Sun Kids Ultra Protect & Play SPF 50+ pour la plage et le sport. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [{"asin": "B01GHTTW1K", "label": "150 ml", "aed": 52.4, "img": "https://m.media-amazon.com/images/I/61g4kYSVLnL._AC_SL1500_.jpg"}]
+  "handle": "essence-jelly-jewels-stick-paillete-2-5-g",
+  "title": "Essence Jelly Jewels stick pailleté, 2,5 g",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-bronzer-eclat",
+  "sub": "sub:mk-yeux",
+  "weight_g": 20,
+  "option": "Teinte",
+  "intro": "Un stick pailleté pour apporter de la brillance aux yeux et au visage.",
+  "points": [
+   "Paillettes lumineuses",
+   "Application facile",
+   "Format stick"
+  ],
+  "seo_desc": "Un stick pailleté pour apporter de la brillance aux yeux et au visage. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FKC21751",
+    "label": "01 Frosted Twinkle",
+    "aed": 20.0,
+    "img": "https://m.media-amazon.com/images/I/61RkLdqt6zL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FKC37D4W",
+    "label": "02 Diamond Dust",
+    "aed": 12.61,
+    "img": "https://m.media-amazon.com/images/I/61O77UnkDOL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FKC1S2KT",
+    "label": "03 Golden Hour",
+    "aed": 15.0,
+    "img": "https://m.media-amazon.com/images/I/616By3aQcwL._AC_SL1500_.jpg"
+   }
+  ]
  },
  {
-  "handle": "uriage-bebe-1ere-creme-minerale-solaire-spf50-50-ml",
-  "title": "Uriage Bébé 1ère crème solaire minérale SPF 50+ visage et corps, 50 ml",
-  "vendor": "Uriage",
-  "product_type": "Parapharmacie & hygiène",
-  "base_tags": ["cat:bebe", "cat:enfant", "concern:bebe", "concern:solaire", "concern:sensible", "sensible", "solaire"],
-  "rayon": "rayon:bebe-soleil-bien-etre",
-  "sub": "sub:bb-bienetre",
-  "tags": ["sub:en-soleil"],
+  "handle": "nyx-epic-inky-stix-eyeliner-gel-creme-waterproof",
+  "title": "NYX Epic Inky Stix eyeliner gel crème waterproof",
+  "vendor": "NYX",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-yeux",
+  "weight_g": 25,
+  "option": "Teinte",
+  "intro": "Un eyeliner gel crème waterproof à pointe oblique précise, en teintes noires et colorées.",
+  "points": [
+   "Waterproof",
+   "Pointe oblique précise",
+   "Teintes colorées et intenses"
+  ],
+  "seo_desc": "Un eyeliner gel crème waterproof à pointe oblique précise, en teintes noires et colorées. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FZCBBVDK",
+    "label": "2 Ember Energy",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/51yUxo+5dHL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FV5BBW9Z",
+    "label": "3 Kinetic Copper",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/51MZ5ZCs7bL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FZC6634P",
+    "label": "5 Robotic Red",
+    "aed": 46.67,
+    "img": "https://m.media-amazon.com/images/I/51tcom982vL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FV48F2M4",
+    "label": "6 Cobalt Click",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/51dcECKNbFL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FZCJ6TR9",
+    "label": "7 Cyber Cyan",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/51u08NxAO3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FZCCNX23",
+    "label": "8 Turbo Teal",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/61NKeGWW8nL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FZCJK8MS",
+    "label": "10 Violet Volt",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/81XwnK8eevL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FZC7924R",
+    "label": "11 Pixel Pink",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/61+zZdEjImL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FV4HDBY4",
+    "label": "12 Blush Byte",
+    "aed": 46.67,
+    "img": "https://m.media-amazon.com/images/I/518FoWWrfVL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FZCFJV2Y",
+    "label": "13 On-Lime",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/51v4kNFZ5hL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FZCC4H21",
+    "label": "14 Electric Emerald",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/51mMO1BgEkL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FZCC3RYL",
+    "label": "15 Off-Grid Grey",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/61+JY57z9JL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FZCDPH8M",
+    "label": "16 Silver Shock",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/519JztNa-lL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-smushy-sos-masque-levres-hydratant",
+  "title": "NYX Smushy SOS masque lèvres hydratant",
+  "vendor": "NYX",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 25,
+  "option": "Teinte",
+  "intro": "Un masque pour les lèvres hydratant, avec une touche de couleur.",
+  "points": [
+   "Hydratation intense",
+   "Touche de couleur",
+   "Texture confortable"
+  ],
+  "seo_desc": "Un masque pour les lèvres hydratant, avec une touche de couleur. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GTVR4XG8",
+    "label": "Green Sereni Tea",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/71b7A5WG0ML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GTVRVZMN",
+    "label": "Guava Glaze",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/71megCptuSL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GTVQTKG2",
+    "label": "Lavender Soother",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/71uA1ArKEnL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GTVPXK82",
+    "label": "Peachy Pamper",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/7127lIOnpOL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GTVZTNFY",
+    "label": "Red-Y 2 Chill",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/718+3stojTL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GTVRVZMS",
+    "label": "Rose Recharge",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/71kcgE0-jKL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GTVPDHBB",
+    "label": "Shea So Smooth",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/71W3EbuD92L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "elf-pinceau-poudre-effet-floute",
+  "title": "e.l.f. pinceau poudre effet flouté",
+  "vendor": "e.l.f.",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
+  "weight_g": 50,
+  "option": "Title",
+  "intro": "Un pinceau pour appliquer la poudre avec précision et un effet flouté.",
+  "points": [
+   "Poils synthétiques",
+   "Application précise",
+   "Effet flouté"
+  ],
+  "seo_desc": "Un pinceau pour appliquer la poudre avec précision et un effet flouté. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B019KVYDKW",
+    "label": "Default Title",
+    "aed": 34.48,
+    "img": "https://m.media-amazon.com/images/I/410Oclzmu3L._AC_SL1280_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-8h-matte-comfort-lip-liner-0-3-g",
+  "title": "Essence 8h Matte Comfort crayon à lèvres, 0,3 g",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 20,
+  "option": "Teinte",
+  "intro": "",
+  "points": [],
+  "seo_desc": "",
+  "variants": [
+   {
+    "asin": "B09YRQ12RK",
+    "label": "03 Soft Beige",
+    "aed": 10.0,
+    "img": "https://m.media-amazon.com/images/I/4175+cX459L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0D6NFD8V2",
+    "label": "12 Cushion Talk",
+    "aed": 10.0,
+    "img": "https://m.media-amazon.com/images/I/51d4Z1c6qZL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FK5M7598",
+    "label": "19 Burgundy Bestie",
+    "aed": 10.0,
+    "img": "https://m.media-amazon.com/images/I/51SJWLCjnpL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GJPXYVZ1",
+    "label": "21 Clouded",
+    "aed": 10.0,
+    "img": "https://m.media-amazon.com/images/I/41wCsqNPDRL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GJPVR1XG",
+    "label": "22 Ash Attitude",
+    "aed": 10.0,
+    "img": "https://m.media-amazon.com/images/I/41kaOh6GY4L._AC_SL1200_.jpg"
+   }
+  ],
+  "extend": "essence-8h-matte-comfort-lip-liner-0-3-g"
+ },
+ {
+  "handle": "essence-juicy-bomb-gloss-brillant-10-ml",
+  "title": "Essence Juicy Bomb gloss brillant, 10 ml",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Un gloss fruité au fini brillant et rafraîchissant, pour des lèvres lumineuses.",
+  "points": [
+   "Brillance intense",
+   "Parfum fruité",
+   "Texture non collante"
+  ],
+  "seo_desc": "Un gloss fruité au fini brillant et rafraîchissant, pour des lèvres lumineuses. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0B8ZFMWRM",
+    "label": "102 Witty Watermelon",
+    "aed": 4.42,
+    "img": "https://m.media-amazon.com/images/I/61Y1TZRcMyL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0B8ZD59SG",
+    "label": "103 Proud Papaya",
+    "aed": 5.1,
+    "img": "https://m.media-amazon.com/images/I/61RgFNGSTIL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GJPDHYY5",
+    "label": "109 Bee Mine",
+    "aed": 6.65,
+    "img": "https://m.media-amazon.com/images/I/511fT5JeL6L._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-8h-matte-rouge-levres-liquide",
+  "title": "Essence 8h Matte rouge à lèvres liquide",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 25,
+  "option": "Teinte",
+  "intro": "Un rouge à lèvres liquide mat qui tient jusqu'à 8 heures, avec un fini confortable.",
+  "points": [
+   "Fini mat confortable",
+   "Longue tenue jusqu'à 8 heures",
+   "Applicateur précis"
+  ],
+  "seo_desc": "Un rouge à lèvres liquide mat qui tient jusqu'à 8 heures, avec un fini confortable. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0BQZ3GG4P",
+    "label": "01 Cinnamon Spice",
+    "aed": 16.0,
+    "img": "https://m.media-amazon.com/images/I/61e0l58HUeL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BQZ1RX1C",
+    "label": "02 Silky Hazelnut",
+    "aed": 9.99,
+    "img": "https://m.media-amazon.com/images/I/61f5O1eJpxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BQYYWZVS",
+    "label": "04 Rosy Nude",
+    "aed": 10.5,
+    "img": "https://m.media-amazon.com/images/I/61gEvKxCGAL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CJJQYHHG",
+    "label": "10 Deep Rust",
+    "aed": 9.47,
+    "img": "https://m.media-amazon.com/images/I/51RDG3yPJFL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CJJNTTMW",
+    "label": "11 Misty Rose",
+    "aed": 11.25,
+    "img": "https://m.media-amazon.com/images/I/51+9fvXYHjL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CJJPJVR2",
+    "label": "12",
+    "aed": 11.25,
+    "img": "https://m.media-amazon.com/images/I/516lJcTutIL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D6NDLX32",
+    "label": "16",
+    "aed": 14.11,
+    "img": "https://m.media-amazon.com/images/I/61VW4v2rO-L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-baby-got-blush-blush-liquide-10-ml",
+  "title": "Essence Baby Got Blush blush liquide, 10 ml",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-blush",
+  "sub": "sub:mk-joues",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Un blush liquide à séchage rapide pour une bonne mine naturelle, facile à estomper.",
+  "points": [
+   "Fini naturel",
+   "Séchage rapide",
+   "Formule vegan"
+  ],
+  "seo_desc": "Un blush liquide à séchage rapide pour une bonne mine naturelle, facile à estomper. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CQKGG6DS",
+    "label": "20 Blushin Berry",
+    "aed": 12.6,
+    "img": "https://m.media-amazon.com/images/I/61eYqI54XJL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CQKGGSXJ",
+    "label": "30 Dusty Rose",
+    "aed": 11.37,
+    "img": "https://m.media-amazon.com/images/I/61Ap8vlxLCL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "elf-pinceau-bronzer-putty",
+  "title": "e.l.f. pinceau bronzer putty",
+  "vendor": "e.l.f.",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
+  "weight_g": 50,
+  "option": "Title",
+  "intro": "Un pinceau biseauté pour appliquer le bronzer ou l'illuminateur crème.",
+  "points": [
+   "Biseauté",
+   "Pour contour et illuminateur",
+   "Poils synthétiques"
+  ],
+  "seo_desc": "Un pinceau biseauté pour appliquer le bronzer ou l'illuminateur crème. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09XVMDDNG",
+    "label": "Default Title",
+    "aed": 23.15,
+    "img": "https://m.media-amazon.com/images/I/51O30v0wtpL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-i-love-flawless-skin-fond-de-teint-30-ml",
+  "title": "Essence I Love Flawless Skin fond de teint, 30 ml",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 90,
+  "option": "Teinte",
+  "intro": "Un fond de teint liquide léger pour unifier le teint avec un fini naturel.",
+  "points": [
+   "Fini naturel",
+   "Texture légère",
+   "Teint unifié"
+  ],
+  "seo_desc": "Un fond de teint liquide léger pour unifier le teint avec un fini naturel. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0C78G31F9",
+    "label": "30 Dark Porcelain",
+    "aed": 22.65,
+    "img": "https://m.media-amazon.com/images/I/61EXU3Wmi4L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C78D7J7R",
+    "label": "50 Medium Ivory",
+    "aed": 19.0,
+    "img": "https://m.media-amazon.com/images/I/61DCNGWYoEL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-juicy-bomb-baume-glossy-2-5-g",
+  "title": "Essence Juicy Bomb baume glossy, 2,5 g",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 20,
+  "option": "Teinte",
+  "intro": "Un baume teinté glossy à la texture fondante, pour des lèvres confortables et brillantes.",
+  "points": [
+   "Texture beurre fondante",
+   "Fini glossy",
+   "Couleur légère"
+  ],
+  "seo_desc": "Un baume teinté glossy à la texture fondante, pour des lèvres confortables et brillantes. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0D6NCNVCD",
+    "label": "01 One In A Melon",
+    "aed": 13.0,
+    "img": "https://m.media-amazon.com/images/I/51kaFkEnmcL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D6NDQCRB",
+    "label": "02 So Berry Cute",
+    "aed": 13.0,
+    "img": "https://m.media-amazon.com/images/I/51E+SkuM2bL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D6NFGQHG",
+    "label": "03 Time To Pitaya",
+    "aed": 13.0,
+    "img": "https://m.media-amazon.com/images/I/51vIMPssckL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-lash-without-limits-mascara",
+  "title": "Essence Lash Without Limits mascara",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-mascaras",
+  "sub": "sub:mk-yeux",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Un mascara qui allonge et donne du volume aux cils, avec une longue tenue.",
+  "points": [
+   "Allonge et donne du volume",
+   "Longue tenue",
+   "Brosse précise"
+  ],
+  "seo_desc": "Un mascara qui allonge et donne du volume aux cils, avec une longue tenue. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0C78G8ZPR",
+    "label": "01 Black",
+    "aed": 12.0,
+    "img": "https://m.media-amazon.com/images/I/61JWwzhVzLL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0F6982SC7",
+    "label": "03 Waterproof",
+    "aed": 12.0,
+    "img": "https://m.media-amazon.com/images/I/71Qoms1AxfL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0F69BVF6G",
+    "label": "04 Tubing",
+    "aed": 10.1,
+    "img": "https://m.media-amazon.com/images/I/71dGcwC756L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-i-love-extreme-mascara-bleu",
+  "title": "Essence I Love Extreme mascara bleu",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-mascaras",
+  "sub": "sub:mk-yeux",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Un mascara bleu pour un regard coloré et plein de volume.",
+  "points": [
+   "Couleur bleue",
+   "Volume extrême",
+   "Regard original"
+  ],
+  "seo_desc": "Un mascara bleu pour un regard coloré et plein de volume. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0D5KL35F9",
+    "label": "Default Title",
+    "aed": 14.0,
+    "img": "https://m.media-amazon.com/images/I/61+gpE0wk6L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-i-love-extreme-mascara-waterproof-12-ml",
+  "title": "Essence I Love Extreme mascara waterproof, 12 ml",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-mascaras",
+  "sub": "sub:mk-yeux",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Le mascara volume I Love Extreme en version waterproof.",
+  "points": [
+   "Volume extrême",
+   "Résiste à l'eau",
+   "Format 12 ml"
+  ],
+  "seo_desc": "Le mascara volume I Love Extreme en version waterproof. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09V1C22T3",
+    "label": "Default Title",
+    "aed": 9.0,
+    "img": "https://m.media-amazon.com/images/I/61xwr6hMkFL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-i-love-flawless-skin-correcteur-4-ml",
+  "title": "Essence I Love Flawless Skin correcteur, 4 ml",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-anticernes",
+  "sub": "sub:mk-correcteurs",
+  "weight_g": 20,
+  "option": "Teinte",
+  "intro": "Un correcteur léger pour estomper les imperfections et les cernes avec une couverture modulable.",
+  "points": [
+   "Couverture modulable",
+   "Formule légère",
+   "Application précise"
+  ],
+  "seo_desc": "Un correcteur léger pour estomper les imperfections et les cernes avec une couverture modulable. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CWJW7W6M",
+    "label": "40 Dark Beige",
+    "aed": 11.25,
+    "img": "https://m.media-amazon.com/images/I/61TA7XAACBL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CWJZRKXC",
+    "label": "50 Light Sand",
+    "aed": 9.59,
+    "img": "https://m.media-amazon.com/images/I/61qzwsCWgcL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CWJYNPTP",
+    "label": "60 Dark Sand",
+    "aed": 11.25,
+    "img": "https://m.media-amazon.com/images/I/61-rxgQ6YYL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-inner-eye-khol",
+  "title": "Essence Inner Eye khôl",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-yeux",
+  "weight_g": 15,
+  "option": "Title",
+  "intro": "Un khôl pour la ligne interne de l'œil.",
+  "points": [
+   "Ligne interne",
+   "Couleur intense",
+   "Texture douce"
+  ],
+  "seo_desc": "Un khôl pour la ligne interne de l'œil. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FKBYTDWS",
+    "label": "Default Title",
+    "aed": 6.0,
+    "img": "https://m.media-amazon.com/images/I/51xHrj67vLL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-jelly-grip-base-de-teint-hydratante-29-ml",
+  "title": "Essence Jelly Grip base de teint hydratante, 29 ml",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 60,
+  "option": "Title",
+  "intro": "Une base gelée hydratante qui prépare la peau avant le maquillage et aide la tenue.",
+  "points": [
+   "Hydrate la peau",
+   "Aide la tenue du maquillage",
+   "Texture gelée"
+  ],
+  "seo_desc": "Une base gelée hydratante qui prépare la peau avant le maquillage et aide la tenue. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CQKFTGH1",
+    "label": "Default Title",
+    "aed": 14.0,
+    "img": "https://m.media-amazon.com/images/I/6103hCg+SmL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-jelly-grip-spray-rafraichissant-aloe",
+  "title": "Essence Jelly Grip spray rafraîchissant à l'aloé",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-sprays-fixateurs",
+  "sub": "sub:mk-correcteurs",
+  "weight_g": 90,
+  "option": "Title",
+  "intro": "Un spray rafraîchissant à l'aloé pour hydrater la peau et aider le maquillage à tenir.",
+  "points": [
+   "Rafraîchit et hydrate",
+   "À l'aloé",
+   "Utilisable avant ou après le maquillage"
+  ],
+  "seo_desc": "Un spray rafraîchissant à l'aloé pour hydrater la peau et aider le maquillage à tenir. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FK5LW6S9",
+    "label": "Default Title",
+    "aed": 13.51,
+    "img": "https://m.media-amazon.com/images/I/61A-99u73kL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-jelly-grip-stick-base-contour-yeux",
+  "title": "Essence Jelly Grip stick base contour des yeux",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Un stick base pour le contour des yeux qui prépare la zone avant l'anticerne.",
+  "points": [
+   "Format stick",
+   "Prépare le contour des yeux",
+   "Aide la tenue de l'anticerne"
+  ],
+  "seo_desc": "Un stick base pour le contour des yeux qui prépare la zone avant l'anticerne. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0D6NFSSHD",
+    "label": "Default Title",
+    "aed": 12.75,
+    "img": "https://m.media-amazon.com/images/I/61DBqeo8elL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-juicy-bomb-gloss-repulpant",
+  "title": "Essence Juicy Bomb gloss repulpant",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Un gloss repulpant fruité qui donne du volume et de la brillance aux lèvres.",
+  "points": [
+   "Effet repulpant",
+   "Brillance intense",
+   "Parfum fruité"
+  ],
+  "seo_desc": "Un gloss repulpant fruité qui donne du volume et de la brillance aux lèvres. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GJPYJMS5",
+    "label": "01",
+    "aed": 9.47,
+    "img": "https://m.media-amazon.com/images/I/51+070vx6VL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GX23VWMM",
+    "label": "04",
+    "aed": 14.25,
+    "img": "https://m.media-amazon.com/images/I/613dU6xpnbL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GJPY98LN",
+    "label": "08",
+    "aed": 15.0,
+    "img": "https://m.media-amazon.com/images/I/51Lf5HgLIeL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-juicy-melon-baume-teinte-levres-joues",
+  "title": "Essence Juicy Melon baume teinté lèvres et joues",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 25,
+  "option": "Title",
+  "intro": "Un baume teinté à utiliser sur les lèvres et les joues pour une touche de couleur fraîche.",
+  "points": [
+   "Lèvres et joues",
+   "Texture hydratante",
+   "Touche de couleur fraîche"
+  ],
+  "seo_desc": "Un baume teinté à utiliser sur les lèvres et les joues pour une touche de couleur fraîche. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0D6NDRHN3",
+    "label": "Default Title",
+    "aed": 14.0,
+    "img": "https://m.media-amazon.com/images/I/71vrRVtzkUL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-kajal-crayon-yeux",
+  "title": "Essence Kajal crayon yeux",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-yeux",
+  "weight_g": 15,
+  "option": "Teinte",
+  "intro": "Un crayon kajal doux pour souligner le regard.",
+  "points": [
+   "Texture douce",
+   "Couleur intense",
+   "Facile à estomper"
+  ],
+  "seo_desc": "Un crayon kajal doux pour souligner le regard. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0038E334K",
+    "label": "01 Black",
+    "aed": 4.0,
+    "img": "https://m.media-amazon.com/images/I/61bIZtZqy+L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B00SEEJGMC",
+    "label": "25 Feel the Mari-time",
+    "aed": 4.3,
+    "img": "https://m.media-amazon.com/images/I/51Axti6GjxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08YFDKBZN",
+    "label": "30 Classic Blue",
+    "aed": 6.0,
+    "img": "https://m.media-amazon.com/images/I/31-VLEZkGwL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-lash-brow-gel-transparent-cils-sourcils",
+  "title": "Essence Lash & Brow gel transparent cils et sourcils",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-sourcils",
+  "weight_g": 20,
+  "option": "Title",
+  "intro": "Un gel transparent pour fixer les sourcils et les cils.",
+  "points": [
+   "Fixe sourcils et cils",
+   "Fini naturel",
+   "Transparent"
+  ],
+  "seo_desc": "Un gel transparent pour fixer les sourcils et les cils. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0038E15JU",
+    "label": "Default Title",
+    "aed": 7.33,
+    "img": "https://m.media-amazon.com/images/I/61Lw5I2WH0L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-lash-princess-mascara-waterproof-12-ml",
+  "title": "Essence Lash Princess mascara waterproof, 12 ml",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-mascaras",
+  "sub": "sub:mk-yeux",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Le mascara Lash Princess effet faux cils en version waterproof.",
+  "points": [
+   "Effet faux cils",
+   "Résiste à l'eau",
+   "Format 12 ml"
+  ],
+  "seo_desc": "Le mascara Lash Princess effet faux cils en version waterproof. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07TXJHYKB",
+    "label": "Default Title",
+    "aed": 11.2,
+    "img": "https://m.media-amazon.com/images/I/71JKC7rsK2L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-lash-princess-mascara-violet",
+  "title": "Essence Lash Princess mascara violet",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-mascaras",
+  "sub": "sub:mk-yeux",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Le mascara Lash Princess effet faux cils en couleur violette.",
+  "points": [
+   "Effet faux cils",
+   "Couleur violette",
+   "Regard original"
+  ],
+  "seo_desc": "Le mascara Lash Princess effet faux cils en couleur violette. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FKGFDS6G",
+    "label": "Default Title",
+    "aed": 12.0,
+    "img": "https://m.media-amazon.com/images/I/614BQgZD5-L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-lash-princess-sculpted-volume-mascara-12-ml",
+  "title": "Essence Lash Princess Sculpted Volume mascara, 12 ml",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-mascaras",
+  "sub": "sub:mk-yeux",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Un mascara Lash Princess qui sculpte les cils et apporte du volume.",
+  "points": [
+   "Volume sculpté",
+   "Cils définis",
+   "Format 12 ml"
+  ],
+  "seo_desc": "Un mascara Lash Princess qui sculpte les cils et apporte du volume. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B06WW9SJ5M",
+    "label": "Default Title",
+    "aed": 10.1,
+    "img": "https://m.media-amazon.com/images/I/51WJv4XzmzL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-liquid-ink-eyeliner-noir",
+  "title": "Essence Liquid Ink eyeliner noir",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-yeux",
+  "weight_g": 20,
+  "option": "Title",
+  "intro": "Un eyeliner liquide noir pour un trait précis.",
+  "points": [
+   "Trait précis",
+   "Noir intense",
+   "Pinceau fin"
+  ],
+  "seo_desc": "Un eyeliner liquide noir pour un trait précis. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B00SPWOWOU",
+    "label": "Default Title",
+    "aed": 9.76,
+    "img": "https://m.media-amazon.com/images/I/51BvXQ2XvHL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-liquid-ink-eyeliner-waterproof-noir",
+  "title": "Essence Liquid Ink eyeliner waterproof noir",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-yeux",
+  "weight_g": 20,
+  "option": "Title",
+  "intro": "Un eyeliner liquide noir waterproof pour un trait précis qui tient.",
+  "points": [
+   "Waterproof",
+   "Trait précis",
+   "Noir intense"
+  ],
+  "seo_desc": "Un eyeliner liquide noir waterproof pour un trait précis qui tient. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0093MG0LE",
+    "label": "Default Title",
+    "aed": 9.98,
+    "img": "https://m.media-amazon.com/images/I/518Szfo7msL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-long-lasting-crayon-yeux",
+  "title": "Essence Long Lasting crayon yeux",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-yeux",
+  "weight_g": 15,
+  "option": "Teinte",
+  "intro": "Un crayon pour les yeux longue tenue.",
+  "points": [
+   "Longue tenue",
+   "Trait précis",
+   "Texture douce"
+  ],
+  "seo_desc": "Un crayon pour les yeux longue tenue. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B004LXKYI0",
+    "label": "02 Hot Chocolate",
+    "aed": 5.68,
+    "img": "https://m.media-amazon.com/images/I/31KwHRQVa+L._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B09HHBSR5H",
+    "label": "34 Sparkling Black",
+    "aed": 5.51,
+    "img": "https://m.media-amazon.com/images/I/31wVqiKLprL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-mascara-courbe-et-volume",
+  "title": "Essence mascara courbe et volume",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-mascaras",
+  "sub": "sub:mk-yeux",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Un mascara pour recourber les cils et leur donner du volume.",
+  "points": [
+   "Cils recourbés",
+   "Volume",
+   "Formule vegan"
+  ],
+  "seo_desc": "Un mascara pour recourber les cils et leur donner du volume. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B08VW5974C",
+    "label": "Default Title",
+    "aed": 12.0,
+    "img": "https://m.media-amazon.com/images/I/51SgHm4WzYL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-micro-precise-crayon-sourcils",
+  "title": "Essence Micro Precise crayon sourcils",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-sourcils",
+  "weight_g": 15,
+  "option": "Teinte",
+  "intro": "Un crayon sourcils à pointe ultra fine avec brosse, pour dessiner des poils précis.",
+  "points": [
+   "Pointe ultra fine",
+   "Brosse intégrée",
+   "Résultat naturel"
+  ],
+  "seo_desc": "Un crayon sourcils à pointe ultra fine avec brosse, pour dessiner des poils précis. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GJPZ8HQ2",
+    "label": "02",
+    "aed": 13.0,
+    "img": "https://m.media-amazon.com/images/I/41Xwi2XNTLL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GJPXN55P",
+    "label": "03",
+    "aed": 11.86,
+    "img": "https://m.media-amazon.com/images/I/41lmDLSHokL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GP71KXX2",
+    "label": "04 Neutral Brown",
+    "aed": 13.0,
+    "img": "https://m.media-amazon.com/images/I/3136-xLl1zL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0GJQ7D2RR",
+    "label": "06 Dark Brown",
+    "aed": 13.0,
+    "img": "https://m.media-amazon.com/images/I/41H6vgpnfRL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-mono-fard-paupieres-mat",
+  "title": "Essence Mono fard à paupières mat",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-palettes",
+  "sub": "sub:mk-yeux",
+  "weight_g": 15,
+  "option": "Teinte",
+  "intro": "Un fard à paupières mat à utiliser seul ou à combiner.",
+  "points": [
+   "Fini mat",
+   "Facile à estomper",
+   "Petit prix"
+  ],
+  "seo_desc": "Un fard à paupières mat à utiliser seul ou à combiner. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GP6BLYLD",
+    "label": "02 Neutral Brown",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/61eeEg4R2zL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0GPQGJVFS",
+    "label": "03",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/51MmwV1B4wL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-poutline-crayon-levres-glisse-douce",
+  "title": "Essence POUTline crayon à lèvres glisse douce",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 15,
+  "option": "Teinte",
+  "intro": "Un crayon à lèvres à la texture douce qui glisse facilement pour dessiner un contour net.",
+  "points": [
+   "Texture glisse douce",
+   "Contour précis",
+   "Couleur confortable"
+  ],
+  "seo_desc": "Un crayon à lèvres à la texture douce qui glisse facilement pour dessiner un contour net. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GP63N4W3",
+    "label": "01 Like To Mauve It",
+    "aed": 6.0,
+    "img": "https://m.media-amazon.com/images/I/31pVbqhqq0L._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0GJPPK393",
+    "label": "04 Cocoa Me Crazy",
+    "aed": 6.0,
+    "img": "https://m.media-amazon.com/images/I/41DexATMkAL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GJPSYLVQ",
+    "label": "05",
+    "aed": 6.0,
+    "img": "https://m.media-amazon.com/images/I/41iRc3v3zhL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-buttermelt-stix-enlumineur-creme-stick",
+  "title": "NYX Buttermelt Stix enlumineur crème stick",
+  "vendor": "NYX",
+  "rayon": "rayon:maquillage-bronzer-eclat",
+  "sub": "sub:mk-joues",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Un stick qui apporte de l'éclat et de la couleur, avec une tenue jusqu'à 8 heures.",
+  "points": [
+   "Éclat et couleur",
+   "Tenue jusqu'à 8 heures",
+   "Format stick"
+  ],
+  "seo_desc": "Un stick qui apporte de l'éclat et de la couleur, avec une tenue jusqu'à 8 heures. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FZC5W6MN",
+    "label": "Love At First Melt",
+    "aed": 19.6,
+    "img": "https://m.media-amazon.com/images/I/51kc1erWgyL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0FZCCSL3T",
+    "label": "Melt You Later",
+    "aed": 12.76,
+    "img": "https://m.media-amazon.com/images/I/81kBFhmyxGL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FZCG6HV2",
+    "label": "Sending Melt",
+    "aed": 31.85,
+    "img": "https://m.media-amazon.com/images/I/51BxNfj4qYL._AC_SL1080_.jpg"
+   }
+  ],
+  "extend": "nyx-buttermelt-stix-enlumineur-creme-stick"
+ },
+ {
+  "handle": "elf-pinceau-kabuki-visage",
+  "title": "e.l.f. pinceau kabuki visage",
+  "vendor": "e.l.f.",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
+  "weight_g": 60,
+  "option": "Title",
+  "intro": "Un pinceau kabuki à poils synthétiques pour appliquer bronzer, poudre ou illuminateur.",
+  "points": [
+   "Poils synthétiques doux",
+   "Compact et polyvalent",
+   "Bronzer, poudre, illuminateur"
+  ],
+  "seo_desc": "Un pinceau kabuki à poils synthétiques pour appliquer bronzer, poudre ou illuminateur. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B00373HS7K",
+    "label": "Default Title",
+    "aed": 34.86,
+    "img": "https://m.media-amazon.com/images/I/61BmMpMLb4L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "elf-pro-recourbe-cils",
+  "title": "e.l.f. Pro recourbe-cils",
+  "vendor": "e.l.f.",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
   "weight_g": 80,
-  "option": "Format",
-  "intro": "La première crème solaire minérale d'Uriage pour les bébés, à la peau fragile, avec une très haute protection SPF 50+ contre les UVA et les UVB. Sans parfum et résistante à l'eau, elle s'applique sur le visage et le corps. À renouveler régulièrement et après la baignade.",
-  "points": ["Crème minérale, très haute protection SPF 50+", "Sans parfum, résiste à l'eau", "Pour peaux fragiles, visage et corps", "À l'eau thermale d'Uriage"],
-  "seo_desc": "Crème solaire minérale bébé Uriage 1ère SPF 50+, sans parfum, pour peaux fragiles. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [{"asin": "B06XPLXSYW", "label": "50 ml", "aed": 125.0, "img": "https://m.media-amazon.com/images/I/615C3C3m3VL._AC_SL1500_.jpg"}]
+  "option": "Title",
+  "intro": "Un recourbe-cils contouré pour recourber les cils et ouvrir le regard.",
+  "points": [
+   "Forme contourée",
+   "Tenue longue durée",
+   "Ouvre le regard"
+  ],
+  "seo_desc": "Un recourbe-cils contouré pour recourber les cils et ouvrir le regard. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07ZVYM365",
+    "label": "Default Title",
+    "aed": 33.0,
+    "img": "https://m.media-amazon.com/images/I/61N4WwdQIlL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "elf-no-budge-trio-pinceaux-yeux",
+  "title": "e.l.f. No Budge trio de pinceaux yeux",
+  "vendor": "e.l.f.",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Un trio de pinceaux pour appliquer et estomper les fards à paupières.",
+  "points": [
+   "3 pinceaux",
+   "Poils synthétiques",
+   "Pour fards à paupières"
+  ],
+  "seo_desc": "Un trio de pinceaux pour appliquer et estomper les fards à paupières. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0BSP3LRFN",
+    "label": "Default Title",
+    "aed": 45.93,
+    "img": "https://m.media-amazon.com/images/I/51AyhNP9sAL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "elf-pinceau-blush-liquide-camo",
+  "title": "e.l.f. pinceau blush liquide Camo",
+  "vendor": "e.l.f.",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
+  "weight_g": 50,
+  "option": "Title",
+  "intro": "Un pinceau biseauté pour appliquer et estomper les blushs.",
+  "points": [
+   "Biseauté",
+   "Poils synthétiques",
+   "Pour blush"
+  ],
+  "seo_desc": "Un pinceau biseauté pour appliquer et estomper les blushs. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CPFX9BZ2",
+    "label": "Default Title",
+    "aed": 30.39,
+    "img": "https://m.media-amazon.com/images/I/51BmOkk9k6L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-what-the-fake-gloss-repulpant",
+  "title": "Essence What the Fake! gloss repulpant",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Un gloss repulpant pour un effet volume immédiat et des lèvres brillantes.",
+  "points": [
+   "Effet repulpant",
+   "Brillance intense",
+   "Fini lumineux"
+  ],
+  "seo_desc": "Un gloss repulpant pour un effet volume immédiat et des lèvres brillantes. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GJPPMSK4",
+    "label": "100",
+    "aed": 18.0,
+    "img": "https://m.media-amazon.com/images/I/61hfUd8BmtL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GJPSSQ5B",
+    "label": "101",
+    "aed": 13.51,
+    "img": "https://m.media-amazon.com/images/I/61N+k+I0-TL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GJPL5JQH",
+    "label": "102",
+    "aed": 17.1,
+    "img": "https://m.media-amazon.com/images/I/618dlLyhCQL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GJPKZN14",
+    "label": "103",
+    "aed": 17.16,
+    "img": "https://m.media-amazon.com/images/I/61CxHJJwcjL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-wonder-full-base-5-en-1",
+  "title": "Essence Wonder Full base 5 en 1",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 60,
+  "option": "Title",
+  "intro": "Une base 5 en 1 qui prépare le teint et apporte un fini éclatant.",
+  "points": [
+   "5 bénéfices en 1",
+   "Prépare le teint",
+   "Éclat naturel"
+  ],
+  "seo_desc": "Une base 5 en 1 qui prépare le teint et apporte un fini éclatant. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0D6NF7DNY",
+    "label": "Default Title",
+    "aed": 17.41,
+    "img": "https://m.media-amazon.com/images/I/61uvsxvLMLL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-aqua-jelly-rouge-levres-change-couleur",
+  "title": "Essence Aqua Jelly rouge à lèvres qui change de couleur",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 20,
+  "option": "Title",
+  "intro": "Un rouge à lèvres gelée qui change de couleur au contact des lèvres, pour une teinte unique.",
+  "points": [
+   "Couleur qui s'adapte aux lèvres",
+   "Texture gelée",
+   "Fini brillant"
+  ],
+  "seo_desc": "Un rouge à lèvres gelée qui change de couleur au contact des lèvres, pour une teinte unique. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FK5LS9KZ",
+    "label": "Default Title",
+    "aed": 17.0,
+    "img": "https://m.media-amazon.com/images/I/71z86CQSHQL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-baa-loose-poudre-libre",
+  "title": "Essence Baa Loose poudre libre",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-poudres",
+  "sub": "sub:mk-correcteurs",
+  "weight_g": 40,
+  "option": "Title",
+  "intro": "Une poudre libre pour fixer le maquillage et matifier le teint.",
+  "points": [
+   "Fixe le maquillage",
+   "Fini mat doux",
+   "Texture fine"
+  ],
+  "seo_desc": "Une poudre libre pour fixer le maquillage et matifier le teint. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09V346X7F",
+    "label": "Default Title",
+    "aed": 12.63,
+    "img": "https://m.media-amazon.com/images/I/71xalae45VL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-baby-got-blush-blush-5-5-g",
+  "title": "Essence Baby Got Blush blush, 5,5 g",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-blush",
+  "sub": "sub:mk-joues",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Un blush qui apporte de la couleur et de l'éclat aux joues.",
+  "points": [
+   "Couleur et éclat",
+   "Facile à estomper",
+   "Petit format pratique"
+  ],
+  "seo_desc": "Un blush qui apporte de la couleur et de l'éclat aux joues. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0D6NDR12R",
+    "label": "40 Sweets & Roses",
+    "aed": 14.11,
+    "img": "https://m.media-amazon.com/images/I/718j2qYyjuL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D6NDLX36",
+    "label": "50",
+    "aed": 9.47,
+    "img": "https://m.media-amazon.com/images/I/71YN8vE8o+L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-baby-got-bronze-stick-bronzant-5-5-g",
+  "title": "Essence Baby Got Bronze stick bronzant, 5,5 g",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-bronzer-eclat",
+  "sub": "sub:mk-joues",
+  "weight_g": 25,
+  "option": "Teinte",
+  "intro": "Un stick bronzant crème pour sculpter et réchauffer le visage en un geste.",
+  "points": [
+   "Texture crème facile à estomper",
+   "Effet bonne mine",
+   "Format stick pratique"
+  ],
+  "seo_desc": "Un stick bronzant crème pour sculpter et réchauffer le visage en un geste. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0B5RCXCT6",
+    "label": "10",
+    "aed": 9.47,
+    "img": "https://m.media-amazon.com/images/I/61MXwHastaL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D6NDW21V",
+    "label": "40 Hazelnut Hug",
+    "aed": 9.47,
+    "img": "https://m.media-amazon.com/images/I/61QN3wR+IkL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-baby-got-glow-stick-illuminateur",
+  "title": "Essence Baby Got Glow stick illuminateur",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-bronzer-eclat",
+  "sub": "sub:mk-joues",
+  "weight_g": 25,
+  "option": "Teinte",
+  "intro": "Un stick illuminateur pour apporter de la lumière aux pommettes et au visage.",
+  "points": [
+   "Éclat lumineux",
+   "Texture crème",
+   "Format stick pratique"
+  ],
+  "seo_desc": "Un stick illuminateur pour apporter de la lumière aux pommettes et au visage. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FK5KPPLG",
+    "label": "10",
+    "aed": 12.75,
+    "img": "https://m.media-amazon.com/images/I/71QLFb84uSL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FKC2LD9Z",
+    "label": "20",
+    "aed": 12.75,
+    "img": "https://m.media-amazon.com/images/I/71sh8c8YZlL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-blur-souffle-creme-levres-mate-3-6-ml",
+  "title": "Essence Blur Soufflé crème à lèvres mate, 3,6 ml",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 25,
+  "option": "Teinte",
+  "intro": "Une crème à lèvres mate à la texture soufflée, pour un fini flou et doux.",
+  "points": [
+   "Fini mat flouté",
+   "Texture légère et confortable",
+   "Couleur intense"
+  ],
+  "seo_desc": "Une crème à lèvres mate à la texture soufflée, pour un fini flou et doux. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GJPZ1YD6",
+    "label": "01",
+    "aed": 15.0,
+    "img": "https://m.media-amazon.com/images/I/51W0-XL6gJL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GP6QSMMG",
+    "label": "02",
+    "aed": 17.0,
+    "img": "https://m.media-amazon.com/images/I/412AhopFtgL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0GPQCSZ2P",
+    "label": "03 Hot Offline",
+    "aed": 16.19,
+    "img": "https://m.media-amazon.com/images/I/414mdUstyfL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0GJPTGXVF",
+    "label": "05 Crush Hour",
+    "aed": 10.73,
+    "img": "https://m.media-amazon.com/images/I/51urPJ+2lIL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GP6BMYC7",
+    "label": "06",
+    "aed": 12.75,
+    "img": "https://m.media-amazon.com/images/I/418O9UagXTL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0GWJGR5SZ",
+    "label": "07 Main Character",
+    "aed": 17.0,
+    "img": "https://m.media-amazon.com/images/I/61-I9hBQ+pL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GJPYN4MC",
+    "label": "08",
+    "aed": 17.0,
+    "img": "https://m.media-amazon.com/images/I/51h0BCDaPFL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GWJKJ97H",
+    "label": "10 Status Toast",
+    "aed": 17.0,
+    "img": "https://m.media-amazon.com/images/I/61GdGBBLBeL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GJPTKMHY",
+    "label": "11",
+    "aed": 15.76,
+    "img": "https://m.media-amazon.com/images/I/513syIlIEPL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GWJK8T38",
+    "label": "12 Soft Launch",
+    "aed": 17.0,
+    "img": "https://m.media-amazon.com/images/I/61gZljqPYnL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-blush-crush",
+  "title": "Essence Blush Crush!",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-blush",
+  "sub": "sub:mk-joues",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Un blush de la gamme Blush Crush! pour une touche de couleur sur les joues.",
+  "points": [
+   "Couleur douce",
+   "Facile à estomper",
+   "Petit prix"
+  ],
+  "seo_desc": "Un blush de la gamme Blush Crush! pour une touche de couleur sur les joues. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CQKF36BT",
+    "label": "Default Title",
+    "aed": 12.0,
+    "img": "https://m.media-amazon.com/images/I/71FH6O7O9LL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-bouncy-plump-base-lissante",
+  "title": "Essence Bouncy Plump base lissante",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 60,
+  "option": "Title",
+  "intro": "Une base lissante pour préparer la peau avant le maquillage.",
+  "points": [
+   "Effet lissant",
+   "Prépare la peau",
+   "Texture rebondie"
+  ],
+  "seo_desc": "Une base lissante pour préparer la peau avant le maquillage. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FK5K43RV",
+    "label": "Default Title",
+    "aed": 14.0,
+    "img": "https://m.media-amazon.com/images/I/61nGAG4v8XL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-bright-eyes-stick-contour-yeux",
+  "title": "Essence Bright Eyes! stick contour des yeux",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-anticernes",
+  "sub": "sub:mk-correcteurs",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Un stick nourrissant pour le contour des yeux qui apporte de l'éclat au regard.",
+  "points": [
+   "Format stick",
+   "Nourrit et illumine",
+   "Effet regard reposé"
+  ],
+  "seo_desc": "Un stick nourrissant pour le contour des yeux qui apporte de l'éclat au regard. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0C78FQ53H",
+    "label": "Default Title",
+    "aed": 17.0,
+    "img": "https://m.media-amazon.com/images/I/61JFWXqeRZL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-brow-lifting-gel-sourcils",
+  "title": "Essence Brow Lifting gel sourcils",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-sourcils",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Un gel pour sourcils qui les fixe et les structure.",
+  "points": [
+   "Fixe les sourcils",
+   "Effet structuré",
+   "Fini naturel"
+  ],
+  "seo_desc": "Un gel pour sourcils qui les fixe et les structure. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CQKL459B",
+    "label": "Default Title",
+    "aed": 15.01,
+    "img": "https://m.media-amazon.com/images/I/61SV58bUaWL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-call-me-queen-mascara-effet-faux-cils",
+  "title": "Essence Call Me Queen mascara effet faux cils",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-mascaras",
+  "sub": "sub:mk-yeux",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Un mascara dramatique pour un effet faux cils.",
+  "points": [
+   "Effet faux cils",
+   "Cils volumineux",
+   "Regard intense"
+  ],
+  "seo_desc": "Un mascara dramatique pour un effet faux cils. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CQKHXLJ1",
+    "label": "Classique",
+    "aed": 10.0,
+    "img": "https://m.media-amazon.com/images/I/61pdSm8i8ML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D6NFNCGB",
+    "label": "Waterproof",
+    "aed": 16.0,
+    "img": "https://m.media-amazon.com/images/I/61g351SopOL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-camouflage-matte-correcteur-8-ml",
+  "title": "Essence Camouflage+ Matte correcteur, 8 ml",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-anticernes",
+  "sub": "sub:mk-correcteurs",
+  "weight_g": 25,
+  "option": "Teinte",
+  "intro": "Un correcteur mat à couvrance élevée pour camoufler les imperfections.",
+  "points": [
+   "Fini mat",
+   "Haute couvrance",
+   "Applicateur précis"
+  ],
+  "seo_desc": "Un correcteur mat à couvrance élevée pour camoufler les imperfections. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FK5MJ6D1",
+    "label": "100",
+    "aed": 15.0,
+    "img": "https://m.media-amazon.com/images/I/51L-HqCLd0L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FKC3YXHJ",
+    "label": "150",
+    "aed": 9.47,
+    "img": "https://m.media-amazon.com/images/I/513NaV8z2wL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FK5KKR5R",
+    "label": "160",
+    "aed": 9.47,
+    "img": "https://m.media-amazon.com/images/I/51kZrXUqvwL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FK5JYJ6V",
+    "label": "180",
+    "aed": 11.25,
+    "img": "https://m.media-amazon.com/images/I/51SSjZiBoTL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-chili-bomb-gloss-brillant",
+  "title": "Essence Chili Bomb gloss brillant",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Un gloss brillant à effet repulpant, pour des lèvres pulpeuses et lumineuses.",
+  "points": [
+   "Brillance intense",
+   "Effet repulpant",
+   "Fini lumineux"
+  ],
+  "seo_desc": "Un gloss brillant à effet repulpant, pour des lèvres pulpeuses et lumineuses. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FK5N57XF",
+    "label": "Default Title",
+    "aed": 9.0,
+    "img": "https://m.media-amazon.com/images/I/61hMrmvDezL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-choco-bomb-gloss-brillant-10-ml",
+  "title": "Essence Choco Bomb gloss brillant, 10 ml",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Un gloss brillant à la touche chocolat, pour un fini lumineux et gourmand.",
+  "points": [
+   "Brillance intense",
+   "Parfum chocolat",
+   "Texture non collante"
+  ],
+  "seo_desc": "Un gloss brillant à la touche chocolat, pour un fini lumineux et gourmand. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FK5LHMG7",
+    "label": "Default Title",
+    "aed": 7.0,
+    "img": "https://m.media-amazon.com/images/I/61SLKb3muWL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-dip-eyeliner-waterproof-24h",
+  "title": "Essence Dip Eyeliner waterproof 24h",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-yeux",
+  "weight_g": 25,
+  "option": "Title",
+  "intro": "Un eyeliner en pot waterproof longue tenue.",
+  "points": [
+   "Waterproof",
+   "Tenue 24 h",
+   "Trait net"
+  ],
+  "seo_desc": "Un eyeliner en pot waterproof longue tenue. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0C78D5FVW",
+    "label": "Default Title",
+    "aed": 11.25,
+    "img": "https://m.media-amazon.com/images/I/61P5RAgwsDL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-disney-alice-in-wonderland-palette-fards-paupieres",
+  "title": "Essence Disney Alice in Wonderland palette de fards à paupières",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-palettes",
+  "sub": "sub:mk-yeux",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Une palette de fards à paupières de la collection Disney Alice in Wonderland.",
+  "points": [
+   "Collection Disney",
+   "Teintes variées",
+   "Format pratique"
+  ],
+  "seo_desc": "Une palette de fards à paupières de la collection Disney Alice in Wonderland. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FT8P58Z9",
+    "label": "Default Title",
+    "aed": 32.25,
+    "img": "https://m.media-amazon.com/images/I/81dlknSIFxL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-disney-alice-in-wonderland-blush-mousse",
+  "title": "Essence Disney Alice in Wonderland blush mousse",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-blush",
+  "sub": "sub:mk-joues",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Un blush mousse de la collection Disney Alice in Wonderland.",
+  "points": [
+   "Texture mousse",
+   "Collection Disney",
+   "Facile à estomper"
+  ],
+  "seo_desc": "Un blush mousse de la collection Disney Alice in Wonderland. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FT8QD3X4",
+    "label": "Default Title",
+    "aed": 14.5,
+    "img": "https://m.media-amazon.com/images/I/61pbHionl4L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-disney-alice-in-wonderland-illuminateur-liquide",
+  "title": "Essence Disney Alice in Wonderland illuminateur liquide",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-bronzer-eclat",
+  "sub": "sub:mk-joues",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Un illuminateur liquide de la collection Disney Alice in Wonderland.",
+  "points": [
+   "Éclat lumineux",
+   "Collection Disney",
+   "Facile à estomper"
+  ],
+  "seo_desc": "Un illuminateur liquide de la collection Disney Alice in Wonderland. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FT8LJV9G",
+    "label": "Default Title",
+    "aed": 16.0,
+    "img": "https://m.media-amazon.com/images/I/71dFtKw-EIL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-disney-villains-ursula-pinceau-fard-paupieres",
+  "title": "Essence Disney Villains Ursula pinceau fard à paupières",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
+  "weight_g": 40,
+  "option": "Title",
+  "intro": "Un pinceau pour appliquer les fards à paupières, de la collection Disney Villains.",
+  "points": [
+   "Pour fards à paupières",
+   "Collection Disney Villains",
+   "Poils doux"
+  ],
+  "seo_desc": "Un pinceau pour appliquer les fards à paupières, de la collection Disney Villains. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0BHDMW9RX",
+    "label": "Default Title",
+    "aed": 11.35,
+    "img": "https://m.media-amazon.com/images/I/515bYWszL4L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-electric-glow-rouge-levres-change-couleur",
+  "title": "Essence Electric Glow rouge à lèvres qui change de couleur",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 20,
+  "option": "Title",
+  "intro": "Un rouge à lèvres qui change de couleur selon le pH des lèvres, pour un résultat personnel.",
+  "points": [
+   "Couleur qui s'adapte aux lèvres",
+   "Fini brillant",
+   "Facile à porter"
+  ],
+  "seo_desc": "Un rouge à lèvres qui change de couleur selon le pH des lèvres, pour un résultat personnel. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09JSNZJQB",
+    "label": "Default Title",
+    "aed": 12.0,
+    "img": "https://m.media-amazon.com/images/I/61wB05qEzBL._AC_SL1400_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-extra-long-lasting-eyeliner-stylo-noir",
+  "title": "Essence Extra Long-Lasting eyeliner stylo noir",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-yeux",
+  "weight_g": 20,
+  "option": "Title",
+  "intro": "Un eyeliner stylo noir longue tenue.",
+  "points": [
+   "Longue tenue",
+   "Pointe fine",
+   "Noir intense"
+  ],
+  "seo_desc": "Un eyeliner stylo noir longue tenue. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0C78F5HT3",
+    "label": "Default Title",
+    "aed": 9.76,
+    "img": "https://m.media-amazon.com/images/I/51GNVLWyGPL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-extreme-shine-gloss-volume-5-ml",
+  "title": "Essence Extreme Shine gloss volume, 5 ml",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 25,
+  "option": "Teinte",
+  "intro": "Un gloss ultra brillant à effet volume, pour des lèvres éclatantes.",
+  "points": [
+   "Brillance extrême",
+   "Effet volume",
+   "Fini non collant"
+  ],
+  "seo_desc": "Un gloss ultra brillant à effet volume, pour des lèvres éclatantes. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0D6NF1NRV",
+    "label": "13 Glazed Berry",
+    "aed": 13.0,
+    "img": "https://m.media-amazon.com/images/I/61e4rwQNLiL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FLPZNL2W",
+    "label": "16 Nude Sorbet",
+    "aed": 13.0,
+    "img": "https://m.media-amazon.com/images/I/61mUX+xVm6L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "huda-beauty-easy-blur-natural-airbrush-foundation-30-ml",
+  "extend": "huda-beauty-easy-blur-natural-airbrush-foundation-30-ml",
+  "title": "Huda Beauty Easy Blur fond de teint effet flouté, 30 ml",
+  "vendor": "Huda Beauty",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 90,
+  "option": "Teinte",
+  "intro": "",
+  "points": [],
+  "seo_desc": "",
+  "variants": [
+   {
+    "asin": "B0DGD3C7NT",
+    "label": "230N Macaroon",
+    "aed": 75.75,
+    "img": "https://m.media-amazon.com/images/I/51UcqtXQIiL._AC_SL1437_.jpg"
+   },
+   {
+    "asin": "B0DHLZ6KHD",
+    "label": "140G Cashew",
+    "aed": 99.25,
+    "img": "https://m.media-amazon.com/images/I/51vq7wHjsWL._AC_SL1458_.jpg"
+   },
+   {
+    "asin": "B0DG13T5T2",
+    "label": "255B Apple Pie",
+    "aed": 78.25,
+    "img": "https://m.media-amazon.com/images/I/61dOG8XXc2L._AC_SL1446_.jpg"
+   },
+   {
+    "asin": "B0DMPLWZ2R",
+    "label": "500G Mocha",
+    "aed": 95.0,
+    "img": "https://m.media-amazon.com/images/I/51ShyR5OE7L._AC_SL1286_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "huda-beauty-faux-filler-lip-gloss-3-9-ml",
+  "extend": "huda-beauty-faux-filler-lip-gloss-3-9-ml",
+  "title": "Huda Beauty Faux Filler gloss repulpant, 3,9 ml",
+  "vendor": "Huda Beauty",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "",
+  "points": [],
+  "seo_desc": "",
+  "variants": [
+   {
+    "asin": "B0DLLH3JD3",
+    "label": "She Fire",
+    "aed": 99.0,
+    "img": "https://m.media-amazon.com/images/I/61G+MrkLOTL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "real-techniques-eponges-miracle-complexion",
+  "title": "Real Techniques éponges de maquillage Miracle",
+  "vendor": "Real Techniques",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
+  "weight_g": 40,
+  "option": "Modèle",
+  "intro": "Les éponges Miracle de Real Techniques pour fondre le fond de teint, l'anticerne et la poudre.",
+  "points": [
+   "Une éponge par modèle, au choix",
+   "Sans latex, s'utilise humide ou sèche",
+   "Application uniforme sans traces"
+  ],
+  "seo_desc": "Les éponges Miracle de Real Techniques pour fondre le fond de teint, l'anticerne et la poudre. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B00EUBPHR6",
+    "label": "Miracle Complexion (orange)",
+    "aed": 24.0,
+    "img": "https://m.media-amazon.com/images/I/71-gXRUepFL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07V2J6YKM",
+    "label": "Miracle Powder (poudre)",
+    "aed": 33.4,
+    "img": "https://m.media-amazon.com/images/I/71VAToET2+L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01N5Y9YB7",
+    "label": "Expert double embout",
+    "aed": 35.0,
+    "img": "https://m.media-amazon.com/images/I/51uZFq0J7YL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0C63N4PJQ",
+    "label": "Miracle Powder Puff 2-en-1",
+    "aed": 27.5,
+    "img": "https://m.media-amazon.com/images/I/81z+ahcbDxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DKL6LL8T",
+    "label": "Miracle Fingerprint",
+    "aed": 39.09,
+    "img": "https://m.media-amazon.com/images/I/71n8w2sezSL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "real-techniques-pinceaux-teint",
+  "title": "Real Techniques pinceaux fond de teint et teint",
+  "vendor": "Real Techniques",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
+  "weight_g": 60,
+  "option": "Modèle",
+  "intro": "Des pinceaux Real Techniques pour appliquer le fond de teint, l'anticerne et les produits crème avec un fini lisse.",
+  "points": [
+   "Un pinceau par modèle, au choix",
+   "Poils synthétiques doux",
+   "Fini lisse et uniforme"
+  ],
+  "seo_desc": "Des pinceaux Real Techniques pour appliquer le fond de teint, l'anticerne et les produits crème avec un fini lisse. Disponible chez Aimé Essentials à Djibo",
+  "variants": [
+   {
+    "asin": "B007O7AZBG",
+    "label": "Expert Face Brush",
+    "aed": 30.5,
+    "img": "https://m.media-amazon.com/images/I/71Gg-ei5VQL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B075RY88DT",
+    "label": "Complexion Blender",
+    "aed": 39.0,
+    "img": "https://m.media-amazon.com/images/I/51SYee2sPzL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07NLGM96X",
+    "label": "Foundation Blender",
+    "aed": 39.99,
+    "img": "https://m.media-amazon.com/images/I/715VkQ5gf1L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08S8PV695",
+    "label": "Seamless Complexion",
+    "aed": 45.0,
+    "img": "https://m.media-amazon.com/images/I/61TtX2cB7RL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B00TXB66SW",
+    "label": "101 Triangle Foundation",
+    "aed": 29.0,
+    "img": "https://m.media-amazon.com/images/I/41X8Vmkq9QL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0CLYQLHVX",
+    "label": "Bubble Blending",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/71RfOQd6zuL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CLYRV9B9",
+    "label": "Glow Round Base",
+    "aed": 62.1,
+    "img": "https://m.media-amazon.com/images/I/71Gxtyx1r6L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B09PCBLR78",
+    "label": "Everything Face",
+    "aed": 42.0,
+    "img": "https://m.media-amazon.com/images/I/61BAhnWKWGL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08P2JZBLM",
+    "label": "Cover & Conceal double embout",
+    "aed": 78.9,
+    "img": "https://m.media-amazon.com/images/I/51B3C72HRaL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CZ2QZRWP",
+    "label": "Extra Big Stippling",
+    "aed": 72.8,
+    "img": "https://m.media-amazon.com/images/I/61agiiZVydL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07B7T2CFD",
+    "label": "Mini Expert Face",
+    "aed": 22.5,
+    "img": "https://m.media-amazon.com/images/I/517YUemy2DL._AC_SL1080_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "real-techniques-pinceaux-poudre-joues-contour",
+  "title": "Real Techniques pinceaux poudre, blush et contour",
+  "vendor": "Real Techniques",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
+  "weight_g": 60,
+  "option": "Modèle",
+  "intro": "Des pinceaux Real Techniques pour la poudre, le blush, le contour et l'illuminateur.",
+  "points": [
+   "Un pinceau par modèle, au choix",
+   "Poils synthétiques doux",
+   "Pour poudre, blush, contour et illuminateur"
+  ],
+  "seo_desc": "Des pinceaux Real Techniques pour la poudre, le blush, le contour et l'illuminateur. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B00TXB6592",
+    "label": "100 Arched Powder",
+    "aed": 39.0,
+    "img": "https://m.media-amazon.com/images/I/41zGntrSsvL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B01BOY206W",
+    "label": "1413M Setting Brush",
+    "aed": 49.99,
+    "img": "https://m.media-amazon.com/images/I/617rRnit3QL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CZ2YG2M1",
+    "label": "Extra Big Powder",
+    "aed": 45.5,
+    "img": "https://m.media-amazon.com/images/I/71+HWIOj2zL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CZ2YDZH3",
+    "label": "Extra Big Finishing",
+    "aed": 58.0,
+    "img": "https://m.media-amazon.com/images/I/71+OJtH1CSL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B073ZG5GCW",
+    "label": "Blush Brush",
+    "aed": 47.62,
+    "img": "https://m.media-amazon.com/images/I/51gQdB1goBL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B09PCC9RCR",
+    "label": "Tapered Cheek",
+    "aed": 49.99,
+    "img": "https://m.media-amazon.com/images/I/61car2WnmdL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08S8LLZJB",
+    "label": "Filtered Cheek",
+    "aed": 39.0,
+    "img": "https://m.media-amazon.com/images/I/41pJJ5cENGL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B085DGMHZN",
+    "label": "Instapop Cheek",
+    "aed": 39.99,
+    "img": "https://m.media-amazon.com/images/I/61jvIo9G64L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DPLJR627",
+    "label": "Vivid Escape Color Pop Blush",
+    "aed": 45.76,
+    "img": "https://m.media-amazon.com/images/I/619gSlpIecL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B004TSFB1M",
+    "label": "1404 Shading Brush",
+    "aed": 25.0,
+    "img": "https://m.media-amazon.com/images/I/51hoMidyMVL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0745DMMQ9",
+    "label": "Shading Brush",
+    "aed": 29.0,
+    "img": "https://m.media-amazon.com/images/I/51zt8vIdGfL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D53MBHLW",
+    "label": "Hyperbrights Sculpt Lock Contour",
+    "aed": 39.99,
+    "img": "https://m.media-amazon.com/images/I/71fpLInuCcL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D7HVMS49",
+    "label": "Solar Power Soft Shadow Contour",
+    "aed": 49.99,
+    "img": "https://m.media-amazon.com/images/I/612OZmOxDIL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BYTJDS87",
+    "label": "Nectar Pop Surreal Sheen Powder",
+    "aed": 70.0,
+    "img": "https://m.media-amazon.com/images/I/519OQtDpqzL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07B7S82X3",
+    "label": "Mini Multitask",
+    "aed": 22.5,
+    "img": "https://m.media-amazon.com/images/I/61Al4RtGyVL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "real-techniques-pinceaux-yeux-anticerne",
+  "title": "Real Techniques pinceaux yeux et anticerne",
+  "vendor": "Real Techniques",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
+  "weight_g": 50,
+  "option": "Modèle",
+  "intro": "Des pinceaux Real Techniques pour l'anticerne, les fards à paupières, le trait et les sourcils.",
+  "points": [
+   "Un pinceau ou un set par modèle, au choix",
+   "Poils synthétiques doux",
+   "Pour un maquillage des yeux précis"
+  ],
+  "seo_desc": "Des pinceaux Real Techniques pour l'anticerne, les fards à paupières, le trait et les sourcils. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B01N0L42FZ",
+    "label": "Expert Concealer Brush",
+    "aed": 32.88,
+    "img": "https://m.media-amazon.com/images/I/51LxjkLsdGL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08S8NGQ3J",
+    "label": "Brightening Concealer",
+    "aed": 27.0,
+    "img": "https://m.media-amazon.com/images/I/6148dB+U52L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D7HVY2JF",
+    "label": "Solar Power Light Lift Concealer",
+    "aed": 49.99,
+    "img": "https://m.media-amazon.com/images/I/61E69njOhiL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01N1MKXEM",
+    "label": "Eye Shade + Blend (trio)",
+    "aed": 33.5,
+    "img": "https://m.media-amazon.com/images/I/61CidlX9H8L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01MZZJ3O2",
+    "label": "Enhanced Eye Set",
+    "aed": 49.99,
+    "img": "https://m.media-amazon.com/images/I/71EcDOsSWFL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08BX1V7CS",
+    "label": "Everyday Eye Essentials",
+    "aed": 45.9,
+    "img": "https://m.media-amazon.com/images/I/81j6JEo5jnL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B09VCM1PCR",
+    "label": "Eye Love Drama",
+    "aed": 49.99,
+    "img": "https://m.media-amazon.com/images/I/71y8fKU+haL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B09VCLXVF7",
+    "label": "Naturally Beautiful (plats)",
+    "aed": 61.4,
+    "img": "https://m.media-amazon.com/images/I/51QRf2jpdJL._AC_SL1010_.jpg"
+   },
+   {
+    "asin": "B0D1SVKFQ8",
+    "label": "Starlit Gaze Eye Lash",
+    "aed": 32.0,
+    "img": "https://m.media-amazon.com/images/I/81pYMx1a1VL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D538VDFG",
+    "label": "Hyper Brights Bold Type",
+    "aed": 39.0,
+    "img": "https://m.media-amazon.com/images/I/81OvqPZNkxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C69WCQGM",
+    "label": "Nectar Pop Fine Line + Fill",
+    "aed": 73.5,
+    "img": "https://m.media-amazon.com/images/I/51N6Y0L0FtL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0G4V9BTCZ",
+    "label": "Eye-Conic Essentials (5 pièces)",
+    "aed": 61.87,
+    "img": "https://m.media-amazon.com/images/I/71qK4EfSVCL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BLT2MZS9",
+    "label": "Brow Shaping Set",
+    "aed": 40.0,
+    "img": "https://m.media-amazon.com/images/I/61OEHDydj3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BLT4WFKW",
+    "label": "Brow Styling Set",
+    "aed": 51.68,
+    "img": "https://m.media-amazon.com/images/I/61UEUtrSilL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D7HXHPP9",
+    "label": "Smolder Eye + Brow (duo)",
+    "aed": 38.28,
+    "img": "https://m.media-amazon.com/images/I/5168SbfvnYL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "real-techniques-sets-de-pinceaux",
+  "title": "Real Techniques sets de pinceaux et éponges",
+  "vendor": "Real Techniques",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
+  "weight_g": 200,
+  "option": "Modèle",
+  "intro": "Les sets de pinceaux et d'éponges Real Techniques pour avoir tout le nécessaire en un seul achat.",
+  "points": [
+   "Un set par modèle, au choix",
+   "Pinceaux et éponges assortis",
+   "Idéal pour débuter ou voyager"
+  ],
+  "seo_desc": "Les sets de pinceaux et d'éponges Real Techniques pour avoir tout le nécessaire en un seul achat. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B099KZGYQC",
+    "label": "Natural Glow Mini Kit",
+    "aed": 26.5,
+    "img": "https://m.media-amazon.com/images/I/71f-YbiEhNL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DXVYBSSM",
+    "label": "Cherry on Top Marshmallow (3 puffs)",
+    "aed": 36.0,
+    "img": "https://m.media-amazon.com/images/I/812efcrjpYL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07FTXBNVL",
+    "label": "Everyday Essentials (5 pièces)",
+    "aed": 46.59,
+    "img": "https://m.media-amazon.com/images/I/81byWsc0lYL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BLT4LT1K",
+    "label": "Face Base Kit (4 pièces)",
+    "aed": 49.99,
+    "img": "https://m.media-amazon.com/images/I/81tNXEFUBYL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0F8VTKNYS",
+    "label": "Cherry on Top MesmerEYES (trio)",
+    "aed": 53.06,
+    "img": "https://m.media-amazon.com/images/I/71VhmbJgtVL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BNT1NSBL",
+    "label": "Level Up (pinceaux + éponge)",
+    "aed": 64.7,
+    "img": "https://m.media-amazon.com/images/I/71Fg9d8UKzL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07V3N78F7",
+    "label": "Artist Essentials (5 pièces)",
+    "aed": 68.0,
+    "img": "https://m.media-amazon.com/images/I/71RnGrA8tdL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D5R7SCGS",
+    "label": "Glowstorm (mini pinceau + éponge)",
+    "aed": 52.38,
+    "img": "https://m.media-amazon.com/images/I/71X+osEv55L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D1TB2FV8",
+    "label": "Sleigh the Night (mini, 4 pièces)",
+    "aed": 75.24,
+    "img": "https://m.media-amazon.com/images/I/71danVEiDhL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B09VCK62XY",
+    "label": "Endless Summer (6 pièces)",
+    "aed": 79.0,
+    "img": "https://m.media-amazon.com/images/I/71iBV9lmN7L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B09VCPB6DT",
+    "label": "The Wanderer (9 pièces)",
+    "aed": 80.11,
+    "img": "https://m.media-amazon.com/images/I/81SylyZGMeL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FCY6SYKK",
+    "label": "Blend + Jet (4 pièces)",
+    "aed": 79.0,
+    "img": "https://m.media-amazon.com/images/I/81Ag13L-0dL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FJRDRM1T",
+    "label": "New Nudes On The Glow (mini, 6 pièces)",
+    "aed": 84.0,
+    "img": "https://m.media-amazon.com/images/I/71UG+JE6+pL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "real-techniques-nettoyage-pinceaux-soin-visage",
+  "title": "Real Techniques nettoyants pinceaux et accessoires soin",
+  "vendor": "Real Techniques",
+  "rayon": "rayon:maquillage-pinceaux-eponges",
+  "sub": "sub:mk-accessoires",
+  "weight_g": 150,
+  "option": "Modèle",
+  "intro": "De quoi nettoyer ses pinceaux et éponges Real Techniques, et un pinceau pour appliquer ses soins.",
+  "points": [
+   "Un produit par modèle, au choix",
+   "Garde pinceaux et éponges propres",
+   "Application hygiénique des soins"
+  ],
+  "seo_desc": "De quoi nettoyer ses pinceaux et éponges Real Techniques, et un pinceau pour appliquer ses soins. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07V3N7LQF",
+    "label": "Brush Cleansing Palette",
+    "aed": 30.51,
+    "img": "https://m.media-amazon.com/images/I/51vUHwZOQ5L._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B08S8S2J6F",
+    "label": "Brush Cleansing Gel",
+    "aed": 52.42,
+    "img": "https://m.media-amazon.com/images/I/41LGU+iSS5L._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B09VCK5PN5",
+    "label": "Brosse soin + spatule inox",
+    "aed": 33.0,
+    "img": "https://m.media-amazon.com/images/I/41NWIkxNVIL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-sky-high-mascara",
+  "extend": "maybelline-sky-high-mascara",
+  "title": "Maybelline Sky High mascara",
+  "vendor": "Maybelline",
+  "weight_g": 200,
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B08WR5CPNB",
+    "label": "Black (noir)",
+    "aed": 36.41,
+    "img": "https://m.media-amazon.com/images/I/51uiuG3lo9L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08P4YPB8Q",
+    "label": "Very Black",
+    "aed": 55.0,
+    "img": "https://m.media-amazon.com/images/I/7148XTp6KrL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B09NQHCKJK",
+    "label": "Cosmic Black (lavable)",
+    "aed": 32.05,
+    "img": "https://m.media-amazon.com/images/I/515RdJzicsL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08H3JPH74",
+    "label": "Blackest Black (lavable)",
+    "aed": 47.82,
+    "img": "https://m.media-amazon.com/images/I/71Q+MCFRkTL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08H4FSGDW",
+    "label": "Very Black (lavable)",
+    "aed": 59.68,
+    "img": "https://m.media-amazon.com/images/I/71hFqakMG1L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08H46YXYH",
+    "label": "Very Black (waterproof)",
+    "aed": 34.74,
+    "img": "https://m.media-amazon.com/images/I/71frVkTEtHL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08H43738R",
+    "label": "Brownish Black (waterproof)",
+    "aed": 61.0,
+    "img": "https://m.media-amazon.com/images/I/71EbhLKjO8L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BNJ6XS8Y",
+    "label": "Brown (brun)",
+    "aed": 51.65,
+    "img": "https://m.media-amazon.com/images/I/71s1rzlYTJL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B09VCXH9GF",
+    "label": "True Brown (lavable)",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/71xix2ag6SL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CJ5FPMN3",
+    "label": "Burgundy Haze (bordeaux)",
+    "aed": 59.85,
+    "img": "https://m.media-amazon.com/images/I/71rBCZiYyvL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D1PH5J8S",
+    "label": "Burgundy Haze (lavable)",
+    "aed": 59.28,
+    "img": "https://m.media-amazon.com/images/I/71A9zLLQ4RL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CJ5GBZPC",
+    "label": "Blue Mist (bleu)",
+    "aed": 40.0,
+    "img": "https://m.media-amazon.com/images/I/61+Qd1xeb-L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FY76R4M6",
+    "label": "Navy Blue (bleu marine)",
+    "aed": 74.66,
+    "img": "https://m.media-amazon.com/images/I/618JsXD8CtL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CJ5GZQ3C",
+    "label": "Pink Air (rose)",
+    "aed": 77.0,
+    "img": "https://m.media-amazon.com/images/I/71se9wW0OxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DHCYMWG8",
+    "label": "Cherry Sky (violet foncé)",
+    "aed": 56.0,
+    "img": "https://m.media-amazon.com/images/I/71yoZ3G-DJL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0F5BWVK9R",
+    "label": "Plum Twilight (lavable)",
+    "aed": 96.8,
+    "img": "https://m.media-amazon.com/images/I/81cEjhYBBFL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DHCX41WF",
+    "label": "Green Altitude (vert)",
+    "aed": 79.76,
+    "img": "https://m.media-amazon.com/images/I/71i8ZkHS8WL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DHCYMVQJ",
+    "label": "Space Diamond (pailleté)",
+    "aed": 73.54,
+    "img": "https://m.media-amazon.com/images/I/71Ab4S+HAvL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FGJDSZKM",
+    "label": "Gold Glitz (pailleté doré)",
+    "aed": 73.93,
+    "img": "https://m.media-amazon.com/images/I/71ZQ2JMhRIL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "e-l-f-camo-liquid-blush-4-ml",
+  "extend": "e-l-f-camo-liquid-blush-4-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B004IQNH9S",
+    "label": "Mint",
+    "aed": 40.2,
+    "img": "https://m.media-amazon.com/images/I/61haVjRnFeL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "e-l-f-glow-reviver-huile-a-levres-7-6-ml",
+  "extend": "e-l-f-glow-reviver-huile-a-levres-7-6-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0CMJZVT5P",
+    "label": "Honey Talks",
+    "aed": 41.77,
+    "img": "https://m.media-amazon.com/images/I/610BzlDTpDL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CLRPWT11",
+    "label": "Red Delicious",
+    "aed": 37.0,
+    "img": "https://m.media-amazon.com/images/I/615Nsg6BoML._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "revolution-pout-tint-3-ml",
+  "extend": "revolution-pout-tint-3-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0CT47M46T",
+    "label": "Pink",
+    "aed": 34.0,
+    "img": "https://m.media-amazon.com/images/I/71OIbd30ZaL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CT479B3G",
+    "label": "Purple",
+    "aed": 53.0,
+    "img": "https://m.media-amazon.com/images/I/71-aY71Ie-L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-sunkisser-blush-liquide-4-7-ml",
+  "extend": "maybelline-sunkisser-blush-liquide-4-7-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0CWRZ8QS8",
+    "label": "City Sizzle",
+    "aed": 28.15,
+    "img": "https://m.media-amazon.com/images/I/71148wsioRL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-paris-infaillible-more-than-concealer-anti-cernes-11-ml",
+  "extend": "loreal-paris-infaillible-more-than-concealer-anti-cernes-11-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B07MR3N2PK",
+    "label": "Biscuit",
+    "aed": 97.63,
+    "img": "https://m.media-amazon.com/images/I/51Rm19zNkIL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B09RQ6C54M",
+    "label": "328.5 - Creme Brulee",
+    "aed": 63.69,
+    "img": "https://m.media-amazon.com/images/I/51fJlrlaQ1L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07MR214BC",
+    "label": "320 - Porcelain",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/41CmjdoXrDL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B007P4ZGPI",
+    "label": "328 - Linen",
+    "aed": 61.0,
+    "img": "https://m.media-amazon.com/images/I/51fSis9Vj-L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B07N4CVQZC",
+    "label": "324 - Oatmeal",
+    "aed": 64.0,
+    "img": "https://m.media-amazon.com/images/I/612mEWVLkCL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07M9KG789",
+    "label": "332 Amber",
+    "aed": 57.56,
+    "img": "https://m.media-amazon.com/images/I/61Yxf6gNH1L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07N3Y6QZ7",
+    "label": "Fawn",
+    "aed": 64.0,
+    "img": "https://m.media-amazon.com/images/I/41EwV2rHV3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07MR3SZ8D",
+    "label": "325 - Bisque",
+    "aed": 68.23,
+    "img": "https://m.media-amazon.com/images/I/612xv5IlrzL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "tirtir-mask-fit-red-cushion",
+  "extend": "tirtir-mask-fit-red-cushion",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0D2L45BVX",
+    "label": "40N Cinnamon",
+    "aed": 45.22,
+    "img": "https://m.media-amazon.com/images/I/715vPe5pwML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D58H8PVY",
+    "label": "51N Fudge - 18g",
+    "aed": 29.1,
+    "img": "https://m.media-amazon.com/images/I/71d2EUY89sL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DBZKKG5H",
+    "label": "beige",
+    "aed": 81.45,
+    "img": "https://m.media-amazon.com/images/I/71qYxmRW4aL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D2L39Y4P",
+    "label": "Red",
+    "aed": 85.95,
+    "img": "https://m.media-amazon.com/images/I/71xjNRy+bbL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-superstay-matte-ink",
+  "extend": "maybelline-superstay-matte-ink",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B077NDT2ZQ",
+    "label": "60 Poet",
+    "aed": 65.59,
+    "img": "https://m.media-amazon.com/images/I/51u+qF3pHGL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07VFPNV4T",
+    "label": "Pathfinder",
+    "aed": 75.42,
+    "img": "https://m.media-amazon.com/images/I/513PgkN3MeL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0816PBHHF",
+    "label": "Warm Blush Pink",
+    "aed": 68.69,
+    "img": "https://m.media-amazon.com/images/I/41VVIKK9szL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0816PS5NR",
+    "label": "Light Fuchsia",
+    "aed": 49.99,
+    "img": "https://m.media-amazon.com/images/I/51oDKtmkyXL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07D7LXBQX",
+    "label": "120 Artist",
+    "aed": 79.04,
+    "img": "https://m.media-amazon.com/images/I/61rK9q-bBxL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-soft-matte-lip-cream-8-ml",
+  "extend": "nyx-soft-matte-lip-cream-8-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B00IAK9VGG",
+    "label": "Prague",
+    "aed": 39.5,
+    "img": "https://m.media-amazon.com/images/I/41KI0vqSqAL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B01A4BOYRO",
+    "label": "Purple",
+    "aed": 38.0,
+    "img": "https://m.media-amazon.com/images/I/41biUhkq+7L._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07B4QVY6P",
+    "label": "Deep Purple",
+    "aed": 74.19,
+    "img": "https://m.media-amazon.com/images/I/61-IJ1eIGRL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01C6VRCS8",
+    "label": "red",
+    "aed": 66.86,
+    "img": "https://m.media-amazon.com/images/I/41KtrC7tJOL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B019YRFDZ6",
+    "label": "Vancouver",
+    "aed": 42.98,
+    "img": "https://m.media-amazon.com/images/I/418y22IiMkL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B004LXJO68",
+    "label": "Stockholm",
+    "aed": 38.85,
+    "img": "https://m.media-amazon.com/images/I/61RZWIAFr6S._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B004LXMLFE",
+    "label": "Antwerp",
+    "aed": 52.56,
+    "img": "https://m.media-amazon.com/images/I/61+2z-IaBwS._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-buttermelt-blush-poudre",
+  "extend": "nyx-buttermelt-blush-poudre",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0CZ63J96Q",
+    "label": "tan",
+    "aed": 67.53,
+    "img": "https://m.media-amazon.com/images/I/71CZACiUZ1L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "l-oreal-paris-infaillible-matte-resistance-rouge-a-levres-liquide",
+  "extend": "l-oreal-paris-infaillible-matte-resistance-rouge-a-levres-liquide",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0CXF8HKL7",
+    "label": "600 First Kiss",
+    "aed": 99.48,
+    "img": "https://m.media-amazon.com/images/I/61qUYslROiL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "e-l-f-power-grip-dewy-setting-spray-80-ml",
+  "extend": "e-l-f-power-grip-dewy-setting-spray-80-ml",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B0GVGCKV53",
+    "label": "rose",
+    "aed": 60.0,
+    "img": "https://m.media-amazon.com/images/I/61cOzGB0WTL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "klar"
+ },
+ {
+  "handle": "stardw-pochette-zippee-fleurs-en-relief",
+  "extend": "stardw-pochette-zippee-fleurs-en-relief",
+  "option": "Coloris",
+  "variants": [
+   {
+    "asin": "B0C1NFTV9B",
+    "label": "Brown Leopard",
+    "aed": 49.87,
+    "img": "https://m.media-amazon.com/images/I/81JJMt8dExL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NJGL3L",
+    "label": "Green Mushrooms",
+    "aed": 41.81,
+    "img": "https://m.media-amazon.com/images/I/81ISpXOddNL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NLRLQ4",
+    "label": "Purple Flora",
+    "aed": 55.84,
+    "img": "https://m.media-amazon.com/images/I/81SjGy-iTqL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CHW8663R",
+    "label": "Purple Florals",
+    "aed": 55.34,
+    "img": "https://m.media-amazon.com/images/I/714xHsbWZEL._AC_SL1001_.jpg"
+   },
+   {
+    "asin": "B0C1NKK5T5",
+    "label": "Yellow Floral",
+    "aed": 39.0,
+    "img": "https://m.media-amazon.com/images/I/81RvwhQTWdL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NFSYLJ",
+    "label": "Red Mushroom",
+    "aed": 89.51,
+    "img": "https://m.media-amazon.com/images/I/81pfOboGf5L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NJB671",
+    "label": "Green Flowers",
+    "aed": 29.68,
+    "img": "https://m.media-amazon.com/images/I/81Yg3y8HdmL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DDBW44F9",
+    "label": "Berry Green",
+    "aed": 25.59,
+    "img": "https://m.media-amazon.com/images/I/71HXpbnHzjL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CHS547Y6",
+    "label": "Rainbow",
+    "aed": 30.91,
+    "img": "https://m.media-amazon.com/images/I/81Mywc1chvL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C3CM8PRD",
+    "label": "Colorful Stripes",
+    "aed": 55.08,
+    "img": "https://m.media-amazon.com/images/I/71lxxhkxCvL._AC_SL1097_.jpg"
+   },
+   {
+    "asin": "B0C1NHHNN9",
+    "label": "Pink Flowers",
+    "aed": 52.14,
+    "img": "https://m.media-amazon.com/images/I/81r50DjIKUL._AC_SL1445_.jpg"
+   },
+   {
+    "asin": "B0CBMRNHYW",
+    "label": "Oil Painting Style",
+    "aed": 65.1,
+    "img": "https://m.media-amazon.com/images/I/91GJNLcaFxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NGC2XJ",
+    "label": "Checkered",
+    "aed": 24.88,
+    "img": "https://m.media-amazon.com/images/I/81fb0Zq-aoL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C45T645R",
+    "label": "Yellow Mushroom",
+    "aed": 44.55,
+    "img": "https://m.media-amazon.com/images/I/91G0qpg-IxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D7MMDXW6",
+    "label": "Butterfly White",
+    "aed": 72.44,
+    "img": "https://m.media-amazon.com/images/I/8157+jtg6bL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NHP3PY",
+    "label": "Red Floral",
+    "aed": 29.87,
+    "img": "https://m.media-amazon.com/images/I/81I8QulsVIL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CKXRB6P5",
+    "label": "Rose Red",
+    "aed": 47.3,
+    "img": "https://m.media-amazon.com/images/I/71HKE-p7iZL._AC_SL1463_.jpg"
+   },
+   {
+    "asin": "B0C1NGF7C8",
+    "label": "Gray Leopard",
+    "aed": 28.99,
+    "img": "https://m.media-amazon.com/images/I/814fW9q8jsL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NJ77ZV",
+    "label": "Colorful Daisies",
+    "aed": 28.2,
+    "img": "https://m.media-amazon.com/images/I/81jmLzm5MwL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NJ99YL",
+    "label": "Embossed Flowers",
+    "aed": 31.0,
+    "img": "https://m.media-amazon.com/images/I/71VoxY7FVZL._AC_SL1239_.jpg"
+   },
+   {
+    "asin": "B0CHW9TVRM",
+    "label": "Tulip White",
+    "aed": 19.8,
+    "img": "https://m.media-amazon.com/images/I/61SSDpixFUL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NGTH14",
+    "label": "Vintage Flowers",
+    "aed": 57.11,
+    "img": "https://m.media-amazon.com/images/I/81j1zxL4lML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NGKT9G",
+    "label": "Garden",
+    "aed": 27.71,
+    "img": "https://m.media-amazon.com/images/I/81QyNVPVHSL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D7MLPQGG",
+    "label": "Butterfly Black",
+    "aed": 45.0,
+    "img": "https://m.media-amazon.com/images/I/81teVqtrNRL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CZKXZHJP",
+    "label": "Fresh",
+    "aed": 45.0,
+    "img": "https://m.media-amazon.com/images/I/81G5o8QAGjL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NHPWBY",
+    "label": "Pink Heart",
+    "aed": 31.0,
+    "img": "https://m.media-amazon.com/images/I/913LCWNZkaL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NHFFG6",
+    "label": "Green Flora",
+    "aed": 51.52,
+    "img": "https://m.media-amazon.com/images/I/81bohptsZUL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CCVQM5KX",
+    "label": "Dandelion Blue",
+    "aed": 54.26,
+    "img": "https://m.media-amazon.com/images/I/81xt3kNloLL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D87CM44B",
+    "label": "Berry",
+    "aed": 29.99,
+    "img": "https://m.media-amazon.com/images/I/81s39zsV+ML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CHW7NQBT",
+    "label": "Embossed Rose",
+    "aed": 30.09,
+    "img": "https://m.media-amazon.com/images/I/81PDR+3PHWL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C1NFVQF4",
+    "label": "White Flowers",
+    "aed": 90.58,
+    "img": "https://m.media-amazon.com/images/I/81SHaNZcurL._AC_SL1443_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "tirtir-waterism-tinted-lip-gloss-mini",
+  "extend": "tirtir-waterism-tinted-lip-gloss-mini",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DSBTRD2P",
+    "label": "07 Cassis Plum",
+    "aed": 35.2,
+    "img": "https://m.media-amazon.com/images/I/51LU8IlW+AL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0DSBVQR8T",
+    "label": "04 Fig Peach",
+    "aed": 35.2,
+    "img": "https://m.media-amazon.com/images/I/51XZAvLkeqL._AC_SL1080_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "elf-pinceau-de-fondu",
+  "extend": "elf-pinceau-de-fondu",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B07FL52RCJ",
+    "label": "Rose",
+    "aed": 41.18,
+    "img": "https://m.media-amazon.com/images/I/71WykxXu6ML._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Black"
+ },
+ {
+  "handle": "essence-baby-got-glow-illuminateur-liquide-10-ml",
+  "extend": "essence-baby-got-glow-illuminateur-liquide-10-ml",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B0CQKH7VC4",
+    "label": "10 Sassy in Silk",
+    "aed": 39.54,
+    "img": "https://m.media-amazon.com/images/I/51khkMYLC8L._AC_SL1200_.jpg"
+   }
+  ],
+  "first_label": "20 Rose and Shine"
+ },
+ {
+  "handle": "elf-16hr-camo-concealer-correcteur-6-ml",
+  "extend": "elf-16hr-camo-concealer-correcteur-6-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B07MWMSKQJ",
+    "label": "Fair Warm",
+    "aed": 43.79,
+    "img": "https://m.media-amazon.com/images/I/61EOHzGqtuL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08LHH6PJC",
+    "label": "Deep Candy",
+    "aed": 45.25,
+    "img": "https://m.media-amazon.com/images/I/41DwFxJzGCL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07MWTLT64",
+    "label": "medium beige",
+    "aed": 40.2,
+    "img": "https://m.media-amazon.com/images/I/61JxyhHcJVL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "revolution-kiss-drip-lip-tint-3-ml",
+  "extend": "revolution-kiss-drip-lip-tint-3-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0GQBCC1MQ",
+    "label": "Peach Fizz",
+    "aed": 46.0,
+    "img": "https://m.media-amazon.com/images/I/61MXOUD8oKL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-paris-infaillible-serum-teinte-24h",
+  "extend": "loreal-paris-infaillible-serum-teinte-24h",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0F2MQX83N",
+    "label": "1-2 ROSY LIGHT",
+    "aed": 60.24,
+    "img": "https://m.media-amazon.com/images/I/41qbZJ3j-oL._AC_SL1080_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-true-match-foundation-30-ml",
+  "extend": "loreal-true-match-foundation-30-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B01CQLIVS8",
+    "label": "Rose",
+    "aed": 77.45,
+    "img": "https://m.media-amazon.com/images/I/61vzyB8NwEL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH53P4V",
+    "label": "C8, Medium Deep",
+    "aed": 61.27,
+    "img": "https://m.media-amazon.com/images/I/61B5XQTfm+L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07CS444QJ",
+    "label": "9N Truffle",
+    "aed": 55.21,
+    "img": "https://m.media-amazon.com/images/I/51rCa9iXdsL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07ZH4FDSR",
+    "label": "No. 12.N Ebony",
+    "aed": 46.64,
+    "img": "https://m.media-amazon.com/images/I/71MHhxuSrDL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08XYK3NZM",
+    "label": "No, 11.N Cafe Profond",
+    "aed": 59.97,
+    "img": "https://m.media-amazon.com/images/I/51F5w+azGIL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCGZ5NZF",
+    "label": "W10 TRUE",
+    "aed": 68.43,
+    "img": "https://m.media-amazon.com/images/I/71KBU0w+2gL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCGX374T",
+    "label": "Medium Deep",
+    "aed": 69.52,
+    "img": "https://m.media-amazon.com/images/I/61QzDCeBM6L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH41Y8G",
+    "label": "W2.5",
+    "aed": 59.98,
+    "img": "https://m.media-amazon.com/images/I/61qu6zcmjpL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH2CZTJ",
+    "label": "C3, Light Medium",
+    "aed": 70.76,
+    "img": "https://m.media-amazon.com/images/I/61OEb2wnRcL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH6Y3D7",
+    "label": "N2, Light",
+    "aed": 64.67,
+    "img": "https://m.media-amazon.com/images/I/61cOefjV+WL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BFRV3GCS",
+    "label": "C5, Medium",
+    "aed": 67.2,
+    "img": "https://m.media-amazon.com/images/I/61ShxXjdNzL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH488X6",
+    "label": "C7, Medium Deep",
+    "aed": 71.28,
+    "img": "https://m.media-amazon.com/images/I/61iqdGMP2zL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH5PTQ3",
+    "label": "W3, Light Medium",
+    "aed": 51.93,
+    "img": "https://m.media-amazon.com/images/I/610-9cikGXL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01CQLIW78",
+    "label": "Cappucino 8N",
+    "aed": 70.16,
+    "img": "https://m.media-amazon.com/images/I/71jGz24DIcL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B015JBF1RQ",
+    "label": "Medium Beige",
+    "aed": 50.7,
+    "img": "https://m.media-amazon.com/images/I/61TDt7B+haL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BFRVQGXH",
+    "label": "N1, Light",
+    "aed": 74.36,
+    "img": "https://m.media-amazon.com/images/I/61tCOo29PlL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCGXNC3Z",
+    "label": "W9, Medium Deep",
+    "aed": 59.02,
+    "img": "https://m.media-amazon.com/images/I/61v1W8t3jUL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BFRVV836",
+    "label": "W5, Medium",
+    "aed": 58.17,
+    "img": "https://m.media-amazon.com/images/I/61Lu6Wbj3IL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH4MQ7Z",
+    "label": "C9",
+    "aed": 59.75,
+    "img": "https://m.media-amazon.com/images/I/61EqlVW4i7L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCJ1FM5W",
+    "label": "w10.5",
+    "aed": 82.89,
+    "img": "https://m.media-amazon.com/images/I/61jOqM3zP9L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01K7XNUVA",
+    "label": "Light, Pinkish-Beige",
+    "aed": 94.71,
+    "img": "https://m.media-amazon.com/images/I/51zm6K4vzxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0751M54C3",
+    "label": "8,5 W Toffee",
+    "aed": 76.41,
+    "img": "https://m.media-amazon.com/images/I/616N5WVDO3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07C2NKKW1",
+    "label": "Nr. 8R/8C",
+    "aed": 65.01,
+    "img": "https://m.media-amazon.com/images/I/61-gi6w96UL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH2G9HD",
+    "label": "N5",
+    "aed": 72.9,
+    "img": "https://m.media-amazon.com/images/I/61HkauHj47L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01GHP58C6",
+    "label": "Tan Skin Tone 10R Espresso",
+    "aed": 38.42,
+    "img": "https://m.media-amazon.com/images/I/61oM7BPVvTL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH4W84N",
+    "label": "C1.5, Light",
+    "aed": 60.67,
+    "img": "https://m.media-amazon.com/images/I/61QMWGaex9L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01GHP57S6",
+    "label": "9R Deep Cool Tan Skin Tone",
+    "aed": 48.52,
+    "img": "https://m.media-amazon.com/images/I/51uxX+oSdGL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07XNM7BQT",
+    "label": "Desert (6.5.N)",
+    "aed": 56.28,
+    "img": "https://m.media-amazon.com/images/I/61C5s+uYPCL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH2ZL1X",
+    "label": "N0.5",
+    "aed": 58.85,
+    "img": "https://m.media-amazon.com/images/I/61moGAyL7eL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH33BRJ",
+    "label": "C2.5, Light Medium",
+    "aed": 61.07,
+    "img": "https://m.media-amazon.com/images/I/61TYh7cu7AL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCGZ5KRL",
+    "label": "C1, Light",
+    "aed": 62.13,
+    "img": "https://m.media-amazon.com/images/I/610pHKLLVAL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH357LC",
+    "label": "W4, Light Medium",
+    "aed": 77.76,
+    "img": "https://m.media-amazon.com/images/I/61dP+BMqb7L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0751NGPVX",
+    "label": "9.5W Mahogany",
+    "aed": 68.49,
+    "img": "https://m.media-amazon.com/images/I/51SPfFbt4UL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH31JQW",
+    "label": "W6",
+    "aed": 59.98,
+    "img": "https://m.media-amazon.com/images/I/61HV1xUVd0L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH2254Q",
+    "label": "C6, Medium",
+    "aed": 69.05,
+    "img": "https://m.media-amazon.com/images/I/61+fkpoIUOL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCGZZ87B",
+    "label": "W8, Medium Deep",
+    "aed": 52.72,
+    "img": "https://m.media-amazon.com/images/I/613z-tEBwWL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B013P9MKMI",
+    "label": "No. 4.N Beige",
+    "aed": 66.7,
+    "img": "https://m.media-amazon.com/images/I/61cWRPMyt3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH4G43F",
+    "label": "W4.5, Light Medium",
+    "aed": 57.91,
+    "img": "https://m.media-amazon.com/images/I/61HAP7Iu0ML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH5WVW6",
+    "label": "N4",
+    "aed": 59.98,
+    "img": "https://m.media-amazon.com/images/I/61HQORM1HlL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH6GVJ1",
+    "label": "C2",
+    "aed": 56.87,
+    "img": "https://m.media-amazon.com/images/I/61AhfAQ0FgL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH5X963",
+    "label": "Light",
+    "aed": 59.88,
+    "img": "https://m.media-amazon.com/images/I/61Yl4kIwK3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCH4XLDD",
+    "label": "N6, Medium",
+    "aed": 63.0,
+    "img": "https://m.media-amazon.com/images/I/61+EaqclonL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BCGZZ62V",
+    "label": "Light medium",
+    "aed": 56.51,
+    "img": "https://m.media-amazon.com/images/I/61RZCypbaYL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-fat-oil-lip-drip-4-8-ml",
+  "extend": "nyx-fat-oil-lip-drip-4-8-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0BL8J88L1",
+    "label": "black / black",
+    "aed": 30.0,
+    "img": "https://m.media-amazon.com/images/I/61mr3EQxl0L._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0BL8CPW6R",
+    "label": "brown",
+    "aed": 31.0,
+    "img": "https://m.media-amazon.com/images/I/51ZIbBOnbDL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0BL8HY2QP",
+    "label": "flower butterfly lily:pink",
+    "aed": 31.0,
+    "img": "https://m.media-amazon.com/images/I/61-H2fFdM1L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-make-me-brow-eyebrow-gel-mascara-3-8-ml",
+  "extend": "essence-make-me-brow-eyebrow-gel-mascara-3-8-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DQDFMG45",
+    "label": "08 Black Brows",
+    "aed": 37.54,
+    "img": "https://m.media-amazon.com/images/I/61jas4pnloL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-gentle-vitamin-c-serum-30-ml",
+  "extend": "dr-althea-gentle-vitamin-c-serum-30-ml",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B0C1MZ3RPH",
+    "label": "Vitamin C Boosting RENEWED",
+    "aed": 62.34,
+    "img": "https://m.media-amazon.com/images/I/61F7nG+Gm9L._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Gentle Vitamin C"
+ },
+ {
+  "handle": "nyx-epic-wear-liner-stick",
+  "extend": "nyx-epic-wear-liner-stick",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B08B22KXVD",
+    "label": "Dusty Mauve",
+    "aed": 51.98,
+    "img": "https://m.media-amazon.com/images/I/51CHBxts9AL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08B23FD8F",
+    "label": "Magenta Shock",
+    "aed": 40.0,
+    "img": "https://m.media-amazon.com/images/I/615GKKIVMML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0856DKH9M",
+    "label": "r.blue",
+    "aed": 61.0,
+    "img": "https://m.media-amazon.com/images/I/61HKBUpXyLL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "l-oreal-paris-telescopic-mascara-noir",
+  "extend": "l-oreal-paris-telescopic-mascara-noir",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B004BCZ5SU",
+    "label": "Washable Black",
+    "aed": 66.98,
+    "img": "https://m.media-amazon.com/images/I/61We5mY8dsL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-make-em-wonder-fond-de-teint-mat-24h-30-ml",
+  "extend": "nyx-make-em-wonder-fond-de-teint-mat-24h-30-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0FZCFPXS6",
+    "label": "28 Cinnamon",
+    "aed": 76.94,
+    "img": "https://m.media-amazon.com/images/I/615Cb1OdNjL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-cant-stop-wont-stop-correcteur-contour",
+  "extend": "nyx-cant-stop-wont-stop-correcteur-contour",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B07KBCRMSD",
+    "label": "Tan",
+    "aed": 65.71,
+    "img": "https://m.media-amazon.com/images/I/41XemMrLhXL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07KBX3BS8",
+    "label": "light",
+    "aed": 41.63,
+    "img": "https://m.media-amazon.com/images/I/61AUzlZDfoL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07KB9XT4Q",
+    "label": "gold**",
+    "aed": 54.94,
+    "img": "https://m.media-amazon.com/images/I/51gSDbxjzqL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07KBLB984",
+    "label": "Golden Honey",
+    "aed": 87.94,
+    "img": "https://m.media-amazon.com/images/I/51H2MAsxfWL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "medicube-jelly-mist-serum-pink-pdrn-100-ml",
+  "extend": "medicube-jelly-mist-serum-pink-pdrn-100-ml",
+  "option": "Parfum",
+  "variants": [
+   {
+    "asin": "B0FYN9CJKC",
+    "label": "PDRN Collagen 2.02 fl.oz",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/61dJ3ERlczL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "PDRN Collagen 3.38 fl.oz"
+ },
+ {
+  "handle": "essence-i-love-extreme-mascara-volume-12-ml",
+  "extend": "essence-i-love-extreme-mascara-volume-12-ml",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B012XYSK1G",
+    "label": "Black Waterproof",
+    "aed": 15.0,
+    "img": "https://m.media-amazon.com/images/I/61ahnYKLPvL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Black"
+ },
+ {
+  "handle": "revolution-anticernes-conceal-define-irl-filter",
+  "extend": "revolution-anticernes-conceal-define-irl-filter",
+  "option": "Modèle",
+  "variants": [
+   {
+    "asin": "B08CTCXG31",
+    "label": "F16.5",
+    "aed": 83.98,
+    "img": "https://m.media-amazon.com/images/I/71NHmMMe2hL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B091CPVQZ9",
+    "label": "F6",
+    "aed": 81.0,
+    "img": "https://m.media-amazon.com/images/I/61HgR4cfJTL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08GJBZF3R",
+    "label": "F1",
+    "aed": 66.64,
+    "img": "https://m.media-amazon.com/images/I/61hx8WKg87L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B079DQT2YW",
+    "label": "C14",
+    "aed": 59.9,
+    "img": "https://m.media-amazon.com/images/I/617YBbx2-JS._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07KV3B4VD",
+    "label": "F10.5",
+    "aed": 38.76,
+    "img": "https://m.media-amazon.com/images/I/41qKyXCT+mL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B079DQ64W9",
+    "label": "C4",
+    "aed": 50.0,
+    "img": "https://m.media-amazon.com/images/I/714iqAZqx1S._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B079DQ4SX1",
+    "label": "C9",
+    "aed": 49.68,
+    "img": "https://m.media-amazon.com/images/I/71fZsvix1SS._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08GM1QTDQ",
+    "label": "Universal",
+    "aed": 65.85,
+    "img": "https://m.media-amazon.com/images/I/5169nHuggNL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07KV3B4VP",
+    "label": "Dark with red undertone",
+    "aed": 57.0,
+    "img": "https://m.media-amazon.com/images/I/71AmUk3mzOS._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B078YDRH72",
+    "label": "bright",
+    "aed": 36.98,
+    "img": "https://m.media-amazon.com/images/I/71zoz2z86WS._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07KV9FFD2",
+    "label": "F7",
+    "aed": 68.04,
+    "img": "https://m.media-amazon.com/images/I/61hQu8N9deL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07N9C1GGJ",
+    "label": "c8.5",
+    "aed": 58.93,
+    "img": "https://m.media-amazon.com/images/I/71KjsE8EGqS._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07KVBMCVS",
+    "label": "F6.5",
+    "aed": 87.58,
+    "img": "https://m.media-amazon.com/images/I/717f-pk1+AS._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-sunkisser-enlumineur-liquide-4-7-ml",
+  "extend": "maybelline-sunkisser-enlumineur-liquide-4-7-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DGQTYZYG",
+    "label": "Rose Gold",
+    "aed": 22.6,
+    "img": "https://m.media-amazon.com/images/I/51O3rreyMZL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-paris-infaillible-laque-resistance-rouge-a-levres-liquide",
+  "extend": "loreal-paris-infaillible-laque-resistance-rouge-a-levres-liquide",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DXGVWJ1C",
+    "label": "Red Bisou",
+    "aed": 85.0,
+    "img": "https://m.media-amazon.com/images/I/51z5SAQ1F3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DXGCRJW1",
+    "label": "Le Nu Rose",
+    "aed": 85.49,
+    "img": "https://m.media-amazon.com/images/I/41dm+4ZvT4L._AC_SL1280_.jpg"
+   },
+   {
+    "asin": "B0DXGG8NMZ",
+    "label": "Pink Oulala",
+    "aed": 49.5,
+    "img": "https://m.media-amazon.com/images/I/518L-xJvbaL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DXG941LG",
+    "label": "Cafe Parisien",
+    "aed": 99.0,
+    "img": "https://m.media-amazon.com/images/I/51IRjnySRmL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DXGLP4XL",
+    "label": "Berry Bordeaux",
+    "aed": 76.33,
+    "img": "https://m.media-amazon.com/images/I/51ixu9IdoGL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DXGZ2ZR7",
+    "label": "Drink In Rose",
+    "aed": 99.0,
+    "img": "https://m.media-amazon.com/images/I/51zDy6dPWbL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "rom-nd-juicy-lasting-tint",
+  "extend": "rom-nd-juicy-lasting-tint",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0C2TN3FZR",
+    "label": "31 BARE APRICOT",
+    "aed": 98.4,
+    "img": "https://m.media-amazon.com/images/I/61pP7tVkRvL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0B2RG29WD",
+    "label": "Milk Grocery (28 BARE FIG)",
+    "aed": 75.85,
+    "img": "https://m.media-amazon.com/images/I/51CsgGBaHLL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0923ZBKSK",
+    "label": "Pink/Grapefruit",
+    "aed": 73.84,
+    "img": "https://m.media-amazon.com/images/I/51xzMJ0kUtL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B081S1CPZ3",
+    "label": "Purple",
+    "aed": 60.0,
+    "img": "https://m.media-amazon.com/images/I/61mMWa16sfL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08MTXNFQ1",
+    "label": "Deep Sangria",
+    "aed": 63.83,
+    "img": "https://m.media-amazon.com/images/I/61E4xt6VLML._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C2TN72H6",
+    "label": "BARE VINE",
+    "aed": 88.79,
+    "img": "https://m.media-amazon.com/images/I/51Md-kG-rXL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07ZKC767Z",
+    "label": "#12 Cherry Bomb",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/718XEkPr-XL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B087BHZQQV",
+    "label": "LITCHI CORAL",
+    "aed": 55.97,
+    "img": "https://m.media-amazon.com/images/I/418X8sw5QgL._AC_SL1024_.jpg"
+   },
+   {
+    "asin": "B0B2RK3R85",
+    "label": "29 PAPAYA JAM",
+    "aed": 59.13,
+    "img": "https://m.media-amazon.com/images/I/41pO--T3kSL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B08MTQMHGT",
+    "label": "18 MULLED PEACH",
+    "aed": 56.11,
+    "img": "https://m.media-amazon.com/images/I/610wQLskqVL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0924128FW",
+    "label": "Red with a touch of white",
+    "aed": 62.02,
+    "img": "https://m.media-amazon.com/images/I/61hX1CL94iL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-infallible-32h-fresh-wear-foundation",
+  "extend": "loreal-infallible-32h-fresh-wear-foundation",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B09QCXGW47",
+    "label": "225 Beige Sand",
+    "aed": 99.73,
+    "img": "https://m.media-amazon.com/images/I/415NYn9J3bL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B07D7LSG6M",
+    "label": "365 Deep Golden",
+    "aed": 66.25,
+    "img": "https://m.media-amazon.com/images/I/51M8RcUseVL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07DSSQYSL",
+    "label": "110 cool",
+    "aed": 75.0,
+    "img": "https://m.media-amazon.com/images/I/61IEXImwIdL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07D7QR973",
+    "label": "375 Deep Amber",
+    "aed": 83.88,
+    "img": "https://m.media-amazon.com/images/I/51gBOTzJYIS._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07DSHXN5P",
+    "label": "320 Toffee",
+    "aed": 97.0,
+    "img": "https://m.media-amazon.com/images/I/41y80BNddpL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-suede-matte-lip-liner-1-g",
+  "extend": "nyx-suede-matte-lip-liner-1-g",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B07GXGLQQ7",
+    "label": "Brown",
+    "aed": 41.42,
+    "img": "https://m.media-amazon.com/images/I/41s4l99pPeL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B06VXDV35C",
+    "label": "Amethyst",
+    "aed": 49.49,
+    "img": "https://m.media-amazon.com/images/I/411vIO9rgCL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B06WD76Q85",
+    "label": "Orange County 05",
+    "aed": 33.0,
+    "img": "https://m.media-amazon.com/images/I/51qLKduOQeL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07GXGC4BL",
+    "label": "STFU 17",
+    "aed": 32.34,
+    "img": "https://m.media-amazon.com/images/I/61+SLHO1iKL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B06WRVYTV3",
+    "label": "Sao Paulo 29",
+    "aed": 70.0,
+    "img": "https://m.media-amazon.com/images/I/51odTftzWIL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-bare-with-me-hydrating-jelly-primer-40-ml",
+  "extend": "nyx-bare-with-me-hydrating-jelly-primer-40-ml",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B08MRF16MK",
+    "label": "Peach Tinted",
+    "aed": 43.85,
+    "img": "https://m.media-amazon.com/images/I/71sa06GuzIL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Bare With Me Jelly"
+ },
+ {
+  "handle": "nyx-jumbo-eye-pencil",
+  "extend": "nyx-jumbo-eye-pencil",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B002QI4ST8",
+    "label": "636 Donut (Lilac)",
+    "aed": 29.83,
+    "img": "https://m.media-amazon.com/images/I/81KWYOI9O+L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI6KYE",
+    "label": "642 Eggplant (Violet)",
+    "aed": 38.65,
+    "img": "https://m.media-amazon.com/images/I/512Tf1MLTqL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI2V0Q",
+    "label": "Frosting",
+    "aed": 39.48,
+    "img": "https://m.media-amazon.com/images/I/51PmTAHHePL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI2V3S",
+    "label": "639 Cupcake",
+    "aed": 35.93,
+    "img": "https://m.media-amazon.com/images/I/81jCZmUAMlL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0B5814DJP",
+    "label": "Milk and Black Bean",
+    "aed": 65.92,
+    "img": "https://m.media-amazon.com/images/I/61uOsFs7NtL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI4SW0",
+    "label": "Blue",
+    "aed": 42.42,
+    "img": "https://m.media-amazon.com/images/I/510qCjnTzFL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI8KYW",
+    "label": "635 Sherbet",
+    "aed": 35.98,
+    "img": "https://m.media-amazon.com/images/I/51jMgU05uqL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI4SVG",
+    "label": "Frappe",
+    "aed": 30.47,
+    "img": "https://m.media-amazon.com/images/I/51WT7LhCK8L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI2V06",
+    "label": "Iced Latte",
+    "aed": 25.64,
+    "img": "https://m.media-amazon.com/images/I/51R3d5vwApL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B002QI8LFA",
+    "label": "green",
+    "aed": 36.2,
+    "img": "https://m.media-amazon.com/images/I/81twfzZXmYL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-skin-focus-fond-de-teint-poudre",
+  "extend": "sheglam-skin-focus-fond-de-teint-poudre",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0CG974TFJ",
+    "label": "Warm Vanilla",
+    "aed": 83.6,
+    "img": "https://m.media-amazon.com/images/I/61IW4-mTt9L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "revolution-pout-bomb-gloss-repulpant",
+  "extend": "revolution-pout-bomb-gloss-repulpant",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B087S7Y983",
+    "label": "Glaze Clear",
+    "aed": 54.55,
+    "img": "https://m.media-amazon.com/images/I/61nQoWPPgML._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "skin1004-madagascar-centella-retinol-0-2-boosting-shot-ampoule-30-ml",
+  "extend": "skin1004-madagascar-centella-retinol-0-2-boosting-shot-ampoule-30-ml",
+  "option": "Parfum",
+  "variants": [
+   {
+    "asin": "B0FDTVXBXS",
+    "label": "Unscented",
+    "aed": 89.45,
+    "img": "https://m.media-amazon.com/images/I/51UPFQxc8GL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Retinol 0.2%"
+ },
+ {
+  "handle": "peripera-ink-velvet-lip-tint",
+  "extend": "peripera-ink-velvet-lip-tint",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DNF336YC",
+    "label": "029 COCOA NUDE (NEW)",
+    "aed": 58.94,
+    "img": "https://m.media-amazon.com/images/I/614A9rEazaL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09PYMVKGT",
+    "label": "Strawberry Nude",
+    "aed": 54.94,
+    "img": "https://m.media-amazon.com/images/I/51dYSw0FRJL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DMW5LC3D",
+    "label": "CLASSY PLUM ROSE (#20)",
+    "aed": 57.74,
+    "img": "https://m.media-amazon.com/images/I/61GUTJT57SL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DK6ZPTD8",
+    "label": "02 CELEB DEEP ROSE",
+    "aed": 47.0,
+    "img": "https://m.media-amazon.com/images/I/61DH+w2UB-L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09PYMSK7Q",
+    "label": "Nude",
+    "aed": 49.94,
+    "img": "https://m.media-amazon.com/images/I/61rhrsAgR7L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0F24KHBGW",
+    "label": "25 CINNAMON NUDE",
+    "aed": 82.0,
+    "img": "https://m.media-amazon.com/images/I/61bQx9r+z1L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DK4TH16T",
+    "label": "MAUVEFUL NUDE (#28)",
+    "aed": 58.0,
+    "img": "https://m.media-amazon.com/images/I/517hfxKzdgL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DNF61M41",
+    "label": "PINK BEIGE NUDE (#45)",
+    "aed": 63.15,
+    "img": "https://m.media-amazon.com/images/I/51NFuR5cCRL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DK8BLMPR",
+    "label": "WELL-MADE NUDE (#26)",
+    "aed": 59.54,
+    "img": "https://m.media-amazon.com/images/I/61h8WsjhoSL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DHRRZS78",
+    "label": "41 COOL OFF ROSY",
+    "aed": 57.98,
+    "img": "https://m.media-amazon.com/images/I/51cNCQ7fwrL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DNF59LQZ",
+    "label": "HEART FUCHSIA PINK (#16)",
+    "aed": 60.88,
+    "img": "https://m.media-amazon.com/images/I/61zAa5q2rdL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0F24KRFZX",
+    "label": "023 Nutty Nude",
+    "aed": 59.49,
+    "img": "https://m.media-amazon.com/images/I/61NU6wP5rHL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DK6X2Z7G",
+    "label": "18 STAR CILM PINK",
+    "aed": 61.88,
+    "img": "https://m.media-amazon.com/images/I/61Maj-PvjKL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09J14XLCY",
+    "label": "022 BOUQUET NUDE",
+    "aed": 50.95,
+    "img": "https://m.media-amazon.com/images/I/51O7ylWy65L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07V2YGJV6",
+    "label": "red",
+    "aed": 64.62,
+    "img": "https://m.media-amazon.com/images/I/61Btf-1OwiL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DHRBHKV4",
+    "label": "40 CALM ROSY",
+    "aed": 59.85,
+    "img": "https://m.media-amazon.com/images/I/61I-+1Xbt1L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DK6YX3HG",
+    "label": "031 NUDE WINE (NEW)",
+    "aed": 58.08,
+    "img": "https://m.media-amazon.com/images/I/61711-QaFlL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0B2QWRQVL",
+    "label": "pink",
+    "aed": 44.99,
+    "img": "https://m.media-amazon.com/images/I/51mg9Qu+qcL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09HMSRHYV",
+    "label": "Coral Red",
+    "aed": 80.0,
+    "img": "https://m.media-amazon.com/images/I/614O3Umy2uL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09PYLBZJN",
+    "label": "Cinnamon Nude",
+    "aed": 47.0,
+    "img": "https://m.media-amazon.com/images/I/61bQx9r+z1L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DNF6G92L",
+    "label": "CHESTNUT NUDE (#44)",
+    "aed": 82.0,
+    "img": "https://m.media-amazon.com/images/I/51Yo8VzliZL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DHRS81DQ",
+    "label": "VITALITY CORAL RED (#21)",
+    "aed": 59.37,
+    "img": "https://m.media-amazon.com/images/I/61RlY1x064L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0FT7HF11G",
+    "label": "Last RED (#49)",
+    "aed": 78.1,
+    "img": "https://m.media-amazon.com/images/I/61chywgVxpL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09PYSKXFL",
+    "label": "Milky Nude",
+    "aed": 56.2,
+    "img": "https://m.media-amazon.com/images/I/61FzTy1QVGL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DNF5B33N",
+    "label": "CLASSIC NUDE (#30)",
+    "aed": 62.91,
+    "img": "https://m.media-amazon.com/images/I/61v78-p5VJL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0F24LLLS5",
+    "label": "24 Milky Nude",
+    "aed": 71.84,
+    "img": "https://m.media-amazon.com/images/I/61FzTy1QVGL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DLNMB8GH",
+    "label": "BOUQUET NUIDE(#22)",
+    "aed": 64.99,
+    "img": "https://m.media-amazon.com/images/I/61dFNrazCWL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0F24J2DDN",
+    "label": "CAFFEINE NUDE (#43)",
+    "aed": 60.16,
+    "img": "https://m.media-amazon.com/images/I/51lUZAwC9QL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B08XWHJLT6",
+    "label": "17 OLD",
+    "aed": 44.94,
+    "img": "https://m.media-amazon.com/images/I/615i-YKxjFL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B09J14K5T6",
+    "label": "Nutty Nude",
+    "aed": 46.96,
+    "img": "https://m.media-amazon.com/images/I/61KHR5AJ7HL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "e-l-f-hydrating-camo-concealer",
+  "extend": "e-l-f-hydrating-camo-concealer",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B085P2FRHT",
+    "label": "brunette",
+    "aed": 59.12,
+    "img": "https://m.media-amazon.com/images/I/61nuVal9cFL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07ZR18532",
+    "label": "Peach Medium",
+    "aed": 41.0,
+    "img": "https://m.media-amazon.com/images/I/516TbCT2koL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B085P2VVKV",
+    "label": "Brown",
+    "aed": 40.53,
+    "img": "https://m.media-amazon.com/images/I/61tvVAk6-TL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B085P2924W",
+    "label": "Medium Neutral",
+    "aed": 61.1,
+    "img": "https://m.media-amazon.com/images/I/51PAcw1oefL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07ZR15BY5",
+    "label": "Medium Beige",
+    "aed": 40.53,
+    "img": "https://m.media-amazon.com/images/I/51MjdOA3WcL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "revlon-colorstay-foundation-peau-mixte-a-grasse-spf-15-30-ml",
+  "extend": "revlon-colorstay-foundation-peau-mixte-a-grasse-spf-15-30-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B07GF9N4HZ",
+    "label": "cashew",
+    "aed": 76.48,
+    "img": "https://m.media-amazon.com/images/I/71WHuaHP0eL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maitys-lot-de-12-houppettes-triangle-noires",
+  "extend": "maitys-lot-de-12-houppettes-triangle-noires",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B09P4P9H3T",
+    "label": "Black, White, Pink",
+    "aed": 10.49,
+    "img": "https://m.media-amazon.com/images/I/61vhqFWw9mL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Black, Small"
+ },
+ {
+  "handle": "tirtir-niacinamide-20-serum-30-ml",
+  "extend": "tirtir-niacinamide-20-serum-30-ml",
+  "option": "Parfum",
+  "variants": [
+   {
+    "asin": "B0DZNSTMY9",
+    "label": "Azelaic",
+    "aed": 74.25,
+    "img": "https://m.media-amazon.com/images/I/41iXLy4MtXL._AC_SL1080_.jpg"
+   }
+  ],
+  "first_label": "Unscented"
+ },
+ {
+  "handle": "revolution-pout-lip-gloss-et-stick",
+  "extend": "revolution-pout-lip-gloss-et-stick",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0F94G7VDY",
+    "label": "Cherrylicious",
+    "aed": 49.8,
+    "img": "https://m.media-amazon.com/images/I/61Oh7VSM-xL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-paris-infaillible-grip-eye-liner-gel-automatique-noir",
+  "extend": "loreal-paris-infaillible-grip-eye-liner-gel-automatique-noir",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B09NQGNVMB",
+    "label": "Brown Denim",
+    "aed": 28.75,
+    "img": "https://m.media-amazon.com/images/I/41Ze8IDlZfL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B09NQGQ472",
+    "label": "Green",
+    "aed": 63.14,
+    "img": "https://m.media-amazon.com/images/I/31PVuNUDFJL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-fit-me-matte-poreless-foundation",
+  "extend": "maybelline-fit-me-matte-poreless-foundation",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B01NAMG86Z",
+    "label": "Sun Beige",
+    "aed": 57.34,
+    "img": "https://m.media-amazon.com/images/I/610zZW2FjjL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01N6K5YUZ",
+    "label": "104 Soft Ivory",
+    "aed": 59.11,
+    "img": "https://m.media-amazon.com/images/I/51r-w-QXiJL._AC_SL1130_.jpg"
+   },
+   {
+    "asin": "B01GHP583K",
+    "label": "105 Matural Ivory",
+    "aed": 39.69,
+    "img": "https://m.media-amazon.com/images/I/61TyT4pfCtL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B078J4QTXY",
+    "label": "tan",
+    "aed": 65.45,
+    "img": "https://m.media-amazon.com/images/I/515ZdbQy2xL._AC_SL1130_.jpg"
+   },
+   {
+    "asin": "B01N0U5SUK",
+    "label": "Caramel",
+    "aed": 68.36,
+    "img": "https://m.media-amazon.com/images/I/61UKGgYdefL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B078J6B8YB",
+    "label": "364 Deep Bronze",
+    "aed": 58.0,
+    "img": "https://m.media-amazon.com/images/I/510DKEozGCL._AC_SL1130_.jpg"
+   },
+   {
+    "asin": "B01LQBJJ8U",
+    "label": "Brown with Subtom Warmes",
+    "aed": 67.89,
+    "img": "https://m.media-amazon.com/images/I/61-mrHcOGpL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B076SBVTQY",
+    "label": "Rich Tan",
+    "aed": 73.58,
+    "img": "https://m.media-amazon.com/images/I/61k2lv++N3L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B078J1Q7SG",
+    "label": "242 Light Honey",
+    "aed": 66.0,
+    "img": "https://m.media-amazon.com/images/I/419Tq+iwn7L._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-true-match-lumi-glotion-40-ml",
+  "extend": "loreal-true-match-lumi-glotion-40-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B074PTZL9L",
+    "label": "Deep",
+    "aed": 73.55,
+    "img": "https://m.media-amazon.com/images/I/71gc9mNcPVL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B074PTZCNW",
+    "label": "Light Glow",
+    "aed": 73.07,
+    "img": "https://m.media-amazon.com/images/I/61la3CTLK4L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B074PQ14XV",
+    "label": "gold",
+    "aed": 70.0,
+    "img": "https://m.media-amazon.com/images/I/61+-BhX7NxL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "wet-n-wild-megaglo-poudre-illuminatrice-blossom-glow",
+  "extend": "wet-n-wild-megaglo-poudre-illuminatrice-blossom-glow",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B071DTM5L8",
+    "label": "Precious Petals",
+    "aed": 16.5,
+    "img": "https://m.media-amazon.com/images/I/71RJ85Paf8L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-duck-plump-gloss-repulpant",
+  "extend": "nyx-duck-plump-gloss-repulpant",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DM9MMWQ8",
+    "label": "silver",
+    "aed": 44.39,
+    "img": "https://m.media-amazon.com/images/I/81pMtHKfixL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CM57Q316",
+    "label": "PICK ME PINK",
+    "aed": 35.79,
+    "img": "https://m.media-amazon.com/images/I/71a3Kk4fSxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DM9PHJGM",
+    "label": "Plump",
+    "aed": 40.2,
+    "img": "https://m.media-amazon.com/images/I/81bQXf9NPfL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DM9L5DYZ",
+    "label": "orange",
+    "aed": 61.04,
+    "img": "https://m.media-amazon.com/images/I/81mXn2II8oL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-mascara-2-en-1-volume-et-longueur-waterproof",
+  "extend": "sheglam-mascara-2-en-1-volume-et-longueur-waterproof",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B0G2XTCC6Y",
+    "label": "24k Black",
+    "aed": 29.99,
+    "img": "https://m.media-amazon.com/images/I/51VwfXbEXUL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DSKZ9SHR",
+    "label": "Waterproof Macchiato",
+    "aed": 28.0,
+    "img": "https://m.media-amazon.com/images/I/61WgxDlqf0L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GVX5J3X7",
+    "label": "Tubing Black",
+    "aed": 24.99,
+    "img": "https://m.media-amazon.com/images/I/61z7+EXoqJL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DSL3R8JW",
+    "label": "Waterproof Blue",
+    "aed": 29.99,
+    "img": "https://m.media-amazon.com/images/I/51rEnO7eN7L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0DSL4MT26",
+    "label": "Waterproof Burgundy",
+    "aed": 31.4,
+    "img": "https://m.media-amazon.com/images/I/51zpMJB1fJL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0C6KRJK7G",
+    "label": "black",
+    "aed": 24.99,
+    "img": "https://m.media-amazon.com/images/I/51kCwkIzWeL._AC_SL1200_.jpg"
+   }
+  ],
+  "first_label": "Waterproof Black"
+ },
+ {
+  "handle": "sheglam-matte-fresh-spray-fixateur",
+  "extend": "sheglam-matte-fresh-spray-fixateur",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B0CWL6G5RD",
+    "label": "Green",
+    "aed": 23.75,
+    "img": "https://m.media-amazon.com/images/I/51ZpsJbcd8L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DPG1MVZX",
+    "label": "purple",
+    "aed": 31.99,
+    "img": "https://m.media-amazon.com/images/I/51cemgw+fpL._AC_SL1500_.jpg"
+   }
+  ],
+  "first_label": "Yellow"
+ },
+ {
+  "handle": "tirtir-reflect-glow-prep-primer-30-ml",
+  "extend": "tirtir-reflect-glow-prep-primer-30-ml",
+  "option": "Couleur",
+  "variants": [
+   {
+    "asin": "B0GPX4WJD8",
+    "label": "White",
+    "aed": 96.8,
+    "img": "https://m.media-amazon.com/images/I/51lR-buuosL._AC_SL1080_.jpg"
+   }
+  ],
+  "first_label": "Red"
+ },
+ {
+  "handle": "eachy-trousse-maquillage-ouverture-a-plat-taille-m",
+  "extend": "eachy-trousse-maquillage-ouverture-a-plat-taille-m",
+  "option": "Coloris",
+  "variants": [
+   {
+    "asin": "B0C1B86935",
+    "label": "White-4",
+    "aed": 42.0,
+    "img": "https://m.media-amazon.com/images/I/71rLwaQxADL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BRR6Z13D",
+    "label": "Pink",
+    "aed": 42.0,
+    "img": "https://m.media-amazon.com/images/I/61gviL-J6oL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C9PXS9LX",
+    "label": "G-Pink",
+    "aed": 65.0,
+    "img": "https://m.media-amazon.com/images/I/61J-lMZcRVL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-hydra-kiss-encre-levres-4-ml",
+  "extend": "essence-hydra-kiss-encre-levres-4-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0FLQ47MF8",
+    "label": "08 Poppy Pink",
+    "aed": 31.98,
+    "img": "https://m.media-amazon.com/images/I/61lH57B6qrL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FLQ4QTRF",
+    "label": "05 Chocolate Brown",
+    "aed": 35.21,
+    "img": "https://m.media-amazon.com/images/I/61iDvUdl2OL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-the-super-peptide-soin-levres-glossy-10-ml",
+  "extend": "essence-the-super-peptide-soin-levres-glossy-10-ml",
+  "option": "Teinte",
+  "variants": [
+   {
+    "asin": "B0DQ59KY5Z",
+    "label": "Brown",
+    "aed": 14.53,
+    "img": "https://m.media-amazon.com/images/I/5171Ia6V6nL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "revolution-blush-palettes",
+  "extend": "revolution-blush-palettes",
+  "option": "Modèle",
+  "variants": [
+   {
+    "asin": "B0DXL3SPSZ",
+    "label": "My Cherry Truth",
+    "aed": 61.65,
+    "img": "https://m.media-amazon.com/images/I/61+PAb5lNAL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DXL57BJT",
+    "label": "Authentic Peach",
+    "aed": 65.36,
+    "img": "https://m.media-amazon.com/images/I/81tnh8duxTL._AC_SL1500_.jpg"
+   }
+  ]
  }
 ]

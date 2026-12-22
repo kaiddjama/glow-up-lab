@@ -23,7 +23,11 @@ import amazon_sync as s  # noqa: E402
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRODUCT_TYPE = "Maquillage"
 
-FIND_Q = """query($q:String!){ products(first:5, query:$q){ nodes{ id handle title status variants(first:100){ nodes{ id sku } } } } }"""
+FIND_Q = """query($q:String!){ products(first:5, query:$q){ nodes{ id handle title status
+  options{ id name optionValues{ id name } } w: metafield(namespace:"internal", key:"weight_g"){ value }
+  variants(first:100){ nodes{ id sku } } } } }"""
+OPTION_M = """mutation($p:ID!,$o:OptionUpdateInput!,$u:[OptionValueUpdateInput!]){
+  productOptionUpdate(productId:$p, option:$o, optionValuesToUpdate:$u){ userErrors{ field message } } }"""
 VARIANTS_M = """mutation($p:ID!,$v:[ProductVariantsBulkInput!]!){ productVariantsBulkCreate(productId:$p, variants:$v){
   productVariants{ id sku } userErrors{ field message code } } }"""
 UPDATE_M = """mutation($i:ProductUpdateInput!,$m:[CreateMediaInput!]){ productUpdate(product:$i, media:$m){
@@ -104,7 +108,7 @@ def variant_input(p, v, now, bulk=False):
     price = s.formula(v["aed"], grams)
     out = {
         "optionValues": [{"optionName": p.get("option", "Teinte"), "name": v["label"]}], "sku": v["asin"], "price": str(price),
-        "inventoryPolicy": "CONTINUE",  # the targeted check puts it to DENY (Épuisé) when stock / delay are not right
+        "inventoryPolicy": "DENY" if bulk else "CONTINUE",  # new product: the targeted check decides; variant added to a product already on sale: Épuisé until the robot has read it
         "inventoryItem": {"tracked": True, "measurement": {"weight": {"value": grams / 1000, "unit": "KILOGRAMS"}}},
         "metafields": [{"namespace": "internal", "key": "cost_aed", "type": "number_decimal", "value": f"{v['aed']:.2f}"}]}
     if bulk:
@@ -167,7 +171,25 @@ def fix_photos(p, prod):
     return link_photos(p, prod["id"], [v for _, v in todo], {n["sku"]: n["id"] for n, _ in todo}, by_alt)
 
 
+def name_option(p, prod):
+    """A product with the single "Title / Default" option gets the real option (p["option"]) and its only variant gets the
+    label p["first_label"] (21 Dec 2026: one product shown with one colour while Amazon.ae sells several)."""
+    opts = prod.get("options") or []
+    if len(opts) == 1 and opts[0]["name"] == "Title" and p.get("first_label"):
+        vals = opts[0]["optionValues"]
+        errs = s.gql(OPTION_M, {"p": prod["id"], "o": {"id": opts[0]["id"], "name": p.get("option", "Teinte")},
+                                "u": [{"id": vals[0]["id"], "name": p["first_label"]}]})["productOptionUpdate"]["userErrors"]
+        if errs:
+            print("option error:", p["handle"], errs)
+            return 1
+        print("option named:", p["handle"], p.get("option"), "/", p["first_label"])
+    return 0
+
+
 def extend(p, prod, now, dry):
+    if not p.get("weight_g"):  # the weight the robots use for the price of this product
+        p["weight_g"] = int(float((prod.get("w") or {}).get("value") or 100))
+    p.setdefault("title", prod["title"])
     have = {v["sku"] for v in prod["variants"]["nodes"]}
     new = [v for v in p["variants"] if v["asin"] not in have]
     print(("DRY RUN: would extend " if dry else "extending ") + f"{prod['handle']} with {len(new)} variants: "
@@ -176,7 +198,9 @@ def extend(p, prod, now, dry):
         return 0
     if not new:
         return fix_photos(p, prod)
-    errors = 0
+    errors = name_option(p, prod)
+    if errors:
+        return errors
     files = [photo_file(p, v) for v in new]
     media = [{"originalSource": f["originalSource"], "alt": f["alt"], "mediaContentType": "IMAGE"} for f in files]
     res = s.gql(VARIANTS_M, {"p": prod["id"], "v": [variant_input(p, v, now, bulk=True) for v in new]})["productVariantsBulkCreate"]
