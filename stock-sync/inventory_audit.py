@@ -30,12 +30,13 @@ STALE_HOURS = float(os.environ.get("STALE_HOURS", "8"))  # five checks a day = o
 PUBLICATION = os.environ.get("ONLINE_STORE_PUBLICATION", "gid://shopify/Publication/338148819125")
 Q = """query($after:String,$pub:ID!){ products(first:40, after:$after, query:"-status:archived"){
   pageInfo{hasNextPage endCursor}
-  nodes{ id handle title status tags createdAt isGiftCard
+  nodes{ id handle title status tags createdAt isGiftCard options{ name }
+    weight: metafield(namespace:"internal", key:"weight_g"){value}
     pub: publishedOnPublication(publicationId:$pub)
     chk: metafield(namespace:"supplier", key:"checked_at"){value}
     ref: metafield(namespace:"internal", key:"supplier_ref"){value}
     variants(first:100){ nodes{ id title sku price inventoryPolicy availableForSale
-      inventoryItem{ id tracked }
+      inventoryItem{ id tracked measurement{ weight{ value unit } } }
       st: metafield(namespace:"supplier", key:"sync_state"){value}
       vchk: metafield(namespace:"supplier", key:"variant_checked_at"){value} } } } } }"""
 TRACK_M = """mutation($id:ID!){ inventoryItemUpdate(id:$id, input:{tracked:true}){ userErrors{field message} } }"""
@@ -97,6 +98,31 @@ def held_by_hand(p, v, held=()):
         m = s.ASIN_RE.search(p["ref"]["value"])
         asin = m.group(1) if m else None
     return s.BLOCK_TAG in tags or bool(asin and (f"{s.BLOCK_TAG}:{asin.lower()}" in tags or asin in held))
+
+
+def sheet_faults(products):
+    """Pure: handles of the product sheets the stock robot cannot handle properly (the NOW Solutions oils, 22 Dec 2026).
+    unread: a product with several sizes or shades, one of them without a readable ASIN: that one is never read.
+    one_weight: sizes of different weights priced with the single product weight (it wins over the variant weight).
+    orphans: a draft with an ASIN but none of the tags that make a robot read a draft: it never comes back by itself."""
+    unread, one_weight, orphans = [], [], []
+    for p in products:
+        tags = {t.lower() for t in p.get("tags") or []}
+        if p.get("isGiftCard") or s.BLOCK_TAG in tags:
+            continue
+        vs = [v for v in p["variants"]["nodes"] if not suppliers.is_other_source(v.get("sku"))]
+        ref = (p.get("ref") or {}).get("value") or ""
+        linked = s.ASIN_RE.search(ref) or any(s.ASIN_RE.search(v.get("sku") or "") for v in vs)
+        if linked and any(not has_asin(p, v) for v in vs):
+            unread.append(p["handle"])
+        options = [o["name"] for o in p.get("options") or []]
+        own = [g for g in (s.grams_of({}, v) for v in vs) if g != s.DEFAULT_WEIGHT_G]
+        if p.get("weight") and "Teinte" not in options and own and max(own) - min(own) >= 30:
+            one_weight.append(p["handle"])
+        if p.get("status") == "DRAFT" and not tags & {s.PARK_TAG, s.OUT_TAG} \
+                and any(s.ASIN_RE.search(v.get("sku") or "") for v in vs):
+            orphans.append(p["handle"])
+    return unread, one_weight, orphans
 
 
 def reason_of(p, v, held=()):
@@ -199,6 +225,10 @@ def main():
                 L.append(f"- … et {len(handles) - limit} autres")
             L.append("")
 
+    unread, one_weight, orphans = sheet_faults(products)
+    section("Fiches avec une taille ou une teinte jamais lue (sans ASIN dans le SKU)", unread)
+    section("Tailles au même poids produit (prix faux, retirer internal.weight_g)", one_weight)
+    section("Brouillons qu'aucun robot ne relit (voulu, ou étiquette epuise-auto oubliée)", orphans)
     L.extend(reasons_table(products, s.load_hold_list()))
     section("Suivi du stock désactivé (produits)", untracked_products)
     section("Échecs de correction du suivi", [f"{p['handle']}: {e}" for p, _, e in failed])

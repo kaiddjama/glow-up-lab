@@ -794,6 +794,27 @@ def test_audit_sources():
     assert "| Motif pas encore noté (variante pas relue depuis l'ajout du motif) | 1 | 0 |" in held_table, held_table
 
 
+def test_sheet_faults():
+    import amz_create
+    import inventory_audit as audit
+    kg = lambda g: {"measurement": {"weight": {"value": g, "unit": "GRAMS"}}}  # noqa: E731
+    def prod(handle, variants, **kw):
+        return {"handle": handle, "isGiftCard": False, "status": "ACTIVE", "tags": [], "options": [{"name": "Taille"}],
+                "variants": {"nodes": [{"sku": sku, "inventoryItem": kg(g)} for sku, g in variants]}, **kw}
+    ref = {"value": "ASIN B0AAAAAAAA"}
+    unread, one_weight, orphans = audit.sheet_faults([
+        prod("oils", [("", 140), ("", 520)], ref=ref, weight={"value": "140"}, status="DRAFT"),
+        prod("good", [("B0AAAAAAAA", 140), ("B0AAAAAAAB", 520)]),
+        prod("iherb", [("", 200), ("", 200)]),
+        prod("shades", [("B0AAAAAAAA", 40), ("B0AAAAAAAB", 90)], weight={"value": "40"}, options=[{"name": "Teinte"}]),
+        prod("forgotten", [("B0AAAAAAAA", 100)], status="DRAFT"),
+        prod("held", [("B0AAAAAAAA", 100)], status="DRAFT", tags=["bloque"]),
+        prod("parked", [("B0AAAAAAAA", 100)], status="DRAFT", tags=["epuise-auto"])])
+    assert (unread, one_weight, orphans) == (["oils"], ["oils"], ["forgotten"])
+    p = {"weight_g": 100}
+    assert amz_create.one_weight(p, [{}, {}]) == 100 and amz_create.one_weight(p, [{}, {"weight_g": 500}]) is None
+
+
 def test_extended_days():
     """A product tagged delai-etendu (makeup best-sellers, 15 Nov) is sold up to EXT_MAX_DAYS days to Dubai and shows the
     long delay; the other products keep the strict MAX_DAYS."""
