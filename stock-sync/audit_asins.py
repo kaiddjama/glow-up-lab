@@ -12,7 +12,7 @@ import suppliers  # noqa: E402
 
 Q = """query($after:String){ products(first:40, after:$after, query:"-status:archived"){
   pageInfo{hasNextPage endCursor}
-  nodes{ id handle title status tags vendor isGiftCard createdAt
+  nodes{ id handle title status tags vendor isGiftCard createdAt descriptionHtml
     ref: metafield(namespace:"internal", key:"supplier_ref"){value}
     spreadr: metafield(namespace:"global", key:"spreadr-asin"){value}
     options{ name values }
@@ -33,7 +33,7 @@ def main():
             sp = (p.get("spreadr") or {}).get("value") or ""
             vs = p["variants"]["nodes"]
             rec = {"handle": p["handle"], "title": p["title"], "status": p["status"], "vendor": p["vendor"],
-                   "tags": p["tags"], "ref": ref, "spreadr": sp, "options": p["options"], "variants": []}
+                   "tags": p["tags"], "desc": p.get("descriptionHtml") or "", "ref": ref, "spreadr": sp, "options": p["options"], "variants": []}
             for v in vs:
                 m = s.ASIN_RE.search(v.get("sku") or "")
                 other = suppliers.is_other_source(v.get("sku"))

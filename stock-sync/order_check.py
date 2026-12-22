@@ -56,7 +56,7 @@ Q = """query($q:String!,$after:String){ orders(first:20, after:$after, query:$q,
   nodes{ id name createdAt tags
   lineItems(first:50){ nodes{ title variantTitle sku quantity
     originalUnitPriceSet{ shopMoney{ amount } }
-    variant{ id inventoryPolicy
+    variant{ id sku inventoryPolicy
       inventoryItem{ measurement{ weight{ value unit } } }
       state: metafield(namespace:"supplier", key:"sync_state"){value}
       fallback: metafield(namespace:"supplier", key:"fallback"){value}
@@ -84,9 +84,10 @@ def asin_of(item):
     v = item.get("variant")
     if not v:
         return None
-    m = s.ASIN_RE.search(item.get("sku") or "")
-    if m:
-        return m.group(1)
+    for sku in (item.get("sku"), v.get("sku")):  # the line keeps the SKU of the order day; an older line may have none
+        m = s.ASIN_RE.search(sku or "")
+        if m:
+            return m.group(1)
     p = v["product"]
     if p["variantsCount"]["count"] == 1:
         for src in (p.get("spreadr"), p.get("ref")):
@@ -94,6 +95,28 @@ def asin_of(item):
             if m:
                 return m.group(1)
     return None
+
+
+def links_text(items):
+    """What to put in the Amazon.ae cart, one line per article with the exact link of the ordered variant (its ASIN), so
+    that nobody (person or agent) has to search by name. Kept on the order (metafield internal.amazon_links)."""
+    lines = []
+    for it in items:
+        product = (it.get("variant") or {}).get("product") or {}
+        if product.get("isGiftCard"):
+            continue
+        label = it["title"] + (f" - {it['variantTitle']}" if it.get("variantTitle") else "")
+        head = f"{it.get('quantity') or 1} x {label}"
+        asin = asin_of(it)
+        if s.is_manual(product):
+            lines.append(f"{head} : source manuelle, pas sur Amazon.ae")
+        elif suppliers.is_other_source(it.get("sku")):
+            lines.append(f"{head} : autre fournisseur ({it.get('sku')})")
+        elif asin:
+            lines.append(f"{head} : https://www.amazon.ae/dp/{asin}")
+        else:
+            lines.append(f"{head} : PAS D'ASIN, ne pas deviner, demander")
+    return "\n".join(lines)
 
 
 def seen(pg):
@@ -327,6 +350,15 @@ def main():
                 if errs:
                     problems += 1
                     print("tag error:", errs)
+                try:  # never a reason to fail the order check
+                    text = links_text(o["lineItems"]["nodes"])
+                    if text:
+                        errs = s.gql(s.META_M, {"m": [s.field(o["id"], "amazon_links", "multi_line_text_field", text, "internal")]}
+                                     )["metafieldsSet"]["userErrors"]
+                        if errs:
+                            print("links error:", errs)
+                except Exception as e:
+                    print(f"links error: {type(e).__name__}: {str(e)[:150]}")
                 by_product, cool = {}, []
                 until = s.iso(now + dt.timedelta(hours=COOL_HOURS))
                 for it, _, _, cool_it in bad:

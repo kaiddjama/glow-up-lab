@@ -1,0 +1,27 @@
+name: Order links backfill
+# Fills the empty SKU of single-variant products with their ASIN (from the product reference). On a push to the work
+# branch the mode is the content of stock-sync/backfill-links.trigger ("dry" lists only, "write" writes).
+on:
+  push:
+    branches: [claude/project-thread-lo2k09]
+    paths: [stock-sync/backfill-links.trigger]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: backfill-links
+jobs:
+  skus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - working-directory: stock-sync
+        env:
+          SHOPIFY_STORE: ${{ secrets.SHOPIFY_STORE }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+        run: python3 -I backfill_links.py
