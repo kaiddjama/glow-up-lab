@@ -1,0 +1,29 @@
+name: Audit ASIN links (read only)
+# Read-only: lists every variant with the ASIN it is read with. Changes nothing on Shopify.
+on:
+  push:
+    branches: [claude/project-thread-lo2k09]
+    paths: [stock-sync/audit-asins.trigger]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - working-directory: stock-sync
+        env:
+          SHOPIFY_STORE: ${{ secrets.SHOPIFY_STORE }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+        run: python3 -I audit_asins.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: asins
+          path: stock-sync/out/
+          retention-days: 7
