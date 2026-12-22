@@ -169,8 +169,8 @@ def price_note(it, pg, costs=None):
     today = s.formula(cost, grams)
     if today - paid < max(100.0, s.ORDER_PRICE_GAP * paid):
         return None
-    used = max(0.0, (paid / s.AED_TO_FDJ - grams / 1000 * s.SHIPPING_AED_PER_KG) / s.MARGIN_CUSTOMS)
-    extra = int(round((cost - used) * s.AED_TO_FDJ * qty / 50.0)) * 50
+    used = max(0.0, (paid / (s.AED_TO_FDJ * s.PRICE_UPLIFT) - grams / 1000 * s.SHIPPING_AED_PER_KG) / s.MARGIN_CUSTOMS)
+    extra = int(round((cost - used) * s.AED_TO_FDJ * s.PRICE_UPLIFT * qty / 50.0)) * 50
     return (f"prix : Amazon.ae demande maintenant {cost:.2f} AED, alors que le prix payé par la cliente ({paid:.0f} Fdj) "
             f"était calculé sur environ {used:.2f} AED. Cela fait environ {extra} Fdj de plus à l'achat pour {qty} "
             f"unité(s), hors douane : vérifie le prix sur ton compte avant d'acheter" + seen(pg))

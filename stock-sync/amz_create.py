@@ -23,7 +23,11 @@ import amazon_sync as s  # noqa: E402
 HERE = os.path.dirname(os.path.abspath(__file__))
 PRODUCT_TYPE = "Maquillage"
 
-FIND_Q = """query($q:String!){ products(first:5, query:$q){ nodes{ id handle title status variants(first:100){ nodes{ id sku } } } } }"""
+FIND_Q = """query($q:String!){ products(first:5, query:$q){ nodes{ id handle title status
+  options{ id name optionValues{ id name } } w: metafield(namespace:"internal", key:"weight_g"){ value }
+  variants(first:100){ nodes{ id sku } } } } }"""
+OPTION_M = """mutation($p:ID!,$o:OptionUpdateInput!,$u:[OptionValueUpdateInput!]){
+  productOptionUpdate(productId:$p, option:$o, optionValuesToUpdate:$u){ userErrors{ field message } } }"""
 VARIANTS_M = """mutation($p:ID!,$v:[ProductVariantsBulkInput!]!){ productVariantsBulkCreate(productId:$p, variants:$v){
   productVariants{ id sku } userErrors{ field message code } } }"""
 UPDATE_M = """mutation($i:ProductUpdateInput!,$m:[CreateMediaInput!]){ productUpdate(product:$i, media:$m){
@@ -42,69 +46,10 @@ def html(p):
     return f"<p>{p['intro']}</p><ul>{items}</ul>"
 
 
-def flood_white(im, dark=95, open_px=9):
-    """Packshot shot on a colour swatch / smear: every light pixel connected to the photo border (white, swatch smear) becomes
-    white; the dark compact / tube edge stops the fill. Thin dark strokes of the swatch outline are removed by an opening."""
-    import collections
-    from PIL import ImageFilter, Image
-    w, h = im.size
-    px = im.load()
-    seen = bytearray(w * h)
-    q = collections.deque([(x, y) for x in range(w) for y in (0, h - 1)] + [(x, y) for y in range(h) for x in (0, w - 1)])
-    while q:
-        x, y = q.popleft()
-        if x < 0 or y < 0 or x >= w or y >= h or seen[y * w + x]:
-            continue
-        r, g, b = px[x, y]
-        if 0.299 * r + 0.587 * g + 0.114 * b < dark:
-            continue
-        seen[y * w + x] = 1
-        q.extend(((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)))
-    mask = Image.new("L", (w, h), 255)
-    mp = mask.load()
-    for y in range(h):
-        for x in range(w):
-            if seen[y * w + x]:
-                mp[x, y] = 0
-    opened = mask.filter(ImageFilter.MinFilter(open_px)).filter(ImageFilter.MaxFilter(open_px)).filter(ImageFilter.MaxFilter(5))
-    out = im.copy()
-    po, mo = out.load(), opened.load()
-    for y in range(h):
-        for x in range(w):
-            if not mo[x, y]:
-                po[x, y] = (255, 255, 255)
-    return out
-
-
-def white_square(raw, crop=None, wipe=None, flood=False, kill=None, unred=None):
-    """Main photo -> 1600 px square, pure white (#FFFFFF) background, product centred with a margin.
-    crop = [left, top, right, bottom] in pixels of the source photo (to cut a texture smear or a packaging shadow);
-    wipe = [[x0, y0, x1, y1], ...] in source pixels: light-grey pixels (> 200) of those boxes become white (texture smear);
-    a small photo (< 1000 px high) is enlarged to the canvas with a light sharpening."""
-    from PIL import Image, ImageDraw, ImageFilter  # installed by the workflow
+def white_square(raw):
+    """Main photo -> 1600 px square, pure white (#FFFFFF) background, product centred with a margin."""
+    from PIL import Image  # installed by the workflow
     im = Image.open(io.BytesIO(raw)).convert("RGB")
-    for x0, y0, x1, y1 in wipe or []:
-        pw = im.load()
-        for y in range(y0, min(y1, im.height)):
-            for x in range(x0, min(x1, im.width)):
-                if min(pw[x, y]) > 200:
-                    pw[x, y] = (255, 255, 255)
-    if crop:
-        im = im.crop(tuple(crop))
-    if flood:
-        im = flood_white(im)
-    for x0, y0, x1, y1 in kill or []:  # boxes (source pixels) painted white without condition: a stray swatch stroke
-        ImageDraw.Draw(im).rectangle([x0, y0, x1, y1], fill=(255, 255, 255))
-    for x0, y0, x1, y1 in unred or []:  # reddish dark pixels of the box (stray swatch stroke touching a black part) become white
-        pr = im.load()
-        for y in range(max(y0, 0), min(y1, im.height)):
-            for x in range(max(x0, 0), min(x1, im.width)):
-                r, g, b = pr[x, y]
-                if r - max(g, b) > 12 and r < 200:
-                    pr[x, y] = (255, 255, 255)
-    if max(im.size) < 1000:
-        k = 1480 / max(im.size)
-        im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 80, 2))
     im.thumbnail((1480, 1480), Image.LANCZOS)
     px = im.load()
     for y in range(im.height):  # near-white pixels (Amazon backgrounds are 250-255) become exactly 255
@@ -151,16 +96,16 @@ def upload(data, name):
 
 def photo_file(p, v):
     raw = download(v["img"])
-    return {"originalSource": upload(white_square(raw, v.get("crop"), v.get("wipe"), v.get("flood"), v.get("kill"), v.get("unred")), f"{v['asin']}.jpg"), "alt": f"{p['title']} - {v['label']}",
+    return {"originalSource": upload(white_square(raw), f"{v['asin']}.jpg"), "alt": f"{p['title']} - {v['label']}",
             "contentType": "IMAGE"}
 
 
-def variant_input(p, v, now, bulk=False, policy="CONTINUE"):
+def variant_input(p, v, now, bulk=False):
     grams = v.get("weight_g", p["weight_g"])
     price = s.formula(v["aed"], grams)
     out = {
         "optionValues": [{"optionName": p.get("option", "Teinte"), "name": v["label"]}], "sku": v["asin"], "price": str(price),
-        "inventoryPolicy": policy,  # the targeted check puts it to DENY (Épuisé) when stock / delay are not right
+        "inventoryPolicy": "DENY" if bulk else "CONTINUE",  # new product: the targeted check decides; variant added to a product already on sale: Épuisé until the robot has read it
         "inventoryItem": {"tracked": True, "measurement": {"weight": {"value": grams / 1000, "unit": "KILOGRAMS"}}},
         "metafields": [{"namespace": "internal", "key": "cost_aed", "type": "number_decimal", "value": f"{v['aed']:.2f}"}]}
     if bulk:
@@ -197,9 +142,6 @@ def link_photos(p, pid, vs, sku_to_id, by_alt):
 
 
 def tags_of(p):
-    if p.get("tags_base"):  # non-makeup products: the entry gives its own base tags
-        base = list(p["tags_base"]) + [s.OUT_TAG]
-        return base + [t for t in p.get("tags", []) if t not in base]
     base = ["cat:maquillage", "concern:maquillage", "maquillage", "nouveau", p["rayon"], p["sub"], "stock:sur-commande",
             "sur-commande", s.OUT_TAG]
     return base + [t for t in p.get("tags", []) if t not in base]
@@ -226,7 +168,25 @@ def fix_photos(p, prod):
     return link_photos(p, prod["id"], [v for _, v in todo], {n["sku"]: n["id"] for n, _ in todo}, by_alt)
 
 
+def name_option(p, prod):
+    """A product with the single "Title / Default" option gets the real option (p["option"]) and its only variant gets the
+    label p["first_label"] (21 Dec 2026: one product shown with one colour while Amazon.ae sells several)."""
+    opts = prod.get("options") or []
+    if len(opts) == 1 and opts[0]["name"] == "Title" and p.get("first_label"):
+        vals = opts[0]["optionValues"]
+        errs = s.gql(OPTION_M, {"p": prod["id"], "o": {"id": opts[0]["id"], "name": p.get("option", "Teinte")},
+                                "u": [{"id": vals[0]["id"], "name": p["first_label"]}]})["productOptionUpdate"]["userErrors"]
+        if errs:
+            print("option error:", p["handle"], errs)
+            return 1
+        print("option named:", p["handle"], p.get("option"), "/", p["first_label"])
+    return 0
+
+
 def extend(p, prod, now, dry):
+    if not p.get("weight_g"):  # the weight the robots use for the price of this product
+        p["weight_g"] = int(float((prod.get("w") or {}).get("value") or 100))
+    p.setdefault("title", prod["title"])
     have = {v["sku"] for v in prod["variants"]["nodes"]}
     new = [v for v in p["variants"] if v["asin"] not in have]
     print(("DRY RUN: would extend " if dry else "extending ") + f"{prod['handle']} with {len(new)} variants: "
@@ -235,10 +195,12 @@ def extend(p, prod, now, dry):
         return 0
     if not new:
         return fix_photos(p, prod)
-    errors = 0
+    errors = name_option(p, prod)
+    if errors:
+        return errors
     files = [photo_file(p, v) for v in new]
     media = [{"originalSource": f["originalSource"], "alt": f["alt"], "mediaContentType": "IMAGE"} for f in files]
-    res = s.gql(VARIANTS_M, {"p": prod["id"], "v": [variant_input(p, v, now, bulk=True, policy="DENY") for v in new]})["productVariantsBulkCreate"]
+    res = s.gql(VARIANTS_M, {"p": prod["id"], "v": [variant_input(p, v, now, bulk=True) for v in new]})["productVariantsBulkCreate"]
     if res["userErrors"]:
         print("error:", p["handle"], res["userErrors"])
         return 1
@@ -321,7 +283,7 @@ def main():
             errors += 1
             continue
         inp = {
-            "title": p["title"], "handle": p["handle"], "vendor": p["vendor"], "productType": p.get("product_type", PRODUCT_TYPE), "status": "DRAFT",
+            "title": p["title"], "handle": p["handle"], "vendor": p["vendor"], "productType": PRODUCT_TYPE, "status": "DRAFT",
             "tags": tags_of(p), "descriptionHtml": html(p),
             "seo": {"title": p.get("seo_title") or p["title"][:60], "description": p["seo_desc"]},
             "productOptions": [{"name": p.get("option", "Teinte"), "values": [{"name": v["label"]} for v in p["variants"]]}],

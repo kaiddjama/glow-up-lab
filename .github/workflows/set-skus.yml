@@ -1,0 +1,40 @@
+name: Write ASIN in empty SKUs
+# Fills the empty SKU of single-variant products with their ASIN (from the product reference). On a push to the work
+# branch the mode is the content of stock-sync/set-skus.mode ("dry" lists only, "write" writes).
+on:
+  push:
+    branches: [claude/project-thread-lo2k09]
+    paths: [stock-sync/set-skus.mode]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "write or dry"
+        type: string
+        default: "dry"
+permissions:
+  contents: read
+concurrency:
+  group: set-skus
+jobs:
+  skus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - working-directory: stock-sync
+        env:
+          SHOPIFY_STORE: ${{ secrets.SHOPIFY_STORE }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          MODE: ${{ inputs.mode || '' }}
+        run: |
+          if [ -z "$MODE" ]; then MODE=$(cat set-skus.mode | tr -d ' \n'); fi
+          MODE="$MODE" python3 -I set_skus.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: skus
+          path: stock-sync/out/
+          retention-days: 7
