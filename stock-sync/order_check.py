@@ -56,7 +56,7 @@ Q = """query($q:String!,$after:String){ orders(first:20, after:$after, query:$q,
   nodes{ id name createdAt tags
   lineItems(first:50){ nodes{ title variantTitle sku quantity
     originalUnitPriceSet{ shopMoney{ amount } }
-    variant{ id inventoryPolicy
+    variant{ id sku inventoryPolicy
       inventoryItem{ measurement{ weight{ value unit } } }
       state: metafield(namespace:"supplier", key:"sync_state"){value}
       fallback: metafield(namespace:"supplier", key:"fallback"){value}
@@ -84,9 +84,10 @@ def asin_of(item):
     v = item.get("variant")
     if not v:
         return None
-    m = s.ASIN_RE.search(item.get("sku") or "")
-    if m:
-        return m.group(1)
+    for sku in (item.get("sku"), v.get("sku")):  # the line keeps the SKU of the order day; an older line may have none
+        m = s.ASIN_RE.search(sku or "")
+        if m:
+            return m.group(1)
     p = v["product"]
     if p["variantsCount"]["count"] == 1:
         for src in (p.get("spreadr"), p.get("ref")):

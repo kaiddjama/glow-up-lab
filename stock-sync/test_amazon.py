@@ -369,6 +369,8 @@ def test_order_links():
     out = oc.links_text(items).split("\n")
     assert out[0] == "2 x Mascara - Black (noir) : https://www.amazon.ae/dp/B08WR5CPNB"
     assert "PAS D'ASIN" in out[1]
+    old = {"title": "Sérum", "sku": None, "quantity": 1, "variant": {**v, "sku": "B0FX418XT8"}}
+    assert oc.links_text([old]).endswith("/dp/B0FX418XT8")
 
 
 def test_order_check():

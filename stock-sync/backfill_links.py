@@ -11,7 +11,7 @@ import order_check as oc  # noqa: E402
 Q = """query($after:String){ orders(first:20, after:$after, query:"status:open AND fulfillment_status:unfulfilled", sortKey:CREATED_AT, reverse:true){
   pageInfo{hasNextPage endCursor}
   nodes{ id name lineItems(first:50){ nodes{ title variantTitle sku quantity
-    variant{ id product{ isGiftCard tags variantsCount{ count }
+    variant{ id sku product{ isGiftCard tags variantsCount{ count }
       ref: metafield(namespace:"internal", key:"supplier_ref"){ value }
       spreadr: metafield(namespace:"global", key:"spreadr-asin"){ value } } } } } } } }"""
 
