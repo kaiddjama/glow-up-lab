@@ -15,7 +15,7 @@ import urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import amazon_sync as a  # noqa: E402
 
-ALL = {"huda": "huda beauty", "nyx": "nyx professional makeup", "elf": "e.l.f. cosmetics", "essence": "essence cosmetics", "rt": "real techniques", "kb": ""}  # kb = K-beauty free queries: TERMS are the full search texts
+ALL = {"huda": "huda beauty", "nyx": "nyx professional makeup", "elf": "e.l.f. cosmetics", "essence": "essence cosmetics", "rt": "real techniques", "kb": "", "sg": "sheglam"}  # kb = K-beauty free queries: TERMS are the full search texts
 BRANDS = {k: v for k, v in ALL.items() if k in os.environ.get("BRAND_KEYS", "huda,nyx,elf,essence").split(",")}
 TERMS = ["", "foundation", "concealer", "setting powder", "powder", "blush", "bronzer", "highlighter", "contour",
          "lipstick", "lip gloss", "lip liner", "lip oil", "lip balm", "eyeliner", "mascara", "eyeshadow palette",
@@ -35,7 +35,8 @@ JS = """() => [...document.querySelectorAll('div[data-component-type="s-search-r
 
 def main():
     shard, n, outdir = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
-    tasks = [(b, t, p) for b in BRANDS for t in TERMS for p in PAGES if not (t == "" and p > 7)]
+    # whole-brand listing of SHEGLAM: many more pages for the bare brand query
+    tasks = [(b, t, p) for b in BRANDS for t in TERMS for p in (range(1, 21) if (b == "sg" and t == "") else PAGES)]
     mine = [x for i, x in enumerate(tasks) if i % n == shard]
     os.makedirs(outdir, exist_ok=True)
     out = open(os.path.join(outdir, f"discover-{shard}.jsonl"), "w", encoding="utf-8")
