@@ -438,6 +438,17 @@ def test_list_of_offers():
     # a single good offer is not enough: if it goes, nothing is left to buy
     pg, ok = with_offers(listed("36.00"), listed("36.90", "Saturday, 14 November"))
     assert not ok and not pg["inStock"] and not pg.get("fromList") and s.why_out(pg) == "rupture", pg
+    # a second offer far dearer than the first (25 Dec): the first counts alone if it has stock, else the item is not sold
+    pg, ok = with_offers(listed("40.00"), listed("126.00"))
+    assert ok and pg["aed"] == 40.0 and pg["fromList"] == 2, pg
+    pg, ok = with_offers(listed("40.00", qty=9), listed("126.00"))
+    assert not ok and not pg["inStock"] and not pg.get("fromList") and s.why_out(pg) == "rupture", pg
+    assert with_offers(listed("40.00"), listed("60.00"))[0]["aed"] == 60.0  # 1.5 times exactly: the dearer still counts
+    keep, s.LIST_SPREAD_MAX = s.LIST_SPREAD_MAX, 0  # the rule switched off
+    try:
+        assert with_offers(listed("40.00"), listed("126.00"))[0]["aed"] == 126.0
+    finally:
+        s.LIST_SPREAD_MAX = keep
     # only offers shipped by Amazon count, only new ones, only those in time and with enough stock
     assert not with_offers(listed("36.00"), listed("36.90", how="Delivered by"))[1]
     assert not with_offers(listed("36.00"), listed("36.90", how="Ships from", who="Shop X", seller="Shop X"))[1]
