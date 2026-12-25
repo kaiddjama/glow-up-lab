@@ -25,7 +25,8 @@ PRODUCT_TYPE = "Maquillage"
 
 FIND_Q = """query($q:String!){ products(first:5, query:$q){ nodes{ id handle title status
   options{ id name optionValues{ id name } } w: metafield(namespace:"internal", key:"weight_g"){ value }
-  variants(first:100){ nodes{ id sku } } } } }"""
+  variants(first:100){ nodes{ id sku inventoryItem{ measurement{ weight{ value } } } } } } } }"""
+DEL_WEIGHT_M = """mutation($m:[MetafieldIdentifierInput!]!){ metafieldsDelete(metafields:$m){ userErrors{ field message } } }"""
 OPTION_M = """mutation($p:ID!,$o:OptionUpdateInput!,$u:[OptionValueUpdateInput!]){
   productOptionUpdate(productId:$p, option:$o, optionValuesToUpdate:$u){ userErrors{ field message } } }"""
 VARIANTS_M = """mutation($p:ID!,$v:[ProductVariantsBulkInput!]!){ productVariantsBulkCreate(productId:$p, variants:$v){
@@ -98,6 +99,13 @@ def photo_file(p, v):
     raw = download(v["img"])
     return {"originalSource": upload(white_square(raw), f"{v['asin']}.jpg"), "alt": f"{p['title']} - {v['label']}",
             "contentType": "IMAGE"}
+
+
+def one_weight(p, variants):
+    """Pure: the single weight all these variants share, or None for sizes of different weights. A product weight
+    (internal.weight_g) wins over the variant weight in every robot, so it must only exist when they are all the same."""
+    weights = {v.get("weight_g", p["weight_g"]) for v in variants}
+    return weights.pop() if len(weights) == 1 else None
 
 
 def variant_input(p, v, now, bulk=False):
@@ -198,6 +206,15 @@ def extend(p, prod, now, dry):
     errors = name_option(p, prod)
     if errors:
         return errors
+    old = (prod.get("w") or {}).get("value")
+    if old and any(abs(v.get("weight_g", p["weight_g"]) - float(old)) >= 30 for v in new):
+        if all(((v["inventoryItem"]["measurement"].get("weight") or {}).get("value") or 0) > 0 for v in prod["variants"]["nodes"]):
+            errs = s.gql(DEL_WEIGHT_M, {"m": [{"ownerId": prod["id"], "namespace": "internal", "key": "weight_g"}]})["metafieldsDelete"]["userErrors"]
+            if errs:
+                print("weight error:", p["handle"], errs)
+                return 1
+        else:
+            print("ALERTE:", p["handle"], "has sizes of different weights and a variant without weight: set it, then remove internal.weight_g")
     files = [photo_file(p, v) for v in new]
     media = [{"originalSource": f["originalSource"], "alt": f["alt"], "mediaContentType": "IMAGE"} for f in files]
     res = s.gql(VARIANTS_M, {"p": prod["id"], "v": [variant_input(p, v, now, bulk=True) for v in new]})["productVariantsBulkCreate"]
@@ -292,8 +309,10 @@ def main():
                 {"namespace": "internal", "key": "supplier", "type": "single_line_text_field", "value": "Amazon.ae"},
                 {"namespace": "internal", "key": "supplier_ref", "type": "single_line_text_field", "value": f"ASIN {p['variants'][0]['asin']}"},
                 {"namespace": "internal", "key": "cost_aed", "type": "number_decimal", "value": f"{p['variants'][0]['aed']:.2f}"},
-                {"namespace": "internal", "key": "weight_g", "type": "number_integer", "value": str(p["weight_g"])},
                 {"namespace": "global", "key": "description_tag", "type": "string", "value": p["seo_desc"]}]}
+        if one_weight(p, p["variants"]) is not None:
+            inp["metafields"].append({"namespace": "internal", "key": "weight_g", "type": "number_integer",
+                                      "value": str(one_weight(p, p["variants"]))})
         res = s.gql(SET_M, {"input": inp})["productSet"]
         if res["userErrors"]:
             errors += 1
