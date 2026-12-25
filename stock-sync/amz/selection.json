@@ -4684,5 +4684,86 @@
     "img": "https://m.media-amazon.com/images/I/81tnh8duxTL._AC_SL1500_.jpg"
    }
   ]
+ },
+ {
+  "handle": "essence-hydra-kiss-huile-levres-brillante-4-ml",
+  "title": "Essence Hydra Kiss huile à lèvres brillante, 4 ml",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 30,
+  "option": "Teinte",
+  "tags": [
+   "best-seller"
+  ],
+  "intro": "Une huile à lèvres teintée, hydratante et non collante, pour des lèvres douces et brillantes avec une touche de couleur.",
+  "points": [
+   "Fini brillant, léger et confortable",
+   "Enrichie en acide hyaluronique, vitamine E et huile de jojoba",
+   "Formule vegan, sans parabènes"
+  ],
+  "seo_desc": "Une huile à lèvres teintée, hydratante et non collante, pour des lèvres douces et brillantes. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DQTS61L6",
+    "label": "08 Mocha Glow (Dark Nude)",
+    "aed": 12.15,
+    "img": "https://m.media-amazon.com/images/I/71TO8mIzkgL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C78H2YNQ",
+    "label": "03 Pink Champagne",
+    "aed": 14.4,
+    "img": "https://m.media-amazon.com/images/I/71Z5-Fkm5fL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DQTRTXFP",
+    "label": "06 Cranberry Is Back",
+    "aed": 12.85,
+    "img": "https://m.media-amazon.com/images/I/71Y9g-0qJTL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FK5KS5CQ",
+    "label": "09 Cookie Sparkle",
+    "aed": 14.4,
+    "img": "https://m.media-amazon.com/images/I/710HuKGqj1L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GJPLLZ7G",
+    "label": "11 Rosy Sparkle",
+    "aed": 14.4,
+    "img": "https://m.media-amazon.com/images/I/71MOOb5PYdL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GN9GPYZW",
+    "label": "10 Sugar Sparkle",
+    "aed": 14.68,
+    "img": "https://m.media-amazon.com/images/I/71KRonx2ELL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0C78DYNDN",
+    "label": "01 Kiss From A Rose",
+    "aed": 15.0,
+    "img": "https://m.media-amazon.com/images/I/61bpHbIDwpL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DQTTJ3FC",
+    "label": "07 Classy Glassy",
+    "aed": 12.15,
+    "img": "https://m.media-amazon.com/images/I/613oQw0fOiL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GNJVJKX1",
+    "label": "102 Édition Eid",
+    "aed": 14.4,
+    "img": "https://m.media-amazon.com/images/I/61LoAVEg6RL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GNJ81LLR",
+    "label": "103 Édition Eid",
+    "aed": 14.4,
+    "img": "https://m.media-amazon.com/images/I/61Z22dEinEL._AC_SL1500_.jpg"
+   }
+  ]
  }
 ]
