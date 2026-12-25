@@ -61,6 +61,11 @@ PRICE_CONFIRM_HOURS = float(os.environ.get("PRICE_CONFIRM_HOURS", "3"))
 # the rule of 10 Nov (falls applied at once, beyond PRICE_DROP_MAX after a second reading).
 PRICE_DROP_HOURS = float(os.environ.get("PRICE_DROP_HOURS", "48"))
 PRICE_DROP_READS = int(os.environ.get("PRICE_DROP_READS", "4"))
+# Since 25 Dec (a cream shown 9 950 Fdj while its cost gave 4 850): when the shop price is more than PRICE_GAP_FAST times
+# the highest price seen during the wait, the drop does not wait PRICE_DROP_HOURS: it needs PRICE_FAST_READS readings,
+# the last one at least PRICE_CONFIRM_HOURS after the first. PRICE_GAP_FAST=0 = every drop waits, as before.
+PRICE_GAP_FAST = float(os.environ.get("PRICE_GAP_FAST", "1.5"))
+PRICE_FAST_READS = int(os.environ.get("PRICE_FAST_READS", "2"))
 # Since 15 Nov: the order check compares what Amazon.ae asks when the order arrives with the price the customer paid. When
 # the formula on today's Amazon.ae price is above the price paid by more than this share (and by 100 Fdj at least), the
 # order gets the tag amazon-prix and the alert gives both amounts: buy at once, or check before buying.
@@ -123,6 +128,12 @@ LIST_MIN_OFFERS = int(os.environ.get("LIST_MIN_OFFERS", "2"))
 # list of the 14 such pages probed was readable, 3 of them had two good offers). The Amazon Now offer itself never counts. LIST_FOR_NOW=0 turns
 # this off for those pages only.
 LIST_FOR_NOW = os.environ.get("LIST_FOR_NOW", "1") == "1"
+# Since 25 Dec: the dearer of the two offers is not counted when it costs more than LIST_SPREAD_MAX times the cheaper one
+# (a sunscreen sold 9 850 Fdj instead of 3 150: 39.98 AED and, second, a pharmacy at 126 AED). The cheaper offer then
+# stands alone if it lets a visitor choose LIST_ALONE_STOCK units or more; otherwise the item is not sold.
+# LIST_SPREAD_MAX=0 goes back to the dearer of two, whatever the gap.
+LIST_SPREAD_MAX = float(os.environ.get("LIST_SPREAD_MAX", "1.5"))
+LIST_ALONE_STOCK = int(os.environ.get("LIST_ALONE_STOCK", "10"))
 ODD_PAGES_MAX = 0.10  # more "listing removed / another item shown" pages than this share in one reader = a misread, not the truth
 PARK_TAG = "livraison-lente"  # draft + this tag = set aside for slow delivery, republished by this script
 OUT_TAG = "epuise-auto"  # draft + this tag = every variant Épuisé, hidden by park_soldout.py, republished when one is sellable again
@@ -486,8 +497,9 @@ def from_list(page, max_days=None, on_sale=True):
     Kept: the offers that are new, shipped by Amazon, inside the delivery rule and not in low stock (the highest quantity
     an offer lets a visitor choose stands for its stock). At least LIST_MIN_OFFERS of them are needed. The cheapest
     LIST_MIN_OFFERS are the ones we count on: the result carries the price of the dearest of them and the date of the
-    slowest, so the margin and the delay hold whichever of them is left when the order comes. "fromList" = how many
-    offers passed."""
+    slowest, so the margin and the delay hold whichever of them is left when the order comes. Unless the dearer one costs
+    more than LIST_SPREAD_MAX times the cheaper: then only the cheaper counts, if it shows LIST_ALONE_STOCK units or more
+    (else None: not sold, never at the inflated price). "fromList" = how many offers passed."""
     if LIST_MIN_OFFERS <= 0 or not page.get("listOffers"):
         return None
     good = []
@@ -498,6 +510,10 @@ def from_list(page, max_days=None, on_sale=True):
     if len(good) < LIST_MIN_OFFERS:
         return None
     pair = sorted(good, key=cost_of)[:LIST_MIN_OFFERS]
+    if LIST_SPREAD_MAX > 0 and cost_of(pair[-1]) > LIST_SPREAD_MAX * cost_of(pair[0]):
+        if (pair[0].get("maxQty") or 0) < LIST_ALONE_STOCK:
+            return None
+        pair = pair[:1]
     slow = max(pair, key=lambda o: o["sourceDays"])
     left = [o["stockLeft"] for o in pair if o.get("stockLeft") is not None]
     most = [o["maxQty"] for o in pair if o.get("maxQty") is not None]
@@ -564,7 +580,8 @@ def guard_price(old, new, aed, state, now):
     A fall waits ("wait"): "low" remembers since when Amazon.ae has been cheaper than the shop price, on how many readings,
     and the highest price the formula gave on them. Once that has lasted PRICE_DROP_HOURS on at least PRICE_DROP_READS
     readings, the price goes down to that highest reading. Any reading at the shop price or above forgets "low": a price
-    that is low for a few hours never reaches the shop. With PRICE_DROP_HOURS=0 a fall is applied at once, or, beyond
+    that is low for a few hours never reaches the shop. A wide gap (PRICE_GAP_FAST) waits less: PRICE_FAST_READS
+    readings over PRICE_CONFIRM_HOURS. With PRICE_DROP_HOURS=0 a fall is applied at once, or, beyond
     PRICE_DROP_MAX, after a second reading ("drop"), as before 15 Nov."""
     rest = {k: v for k, v in state.items() if k not in ("pend", "low")}
     if not old or old <= 0:
@@ -589,6 +606,9 @@ def guard_price(old, new, aed, state, now):
         seen, reads, since = 0, 0, iso(now)
     seen, reads = max(seen, int(new)), reads + 1
     if reads >= PRICE_DROP_READS and hours_since(since, now) >= PRICE_DROP_HOURS:
+        return seen, None, rest
+    wide = PRICE_GAP_FAST > 0 and old > PRICE_GAP_FAST * seen
+    if wide and reads >= PRICE_FAST_READS and hours_since(since, now) >= PRICE_CONFIRM_HOURS:
         return seen, None, rest
     return None, "wait", {**rest, "low": {"t": since, "fdj": seen, "n": reads}}
 
