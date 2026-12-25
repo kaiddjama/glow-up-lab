@@ -123,6 +123,12 @@ LIST_MIN_OFFERS = int(os.environ.get("LIST_MIN_OFFERS", "2"))
 # list of the 14 such pages probed was readable, 3 of them had two good offers). The Amazon Now offer itself never counts. LIST_FOR_NOW=0 turns
 # this off for those pages only.
 LIST_FOR_NOW = os.environ.get("LIST_FOR_NOW", "1") == "1"
+# Since 25 Dec: the dearer of the two offers is not counted when it costs more than LIST_SPREAD_MAX times the cheaper one
+# (a sunscreen sold 9 850 Fdj instead of 3 150: 39.98 AED and, second, a pharmacy at 126 AED). The cheaper offer then
+# stands alone if it lets a visitor choose LIST_ALONE_STOCK units or more; otherwise the item is not sold.
+# LIST_SPREAD_MAX=0 goes back to the dearer of two, whatever the gap.
+LIST_SPREAD_MAX = float(os.environ.get("LIST_SPREAD_MAX", "1.5"))
+LIST_ALONE_STOCK = int(os.environ.get("LIST_ALONE_STOCK", "10"))
 ODD_PAGES_MAX = 0.10  # more "listing removed / another item shown" pages than this share in one reader = a misread, not the truth
 PARK_TAG = "livraison-lente"  # draft + this tag = set aside for slow delivery, republished by this script
 OUT_TAG = "epuise-auto"  # draft + this tag = every variant Épuisé, hidden by park_soldout.py, republished when one is sellable again
@@ -486,8 +492,9 @@ def from_list(page, max_days=None, on_sale=True):
     Kept: the offers that are new, shipped by Amazon, inside the delivery rule and not in low stock (the highest quantity
     an offer lets a visitor choose stands for its stock). At least LIST_MIN_OFFERS of them are needed. The cheapest
     LIST_MIN_OFFERS are the ones we count on: the result carries the price of the dearest of them and the date of the
-    slowest, so the margin and the delay hold whichever of them is left when the order comes. "fromList" = how many
-    offers passed."""
+    slowest, so the margin and the delay hold whichever of them is left when the order comes. Unless the dearer one costs
+    more than LIST_SPREAD_MAX times the cheaper: then only the cheaper counts, if it shows LIST_ALONE_STOCK units or more
+    (else None: not sold, never at the inflated price). "fromList" = how many offers passed."""
     if LIST_MIN_OFFERS <= 0 or not page.get("listOffers"):
         return None
     good = []
@@ -498,6 +505,10 @@ def from_list(page, max_days=None, on_sale=True):
     if len(good) < LIST_MIN_OFFERS:
         return None
     pair = sorted(good, key=cost_of)[:LIST_MIN_OFFERS]
+    if LIST_SPREAD_MAX > 0 and cost_of(pair[-1]) > LIST_SPREAD_MAX * cost_of(pair[0]):
+        if (pair[0].get("maxQty") or 0) < LIST_ALONE_STOCK:
+            return None
+        pair = pair[:1]
     slow = max(pair, key=lambda o: o["sourceDays"])
     left = [o["stockLeft"] for o in pair if o.get("stockLeft") is not None]
     most = [o["maxQty"] for o in pair if o.get("maxQty") is not None]
