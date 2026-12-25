@@ -1,0 +1,290 @@
+[
+ {
+  "handle": "anua-pdrn-collagen-glow-serum-spray-100-ml",
+  "title": "Anua PDRN Collagen Glow sérum en spray éclat, 100 ml",
+  "vendor": "Anua",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "concern:eclat",
+   "eclat",
+   "concern:hydratation",
+   "hydratation",
+   "rayon:k-beaute-serums-ampoules",
+   "sub:kb-serums"
+  ],
+  "rayon": "rayon:k-beaute-serums-ampoules",
+  "sub": "sub:kb-serums",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Le sérum en brume fine Anua au PDRN, à l'acide hyaluronique et au collagène, en grand format de 100 ml : il hydrate et donne un effet peau éclatante tout au long de la journée, même sur le maquillage.",
+  "points": [
+   "PDRN (ADN de saumon), acide hyaluronique et collagène",
+   "Spray pratique à vaporiser de près, matin, soir ou en retouche",
+   "Grand format de 100 ml, pour tous les types de peau"
+  ],
+  "seo_desc": "Le sérum en brume Anua au PDRN, à l'acide hyaluronique et au collagène, en 100 ml, pour hydrater et illuminer la peau. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FVT77ZLL",
+    "label": "Default Title",
+    "aed": 83.0,
+    "img": "https://m.media-amazon.com/images/I/71IQ8M9UCgL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "anua-pdrn-hyaluronic-acid-booster-toner-250-ml",
+  "title": "Anua PDRN Hyaluronic Acid toner booster hydratant, 250 ml",
+  "vendor": "Anua",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "concern:hydratation",
+   "hydratation",
+   "concern:eclat",
+   "eclat",
+   "rayon:k-beaute-toners",
+   "sub:kb-lotions"
+  ],
+  "rayon": "rayon:k-beaute-toners",
+  "sub": "sub:kb-lotions",
+  "weight_g": 350,
+  "option": "Title",
+  "intro": "Un toner hydratant au PDRN et à l'acide hyaluronique, qui supprime la sensation de peau qui tire après le nettoyage et prépare la peau au sérum ou au maquillage. À tapoter sur le visage matin et soir.",
+  "points": [
+   "PDRN (ADN de saumon) et acide hyaluronique",
+   "Hydratation immédiate, fini non collant",
+   "Convient aux peaux sèches et sensibles"
+  ],
+  "seo_desc": "Un toner hydratant au PDRN et à l'acide hyaluronique, pour une peau repulpée et un teint éclatant. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FK9ZDKCK",
+    "label": "Default Title",
+    "aed": 94.03,
+    "img": "https://m.media-amazon.com/images/I/51ac4h5w5xL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "anua-pdrn-100-hyaluronic-acid-glow-pad-60-disques",
+  "title": "Anua PDRN 100 Hyaluronic Acid disques toner éclat double face, 60 disques",
+  "vendor": "Anua",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "concern:hydratation",
+   "hydratation",
+   "concern:eclat",
+   "eclat",
+   "rayon:k-beaute-toners",
+   "sub:kb-lotions"
+  ],
+  "rayon": "rayon:k-beaute-toners",
+  "sub": "sub:kb-lotions",
+  "weight_g": 320,
+  "option": "Title",
+  "intro": "Des disques imbibés de toner au PDRN et à trois types d'acide hyaluronique : un côté gel pour hydrater, un côté coton pour lisser le grain de peau en douceur. À passer sur le visage après le nettoyage, ou avant le maquillage.",
+  "points": [
+   "PDRN à 100 ppm et 3 acides hyaluroniques",
+   "Double face : hydratation d'un côté, exfoliation douce de l'autre",
+   "60 disques de 180 ml d'essence, sans parfum ni colorant artificiels"
+  ],
+  "seo_desc": "Des disques toner au PDRN et à l'acide hyaluronique, double face, pour hydrater et illuminer la peau. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DQKP3G4V",
+    "label": "Default Title",
+    "aed": 94.0,
+    "img": "https://m.media-amazon.com/images/I/61eK7gF94XL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "anua-pdrn-hyaluronic-cleansing-foam-150-ml",
+  "title": "Anua PDRN Hyaluronic Acid mousse nettoyante hydratante, 150 ml",
+  "vendor": "Anua",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "concern:hydratation",
+   "hydratation",
+   "concern:sensible",
+   "sensible",
+   "rayon:k-beaute-nettoyants",
+   "sub:kb-nettoyants"
+  ],
+  "rayon": "rayon:k-beaute-nettoyants",
+  "sub": "sub:kb-nettoyants",
+  "weight_g": 220,
+  "option": "Title",
+  "intro": "Une mousse nettoyante douce au PDRN et à l'acide hyaluronique, au pH légèrement acide, qui nettoie sans donner la sensation de peau qui tire. Peut aussi servir de masque d'une minute sur peau sèche.",
+  "points": [
+   "PDRN (ADN de saumon) et acide hyaluronique",
+   "Mousse onctueuse, pH doux d'environ 6",
+   "Pour peaux sèches et sensibles, rinçage facile"
+  ],
+  "seo_desc": "Une mousse nettoyante douce au PDRN et à l'acide hyaluronique, pour les peaux sèches et sensibles. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FPQNL9K7",
+    "label": "Default Title",
+    "aed": 78.72,
+    "img": "https://m.media-amazon.com/images/I/61BW1OP+vzL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "anua-pdrn-collagen-melting-patch-sourire-4-sachets",
+  "title": "Anua PDRN Collagen patchs fondants joues et sillons du sourire, 4 sachets",
+  "vendor": "Anua",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "concern:eclat",
+   "eclat",
+   "rayon:k-beaute-yeux-patchs",
+   "sub:kb-cibles"
+  ],
+  "rayon": "rayon:k-beaute-yeux-patchs",
+  "sub": "sub:kb-cibles",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Des patchs en film de collagène qui fondent au contact de la peau, à poser sur les joues et le contour du sourire pour un effet repulpant et raffermissant. Chaque sachet contient 2 paires de patchs.",
+  "points": [
+   "99 % de collagène et PDRN",
+   "Film ultra-fin qui adhère et fond sur la peau humide",
+   "Cible les sillons du sourire et les joues"
+  ],
+  "seo_desc": "Des patchs fondants au collagène et au PDRN pour les joues et le contour du sourire. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FWCDZD4H",
+    "label": "Default Title",
+    "aed": 56.0,
+    "img": "https://m.media-amazon.com/images/I/61IjJKfK+yL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "anua-pdrn-lip-serum-10-ml",
+  "title": "Anua PDRN sérum lèvres hydratant, 10 ml",
+  "vendor": "Anua",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "concern:hydratation",
+   "hydratation",
+   "rayon:k-beaute-yeux-patchs",
+   "sub:kb-cibles"
+  ],
+  "rayon": "rayon:k-beaute-yeux-patchs",
+  "sub": "sub:kb-cibles",
+  "weight_g": 40,
+  "option": "Title",
+  "intro": "Un sérum pour les lèvres sèches ou gercées, au PDRN, à l'acide hyaluronique et au collagène. Texture légère et non collante, à utiliser en soin de jour ou en masque de nuit.",
+  "points": [
+   "PDRN, acide hyaluronique et collagène",
+   "Lèvres plus douces et plus lisses",
+   "Texture non grasse, convient aux lèvres sensibles"
+  ],
+  "seo_desc": "Un sérum lèvres Anua au PDRN et à l'acide hyaluronique pour des lèvres douces et hydratées. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FWCF61VF",
+    "label": "Default Title",
+    "aed": 49.2,
+    "img": "https://m.media-amazon.com/images/I/51A30zwlywL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "foodology-coleology-bowel-movement-jelly-raisin-pruneau-10-sticks",
+  "title": "Foodology Coleology Bowel Movement Jelly, gelée digestive raisin et pruneau, 10 sticks",
+  "vendor": "Foodology",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-bienetre"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-bienetre",
+  "weight_g": 300,
+  "option": "Title",
+  "intro": "Des sticks de gelée coréens au goût raisin et pruneau, riches en fibres (polydextrose, fructo-oligosaccharides, graines de chia), pour soutenir le confort digestif et la régularité du transit. À prendre à raison d'1 stick par jour, après le repas, pendant 10 jours.",
+  "points": [
+   "Fibres, graines de chia et extrait de Garcinia cambogia (HCA)",
+   "Collagène de poisson et acide hyaluronique, sans gélatine",
+   "Sticks individuels faciles à emporter, boîte de 10 jours",
+   "<strong style=\"color:#c0392b\">À savoir : déconseillé pendant la grossesse et l'allaitement. Avis médical conseillé en cas de maladie du foie, des reins ou du cœur, d'allergie ou d'asthme. Contient de la Garcinia cambogia et ne remplace ni une alimentation équilibrée ni une activité physique.</strong>",
+   "Contient du poisson, du lait, des crustacés et du blé (allergènes)"
+  ],
+  "seo_desc": "Gelée digestive Foodology au goût raisin et pruneau : fibres, chia et Garcinia cambogia, 10 sticks. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0F5HSLJPS",
+    "label": "Default Title",
+    "aed": 90.96,
+    "img": "https://m.media-amazon.com/images/I/71kUOPRgOHL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "foodology-coleology-cutting-jelly-grenade-10-sticks",
+  "title": "Foodology Coleology Cutting Jelly, gelée minceur et fibres à la grenade, 10 sticks",
+  "vendor": "Foodology",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-bienetre"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-bienetre",
+  "weight_g": 300,
+  "option": "Title",
+  "intro": "Des sticks de gelée coréens au goût grenade, riches en fibres, aux graines de chia et à l'extrait de Garcinia cambogia (1 200 mg), pour accompagner un programme minceur et limiter les fringales. À prendre à raison d'1 stick par jour pendant 10 jours.",
+  "points": [
+   "Fibres prébiotiques, graines de chia et Garcinia cambogia",
+   "Collagène de poisson, acide hyaluronique et élastine, sans gélatine",
+   "Sticks individuels faciles à emporter, boîte de 10 jours",
+   "<strong style=\"color:#c0392b\">À savoir : déconseillé pendant la grossesse et l'allaitement. Avis médical conseillé en cas de maladie du foie, des reins ou du cœur, d'allergie ou d'asthme. Contient de la Garcinia cambogia et ne remplace ni une alimentation équilibrée ni une activité physique.</strong>",
+   "Contient du poisson, du lait et du blé (allergènes)"
+  ],
+  "seo_desc": "Gelée minceur Foodology à la grenade : fibres, chia et Garcinia cambogia, 10 sticks. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0C9JPQP4M",
+    "label": "Default Title",
+    "aed": 54.95,
+    "img": "https://m.media-amazon.com/images/I/51E4KvUaxeL._AC_SL1000_.jpg"
+   }
+  ]
+ }
+]
