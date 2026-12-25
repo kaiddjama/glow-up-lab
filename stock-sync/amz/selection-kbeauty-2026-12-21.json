@@ -1,0 +1,224 @@
+[
+ {
+  "handle": "skin1004-hyalu-cica-toner-eclat-exfoliant-doux-210-ml",
+  "title": "SKIN1004 Hyalu-Cica toner éclat exfoliant doux, 210 ml",
+  "vendor": "SKIN1004",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:eclat",
+   "eclat",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-toners",
+   "sub:kb-lotions",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-toners",
+  "sub": "sub:kb-lotions",
+  "weight_g": 320,
+  "option": "Title",
+  "intro": "Un toner à la centella, à l'acide hyaluronique et aux AHA/LHA doux qui hydrate tout en affinant le grain de peau et en ravivant l'éclat. Après le nettoyage, appliquez-le avec un coton ou avec les mains, avant votre sérum.",
+  "points": [
+   "Exfoliation douce pour un teint plus lumineux et uniforme",
+   "Centella, acide hyaluronique et céramides pour hydrater et apaiser",
+   "Texture fluide qui ne colle pas, convient aux peaux sensibles"
+  ],
+  "seo_desc": "Un toner à la centella, à l'acide hyaluronique et aux AHA/LHA doux qui hydrate tout en affinant le grain de peau et en ravivant l'éclat. Après le nettoyage, appliquez-le avec un coton ou avec les mains, avant votre sérum. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09927S7W6",
+    "label": "Default Title",
+    "aed": 35.7,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/328db5207678dd7a904f63b39f9e689e3c485941/tmp-photos/B09927S7W6.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "skin1004-hyalu-cica-creme-hydratante-apaisante-75-ml",
+  "title": "SKIN1004 Hyalu-Cica crème hydratante apaisante, 75 ml",
+  "vendor": "SKIN1004",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-cremes",
+   "sub:kb-cremes",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-cremes",
+  "sub": "sub:kb-cremes",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Une crème légère en gel-sérum à la centella et aux trois acides hyaluroniques, qui hydrate longtemps sans effet gras. Appliquez-la matin et soir après votre sérum.",
+  "points": [
+   "Hydratation durable et fini frais, jamais gras",
+   "Centella pour calmer rougeurs et inconforts",
+   "Convient aux peaux sensibles, mixtes et normales"
+  ],
+  "seo_desc": "Une crème légère en gel-sérum à la centella et aux trois acides hyaluroniques, qui hydrate longtemps sans effet gras. Appliquez-la matin et soir après votre sérum. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09XKFFQQX",
+    "label": "Default Title",
+    "aed": 35.99,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/328db5207678dd7a904f63b39f9e689e3c485941/tmp-photos/B09XKFFQQX.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "skin1004-poremizing-toner-resserrant-les-pores-210-ml",
+  "title": "SKIN1004 Poremizing toner resserrant les pores, 210 ml",
+  "vendor": "SKIN1004",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:pores",
+   "pores",
+   "concern:sebum",
+   "sebum",
+   "nouveau",
+   "rayon:k-beaute-toners",
+   "sub:kb-lotions",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-toners",
+  "sub": "sub:kb-lotions",
+  "weight_g": 320,
+  "option": "Title",
+  "intro": "Un toner à la centella et au sel rose de l'Himalaya qui purifie, régule l'excès de sébum et affine l'apparence des pores. Appliquez-le matin et soir avec un coton ou avec les mains après le nettoyage.",
+  "points": [
+   "Aide à resserrer les pores et à matifier la peau",
+   "Centella et sel rose de l'Himalaya, formule douce testée sur peaux sensibles",
+   "Idéal pour les peaux mixtes à grasses"
+  ],
+  "seo_desc": "Un toner à la centella et au sel rose de l'Himalaya qui purifie, régule l'excès de sébum et affine l'apparence des pores. Appliquez-le matin et soir avec un coton ou avec les mains après le nettoyage. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0B1JPZYMN",
+    "label": "Default Title",
+    "aed": 33.7,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/328db5207678dd7a904f63b39f9e689e3c485941/tmp-photos/B0B1JPZYMN.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "numbuzin-n3-blue-bio-retinol-serum-affineur-de-pores-30-ml",
+  "title": "numbuzin N°3 Blue Bio-Retinol sérum affineur de pores, 30 ml",
+  "vendor": "numbuzin",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:pores",
+   "pores",
+   "concern:eclat",
+   "eclat",
+   "nouveau",
+   "rayon:k-beaute-serums-ampoules",
+   "sub:kb-serums",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-serums-ampoules",
+  "sub": "sub:kb-serums",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Un sérum au bio-rétinol bleu et à 10 % de niacinamide, plus doux qu'un rétinol classique, pour affiner le grain de peau, lisser et uniformiser le teint. Appliquez quelques gouttes le soir sur peau propre, puis une crème ; le jour, terminez toujours par un écran solaire.",
+  "points": [
+   "Bio-rétinol doux, adapté pour débuter",
+   "Niacinamide 10 % pour resserrer les pores et unifier le teint",
+   "Texture légère, sans sensation collante"
+  ],
+  "seo_desc": "Un sérum au bio-rétinol bleu et à 10 % de niacinamide, plus doux qu'un rétinol classique, pour affiner le grain de peau, lisser et uniformiser le teint. Appliquez quelques gouttes le soir sur peau propre, puis une crème ; le jour, terminez toujours par un écran solaire. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0F63CBMYL",
+    "label": "Default Title",
+    "aed": 39.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/328db5207678dd7a904f63b39f9e689e3c485941/tmp-photos/B0F63CBMYL.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-g-brightening-peeling-gel-gommage-eclat-120-ml",
+  "title": "Dr.G Brightening Peeling Gel gommage éclat, 120 ml",
+  "vendor": "Dr.G",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:eclat",
+   "eclat",
+   "concern:taches",
+   "taches",
+   "nouveau",
+   "rayon:k-beaute-masques",
+   "sub:kb-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-masques",
+  "sub": "sub:kb-masques",
+  "weight_g": 220,
+  "option": "Title",
+  "intro": "Un gommage en gel doux qui élimine les cellules mortes sans frotter, pour un teint plus net et plus lumineux. Appliquez-le sur peau sèche et propre, massez en petits mouvements jusqu'à ce que de petites peluches se forment, puis rincez à l'eau tiède.",
+  "points": [
+   "Vitamine C, acide hyaluronique et céramides pour exfolier en douceur",
+   "Aide à éclaircir le teint terne et les marques",
+   "Une à deux fois par semaine, convient aux peaux sensibles"
+  ],
+  "seo_desc": "Un gommage en gel doux qui élimine les cellules mortes sans frotter, pour un teint plus net et plus lumineux. Appliquez-le sur peau sèche et propre, massez en petits mouvements jusqu'à ce que de petites peluches se forment, puis rincez à l'eau tiède. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0BRR9S1NN",
+    "label": "Default Title",
+    "aed": 70.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/328db5207678dd7a904f63b39f9e689e3c485941/tmp-photos/B0BRR9S1NN.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "tosowoong-arbutin-7-creme-ciblee-anti-taches-20-ml",
+  "title": "TOSOWOONG Arbutin 7 % crème ciblée anti-taches, 20 ml",
+  "vendor": "TOSOWOONG",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:taches",
+   "taches",
+   "concern:eclat",
+   "eclat",
+   "nouveau",
+   "rayon:k-beaute-cremes",
+   "sub:kb-cremes",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-cremes",
+  "sub": "sub:kb-cremes",
+  "weight_g": 60,
+  "option": "Title",
+  "intro": "Une crème ciblée à 7 % d'arbutine, à la niacinamide, au glutathion et à l'acide tranexamique, pensée pour estomper les taches brunes et les marques et unifier le teint. Appliquez une petite quantité sur les zones concernées matin et/ou soir ; le jour, terminez toujours par un écran solaire.",
+  "points": [
+   "Arbutine 7 % et acide tranexamique pour les taches et l'hyperpigmentation",
+   "Niacinamide et glutathion pour un teint plus uniforme et lumineux",
+   "Format tube ciblé de 20 ml, à appliquer sur les zones à traiter"
+  ],
+  "seo_desc": "Une crème ciblée à 7 % d'arbutine, à la niacinamide, au glutathion et à l'acide tranexamique, pensée pour estomper les taches brunes et les marques et unifier le teint. Appliquez une petite quantité sur les zones concernées matin et/ou soir ; le jour, terminez toujours par un écran solaire. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DLWQLVLZ",
+    "label": "Default Title",
+    "aed": 77.85,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/328db5207678dd7a904f63b39f9e689e3c485941/tmp-photos/B0DLWQLVLZ.jpg"
+   }
+  ]
+ }
+]
