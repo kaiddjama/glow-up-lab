@@ -820,6 +820,23 @@ def test_price_gaps():
     assert gaps == [(2.0, "creme", "50 ml", computed * 2, computed, "2026-12-23T10:19:50Z")], gaps
 
 
+def test_wide_gap_drop():
+    """25 Dec: a price more than PRICE_GAP_FAST times the highest price seen during the wait drops after two readings three
+    hours apart; a narrower gap still waits PRICE_DROP_HOURS."""
+    since = lambda h: s.iso(NOW - dt.timedelta(hours=h))  # noqa: E731
+    low = lambda h, n=1, fdj=4850: {"low": {"t": since(h), "fdj": fdj, "n": n}}  # noqa: E731
+    assert s.guard_price(9950, 4850, 59.0, low(5), NOW)[:2] == (4850, None)
+    assert s.guard_price(9950, 4850, 59.0, {}, NOW)[:2] == (None, "wait")  # first reading
+    assert s.guard_price(9950, 4850, 59.0, low(1), NOW)[:2] == (None, "wait")  # too close to the first one
+    assert s.guard_price(9950, 4000, 48.0, low(5, fdj=7000), NOW)[:2] == (None, "wait")  # a higher reading was seen
+    assert s.guard_price(7200, 4850, 59.0, low(5), NOW)[:2] == (None, "wait")  # under 1.5 times
+    keep, s.PRICE_GAP_FAST = s.PRICE_GAP_FAST, 0
+    try:
+        assert s.guard_price(9950, 4850, 59.0, low(5), NOW)[:2] == (None, "wait")
+    finally:
+        s.PRICE_GAP_FAST = keep
+
+
 def test_extended_days():
     """A product tagged delai-etendu (makeup best-sellers, 15 Nov) is sold up to EXT_MAX_DAYS days to Dubai and shows the
     long delay; the other products keep the strict MAX_DAYS."""
