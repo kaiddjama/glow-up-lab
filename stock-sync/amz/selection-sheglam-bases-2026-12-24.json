@@ -1,0 +1,276 @@
+[
+ {
+  "handle": "sheglam-camera-on-base-lissante-floutante",
+  "title": "SHEGLAM Camera On base de teint lissante et floutante",
+  "vendor": "SHEGLAM",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Une base qui floute les pores et lisse la peau avant le fond de teint, pour un rendu net même en photo. Appliquez une petite quantité sur le visage après votre crème, puis maquillez-vous.",
+  "points": [
+   "Effet flou sur les pores et les irrégularités",
+   "Aide le fond de teint à tenir",
+   "Sans huile"
+  ],
+  "seo_desc": "Une base qui floute les pores et lisse la peau avant le fond de teint, pour un rendu net même en photo. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FNRJJY18",
+    "label": "Default Title",
+    "aed": 29.57,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/a539383cae70be842c7e996668e65239ec0bc9e3/tmp-photos/B0FNRJJY18.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-camera-on-spray-fixateur",
+  "title": "SHEGLAM Camera On spray fixateur waterproof, fini flouté",
+  "vendor": "SHEGLAM",
+  "rayon": "rayon:maquillage-sprays-fixateurs",
+  "sub": "sub:mk-teint",
+  "weight_g": 120,
+  "option": "Title",
+  "intro": "Un spray qui fixe le maquillage et floute la peau, pensé pour résister à la chaleur, à la transpiration et à l'eau. Vaporisez à la fin du maquillage, à environ 20 cm du visage.",
+  "points": [
+   "Résiste à l'humidité et à la transpiration",
+   "Fini mat et naturel",
+   "Idéal pour les peaux mixtes à grasses"
+  ],
+  "seo_desc": "Un spray qui fixe le maquillage et floute la peau, pensé pour résister à la chaleur, à la transpiration et à l'eau. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GLMGGG38",
+    "label": "Default Title",
+    "aed": 29.99,
+    "img": "https://m.media-amazon.com/images/I/41d1WiFbSsL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-good-grip-base-de-teint-hydratante",
+  "title": "SHEGLAM Good Grip base de teint hydratante, 3 versions",
+  "vendor": "SHEGLAM",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 120,
+  "option": "Version",
+  "intro": "Une base en gel qui hydrate la peau et aide le maquillage à mieux accrocher. Appliquez-la après votre crème et laissez-la se poser avant le fond de teint.",
+  "points": [
+   "Hydratante (verte) : l'originale, sans huile ni silicone",
+   "Myrtille et AHA (violette) : hydrate et affine le grain de peau",
+   "Ultra-Blur (rose) : floute les pores, à la niacinamide"
+  ],
+  "seo_desc": "Une base en gel qui hydrate la peau et aide le maquillage à mieux accrocher. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CLHH7RD5",
+    "label": "Hydratante (vert)",
+    "aed": 23.0,
+    "img": "https://m.media-amazon.com/images/I/61DK8WTgJxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DMVRZ1MR",
+    "label": "Myrtille et AHA (violet)",
+    "aed": 35.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/a539383cae70be842c7e996668e65239ec0bc9e3/tmp-photos/B0DMVRZ1MR.jpg"
+   },
+   {
+    "asin": "B0HD6JSNWC",
+    "label": "Ultra-Blur (rose)",
+    "aed": 39.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/a539383cae70be842c7e996668e65239ec0bc9e3/tmp-photos/B0HD6JSNWC.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-even-better-base-correctrice-de-couleur",
+  "title": "SHEGLAM Even Better base de teint correctrice de couleur",
+  "vendor": "SHEGLAM",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 80,
+  "option": "Version",
+  "intro": "Une base colorée qui unifie le teint avant le fond de teint. Le vert atténue les rougeurs, le violet réveille un teint terne : appliquez en fine couche sur les zones concernées.",
+  "points": [
+   "Vert : contre les rougeurs, à la centella",
+   "Violet : contre le teint terne, à la niacinamide"
+  ],
+  "seo_desc": "Une base colorée qui unifie le teint avant le fond de teint. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0G2XTFHN7",
+    "label": "Vert, anti-rougeurs",
+    "aed": 29.99,
+    "img": "https://m.media-amazon.com/images/I/51hLaBXd3hL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0G2XQTKSG",
+    "label": "Violet, anti-teint terne",
+    "aed": 29.99,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/a539383cae70be842c7e996668e65239ec0bc9e3/tmp-photos/B0G2XQTKSG.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-melt-touch-base-ultra-hydratante",
+  "title": "SHEGLAM Melt Touch base de teint ultra-hydratante",
+  "vendor": "SHEGLAM",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Une base fondante pour les peaux sèches ou qui tiraillent. Elle hydrate, lisse le grain de peau et aide le fond de teint à ne pas marquer.",
+  "points": [
+   "Recommandée pour les peaux sèches",
+   "Texture légère, non grasse"
+  ],
+  "seo_desc": "Une base fondante pour les peaux sèches ou qui tiraillent. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GDWNZ1XZ",
+    "label": "Default Title",
+    "aed": 27.99,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/a539383cae70be842c7e996668e65239ec0bc9e3/tmp-photos/B0GDWNZ1XZ.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-pore-off-base-anti-pores",
+  "title": "SHEGLAM Pore Off base de teint anti-pores",
+  "vendor": "SHEGLAM",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Une base qui camoufle les pores et matifie pour un teint plus lisse. Déposez-en un peu sur le nez, les joues et le front avant le fond de teint. C'est l'ancienne Pore No More, avec un nouveau nom sur le tube.",
+  "points": [
+   "Effet flou et mat",
+   "Aide le maquillage à tenir"
+  ],
+  "seo_desc": "Une base qui camoufle les pores et matifie pour un teint plus lisse. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DKJBB5CJ",
+    "label": "Default Title",
+    "aed": 25.0,
+    "img": "https://m.media-amazon.com/images/I/41wFHnvci8L._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-dream-foam-base-mousse-hydratante",
+  "title": "SHEGLAM Dream Foam base de teint mousse hydratante",
+  "vendor": "SHEGLAM",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Une base en mousse très légère qui hydrate et lisse la peau avant le maquillage. Faites sortir une noisette et massez-la sur le visage.",
+  "points": [
+   "Texture mousse qui fond sur la peau",
+   "Fini frais, sans effet lourd"
+  ],
+  "seo_desc": "Une base en mousse très légère qui hydrate et lisse la peau avant le maquillage. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FDQKPCPZ",
+    "label": "Default Title",
+    "aed": 29.99,
+    "img": "https://m.media-amazon.com/images/I/51UaAG6tKrL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-triple-threat-base-correctrice-30-ml",
+  "title": "SHEGLAM Triple Threat base correctrice tricolore, 30 ml",
+  "vendor": "SHEGLAM",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Trois couleurs en un seul flacon : le vert atténue les rougeurs, le rose pêche les marques foncées et le violet le teint terne. Mélangez une pression et appliquez avant le fond de teint.",
+  "points": [
+   "Corrige rougeurs, marques et teint terne",
+   "Matifie les zones qui brillent"
+  ],
+  "seo_desc": "Trois couleurs en un seul flacon : le vert atténue les rougeurs, le rose pêche les marques foncées et le violet le teint terne. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CXXLRS7S",
+    "label": "Default Title",
+    "aed": 30.5,
+    "img": "https://m.media-amazon.com/images/I/51tpq1xSqbL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-good-grip-brume-base-et-fixatrice",
+  "title": "SHEGLAM Good Grip Prime & Set brume base et fixatrice",
+  "vendor": "SHEGLAM",
+  "rayon": "rayon:maquillage-sprays-fixateurs",
+  "sub": "sub:mk-teint",
+  "weight_g": 120,
+  "option": "Title",
+  "intro": "Une brume en gel qui sert de base avant le maquillage et de fixateur après. Elle hydrate avec de l'aloe vera et de l'acide hyaluronique.",
+  "points": [
+   "Base et fixateur en un",
+   "Fini frais et hydraté, sans huile ni silicone"
+  ],
+  "seo_desc": "Une brume en gel qui sert de base avant le maquillage et de fixateur après. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0F1N2NVNM",
+    "label": "Default Title",
+    "aed": 23.99,
+    "img": "https://m.media-amazon.com/images/I/51GiddnAbSL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-light-me-up-spray-fixateur-lumineux",
+  "title": "SHEGLAM Light Me Up spray fixateur éclat lumineux",
+  "vendor": "SHEGLAM",
+  "rayon": "rayon:maquillage-sprays-fixateurs",
+  "sub": "sub:mk-teint",
+  "weight_g": 120,
+  "option": "Title",
+  "intro": "Un spray fixateur qui fait tenir le maquillage et laisse un éclat lumineux sur la peau. Secouez, puis vaporisez à la fin du maquillage.",
+  "points": [
+   "Fini glowy",
+   "Résiste à la transpiration et à l'eau"
+  ],
+  "seo_desc": "Un spray fixateur qui fait tenir le maquillage et laisse un éclat lumineux sur la peau. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FT2Y37NH",
+    "label": "Default Title",
+    "aed": 32.99,
+    "img": "https://m.media-amazon.com/images/I/511wrFDNO0L._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sheglam-pickle-rick-spray-fixateur",
+  "title": "SHEGLAM Pickle Rick spray fixateur, édition Rick et Morty",
+  "vendor": "SHEGLAM",
+  "rayon": "rayon:maquillage-sprays-fixateurs",
+  "sub": "sub:mk-teint",
+  "weight_g": 130,
+  "option": "Title",
+  "intro": "Un spray fixateur à l'extrait de concombre, dans un flacon collector Pickle Rick. Il hydrate et rafraîchit le maquillage.",
+  "points": [
+   "Édition limitée Rick et Morty",
+   "À l'extrait de concombre"
+  ],
+  "seo_desc": "Un spray fixateur à l'extrait de concombre, dans un flacon collector Pickle Rick. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FH9D599Z",
+    "label": "Default Title",
+    "aed": 29.99,
+    "img": "https://m.media-amazon.com/images/I/61jbWmRACFL._AC_SL1500_.jpg"
+   }
+  ]
+ }
+]

@@ -46,6 +46,12 @@ def main():
                         "pageAsin": pg.get("asin"), "images": [u for u in imgs if u][:4], "bullets": [b for b in bullets if b][:6],
                         "aed": pg.get("aed"), "days": pg.get("sourceDays"), "seller": pg.get("seller"), "inStock": pg.get("inStock"),
                         "stockLeft": pg.get("stockLeft")})
+            f = re.search(r'"dimensionValuesDisplayData"\s*:\s*(\{[^}]*\})', html)
+            sid = re.search(r'seller=([A-Z0-9]{10,16})', html)
+            n = re.search(r'id="acrCustomerReviewText"[^>]*>\s*\(?([\d,.KkMm]+)', html)
+            by = re.search(r'id="bylineInfo"[^>]*>(.*?)</a>', html, re.S)
+            rec.update({"family": json.loads(f.group(1)) if f else None, "sellerId": sid and sid.group(1),
+                        "ratings": n and n.group(1), "byline": by and clean(by.group(1))})
         except Exception as e:  # noqa: BLE001
             rec["error"] = f"{type(e).__name__}: {e}"[:100]
         out.write(json.dumps(rec, ensure_ascii=False) + "\n")
