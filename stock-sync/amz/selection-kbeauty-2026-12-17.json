@@ -1,0 +1,224 @@
+[
+ {
+  "handle": "dr-melaxin-picotonic-shot-serum-anti-taches-alpha-arbutine-30-ml",
+  "title": "Dr.Melaxin Picotonic Shot sérum anti-taches à l'alpha-arbutine, 30 ml",
+  "vendor": "Dr.Melaxin",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:taches",
+   "taches",
+   "concern:eclat",
+   "eclat",
+   "nouveau",
+   "rayon:k-beaute-serums-ampoules",
+   "sub:kb-serums",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-serums-ampoules",
+  "sub": "sub:kb-serums",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Un sérum anti-taches concentré en alpha-arbutine et en niacinamide, pensé pour estomper les marques brunes et uniformiser le teint. Appliquez quelques gouttes sur peau propre, matin ou soir, avant votre crème ; le jour, terminez toujours par un écran solaire.",
+  "points": [
+   "Alpha-arbutine et niacinamide pour atténuer les taches et les marques",
+   "Aide à unifier le teint et à redonner de l'éclat",
+   "Texture en gel légère, sans fragrance ajoutée"
+  ],
+  "seo_desc": "Un sérum anti-taches concentré en alpha-arbutine et en niacinamide, pensé pour estomper les marques brunes et uniformiser le teint. Appliquez quelques gouttes sur peau propre, matin ou soir, avant votre crème ; le jour, terminez toujours par un écran solaire. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0D9W1GKPG",
+    "label": "Default Title",
+    "aed": 62.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/f7162214f8cc19c669b4a325d6367f472f3d7d37/tmp-photos/B0D9W1GKPG.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "medicube-triple-collagen-toner-hydratant-repulpant-140-ml",
+  "title": "Medicube Triple Collagen toner hydratant et repulpant, 140 ml",
+  "vendor": "Medicube",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:eclat",
+   "eclat",
+   "nouveau",
+   "rayon:k-beaute-toners",
+   "sub:kb-lotions",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-toners",
+  "sub": "sub:kb-lotions",
+  "weight_g": 320,
+  "option": "Title",
+  "intro": "Un toner au triple collagène (hydrolysé, atelo et soluble) qui prépare la peau, l'hydrate en profondeur et la rend plus souple. Après le nettoyage, appliquez-le avec les mains ou un coton, avant votre sérum.",
+  "points": [
+   "Trois types de collagène pour une peau plus rebondie",
+   "Hydratation et éclat dès la première application",
+   "Convient à tous les types de peau, formule à absorption rapide"
+  ],
+  "seo_desc": "Un toner au triple collagène (hydrolysé, atelo et soluble) qui prépare la peau, l'hydrate en profondeur et la rend plus souple. Après le nettoyage, appliquez-le avec les mains ou un coton, avant votre sérum. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B085VS2J3T",
+    "label": "Default Title",
+    "aed": 50.95,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/f7162214f8cc19c669b4a325d6367f472f3d7d37/tmp-photos/B085VS2J3T.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "biodance-vita-niacinamide-creme-contour-des-yeux-anti-cernes-30-ml",
+  "title": "Biodance Vita Niacinamide crème contour des yeux anti-cernes, 30 ml",
+  "vendor": "Biodance",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:taches",
+   "taches",
+   "concern:eclat",
+   "eclat",
+   "nouveau",
+   "rayon:k-beaute-yeux-patchs",
+   "sub:kb-cibles",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-yeux-patchs",
+  "sub": "sub:kb-cibles",
+  "weight_g": 70,
+  "option": "Title",
+  "intro": "Une crème pour le contour des yeux à la niacinamide, qui aide à atténuer les cernes sombres et les petites taches, et à réveiller le regard. Appliquez une petite quantité autour des yeux, matin et soir, en tapotant du bout des doigts.",
+  "points": [
+   "Niacinamide pour un contour des yeux plus lumineux et uniforme",
+   "Aide à atténuer les cernes et les marques brunes",
+   "Texture crème soyeuse qui se fond sans laisser de film gras"
+  ],
+  "seo_desc": "Une crème pour le contour des yeux à la niacinamide, qui aide à atténuer les cernes sombres et les petites taches, et à réveiller le regard. Appliquez une petite quantité autour des yeux, matin et soir, en tapotant du bout des doigts. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0H2CR6118",
+    "label": "Default Title",
+    "aed": 92.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/f7162214f8cc19c669b4a325d6367f472f3d7d37/tmp-photos/B0H2CR6118.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "biodance-caviar-pdrn-creme-contour-des-yeux-anti-poches-30-ml",
+  "title": "Biodance Caviar PDRN crème contour des yeux anti-poches, 30 ml",
+  "vendor": "Biodance",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:eclat",
+   "eclat",
+   "nouveau",
+   "rayon:k-beaute-yeux-patchs",
+   "sub:kb-cibles",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-yeux-patchs",
+  "sub": "sub:kb-cibles",
+  "weight_g": 70,
+  "option": "Title",
+  "intro": "Une crème contour des yeux au PDRN et à l'extrait de caviar, enrichie en caféine, pour décongestionner les paupières et lisser le regard. Appliquez une noisette autour des yeux, matin et soir, en massant doucement.",
+  "points": [
+   "PDRN et caviar pour nourrir et régénérer le contour des yeux",
+   "Caféine pour aider à dégonfler les poches et les yeux fatigués",
+   "Texture crémeuse riche, effet repulpant"
+  ],
+  "seo_desc": "Une crème contour des yeux au PDRN et à l'extrait de caviar, enrichie en caféine, pour décongestionner les paupières et lisser le regard. Appliquez une noisette autour des yeux, matin et soir, en massant doucement. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0H2CL87TC",
+    "label": "Default Title",
+    "aed": 68.87,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/f7162214f8cc19c669b4a325d6367f472f3d7d37/tmp-photos/B0H2CL87TC.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "isntree-hyaluronic-acid-aqua-gel-creme-hydratante-legere-100-ml",
+  "title": "Isntree Hyaluronic Acid Aqua Gel crème hydratante légère, 100 ml",
+  "vendor": "Isntree",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-cremes",
+   "sub:kb-cremes",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-cremes",
+  "sub": "sub:kb-cremes",
+  "weight_g": 140,
+  "option": "Title",
+  "intro": "Une crème-gel légère à cinq types d'acide hyaluronique, qui hydrate sans alourdir. Idéale pour les peaux mixtes à grasses ou en climat chaud : appliquez-la matin et soir après votre sérum.",
+  "points": [
+   "Cinq types d'acide hyaluronique pour une hydratation en profondeur",
+   "Texture gel fraîche, sans huile, qui pénètre vite",
+   "Convient aux peaux mixtes à grasses"
+  ],
+  "seo_desc": "Une crème-gel légère à cinq types d'acide hyaluronique, qui hydrate sans alourdir. Idéale pour les peaux mixtes à grasses ou en climat chaud : appliquez-la matin et soir après votre sérum. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B073JBWN86",
+    "label": "Default Title",
+    "aed": 47.9,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/f7162214f8cc19c669b4a325d6367f472f3d7d37/tmp-photos/B073JBWN86.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "torriden-dive-in-creme-acide-hyaluronique-100-ml",
+  "title": "Torriden Dive-In crème à l'acide hyaluronique, 100 ml",
+  "vendor": "Torriden",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-cremes",
+   "sub:kb-cremes",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-cremes",
+  "sub": "sub:kb-cremes",
+  "weight_g": 140,
+  "option": "Title",
+  "intro": "Une crème légère à l'acide hyaluronique de faible poids moléculaire, qui hydrate en profondeur et renforce la barrière de la peau sans effet collant. Appliquez-la matin et soir en dernière étape de votre routine.",
+  "points": [
+   "Acide hyaluronique de faible poids moléculaire, hydratation 5D",
+   "Aide à renforcer la barrière cutanée",
+   "Texture fondante, légère et respirante"
+  ],
+  "seo_desc": "Une crème légère à l'acide hyaluronique de faible poids moléculaire, qui hydrate en profondeur et renforce la barrière de la peau sans effet collant. Appliquez-la matin et soir en dernière étape de votre routine. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B08TBJ45XJ",
+    "label": "Default Title",
+    "aed": 46.53,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/f7162214f8cc19c669b4a325d6367f472f3d7d37/tmp-photos/B08TBJ45XJ.jpg"
+   }
+  ]
+ }
+]
