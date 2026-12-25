@@ -805,6 +805,38 @@ def test_audit_sources():
     assert "| Motif pas encore noté (variante pas relue depuis l'ajout du motif) | 1 | 0 |" in held_table, held_table
 
 
+def test_price_gaps():
+    """25 Dec: a price far above what the formula gives on the last cost read is listed by the audit, with the date of the
+    drop still waiting; a price near the formula, a variant Épuisé or without a cost is not."""
+    import inventory_audit as audit
+    def var(price, cost="50.0", policy="CONTINUE", low=None):
+        return {"sku": "B0AAAAAAAA", "title": "50 ml", "price": str(price), "inventoryPolicy": policy,
+                "cost": {"value": cost} if cost else None, "inventoryItem": {},
+                "st": {"value": '{"low":{"t":"%s","fdj":5050,"n":9}}' % low} if low else None}
+    computed = s.formula(50.0, 200)
+    gaps = audit.price_gaps([{"status": "ACTIVE", "handle": "creme", "weight": {"value": "200"}, "variants": {"nodes": [
+        var(computed * 2, low="2026-12-23T10:19:50Z"), var(computed), var(computed * 2, policy="DENY"),
+        var(computed * 2, cost=None)]}}], ratio=1.25)
+    assert gaps == [(2.0, "creme", "50 ml", computed * 2, computed, "2026-12-23T10:19:50Z")], gaps
+
+
+def test_wide_gap_drop():
+    """25 Dec: a price more than PRICE_GAP_FAST times the highest price seen during the wait drops after two readings three
+    hours apart; a narrower gap still waits PRICE_DROP_HOURS."""
+    since = lambda h: s.iso(NOW - dt.timedelta(hours=h))  # noqa: E731
+    low = lambda h, n=1, fdj=4850: {"low": {"t": since(h), "fdj": fdj, "n": n}}  # noqa: E731
+    assert s.guard_price(9950, 4850, 59.0, low(5), NOW)[:2] == (4850, None)
+    assert s.guard_price(9950, 4850, 59.0, {}, NOW)[:2] == (None, "wait")  # first reading
+    assert s.guard_price(9950, 4850, 59.0, low(1), NOW)[:2] == (None, "wait")  # too close to the first one
+    assert s.guard_price(9950, 4000, 48.0, low(5, fdj=7000), NOW)[:2] == (None, "wait")  # a higher reading was seen
+    assert s.guard_price(7200, 4850, 59.0, low(5), NOW)[:2] == (None, "wait")  # under 1.5 times
+    keep, s.PRICE_GAP_FAST = s.PRICE_GAP_FAST, 0
+    try:
+        assert s.guard_price(9950, 4850, 59.0, low(5), NOW)[:2] == (None, "wait")
+    finally:
+        s.PRICE_GAP_FAST = keep
+
+
 def test_extended_days():
     """A product tagged delai-etendu (makeup best-sellers, 15 Nov) is sold up to EXT_MAX_DAYS days to Dubai and shows the
     long delay; the other products keep the strict MAX_DAYS."""

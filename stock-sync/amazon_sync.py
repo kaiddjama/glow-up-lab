@@ -61,6 +61,11 @@ PRICE_CONFIRM_HOURS = float(os.environ.get("PRICE_CONFIRM_HOURS", "3"))
 # the rule of 10 Nov (falls applied at once, beyond PRICE_DROP_MAX after a second reading).
 PRICE_DROP_HOURS = float(os.environ.get("PRICE_DROP_HOURS", "48"))
 PRICE_DROP_READS = int(os.environ.get("PRICE_DROP_READS", "4"))
+# Since 25 Dec (a cream shown 9 950 Fdj while its cost gave 4 850): when the shop price is more than PRICE_GAP_FAST times
+# the highest price seen during the wait, the drop does not wait PRICE_DROP_HOURS: it needs PRICE_FAST_READS readings,
+# the last one at least PRICE_CONFIRM_HOURS after the first. PRICE_GAP_FAST=0 = every drop waits, as before.
+PRICE_GAP_FAST = float(os.environ.get("PRICE_GAP_FAST", "1.5"))
+PRICE_FAST_READS = int(os.environ.get("PRICE_FAST_READS", "2"))
 # Since 15 Nov: the order check compares what Amazon.ae asks when the order arrives with the price the customer paid. When
 # the formula on today's Amazon.ae price is above the price paid by more than this share (and by 100 Fdj at least), the
 # order gets the tag amazon-prix and the alert gives both amounts: buy at once, or check before buying.
@@ -575,7 +580,8 @@ def guard_price(old, new, aed, state, now):
     A fall waits ("wait"): "low" remembers since when Amazon.ae has been cheaper than the shop price, on how many readings,
     and the highest price the formula gave on them. Once that has lasted PRICE_DROP_HOURS on at least PRICE_DROP_READS
     readings, the price goes down to that highest reading. Any reading at the shop price or above forgets "low": a price
-    that is low for a few hours never reaches the shop. With PRICE_DROP_HOURS=0 a fall is applied at once, or, beyond
+    that is low for a few hours never reaches the shop. A wide gap (PRICE_GAP_FAST) waits less: PRICE_FAST_READS
+    readings over PRICE_CONFIRM_HOURS. With PRICE_DROP_HOURS=0 a fall is applied at once, or, beyond
     PRICE_DROP_MAX, after a second reading ("drop"), as before 15 Nov."""
     rest = {k: v for k, v in state.items() if k not in ("pend", "low")}
     if not old or old <= 0:
@@ -600,6 +606,9 @@ def guard_price(old, new, aed, state, now):
         seen, reads, since = 0, 0, iso(now)
     seen, reads = max(seen, int(new)), reads + 1
     if reads >= PRICE_DROP_READS and hours_since(since, now) >= PRICE_DROP_HOURS:
+        return seen, None, rest
+    wide = PRICE_GAP_FAST > 0 and old > PRICE_GAP_FAST * seen
+    if wide and reads >= PRICE_FAST_READS and hours_since(since, now) >= PRICE_CONFIRM_HOURS:
         return seen, None, rest
     return None, "wait", {**rest, "low": {"t": since, "fdj": seen, "n": reads}}
 
