@@ -1,0 +1,76 @@
+[
+ {
+  "handle": "arencia-red-smoothie-serum-collagene-niacinamide-30-ml",
+  "title": "Arencia Red Smoothie sérum collagène et niacinamide 8 %, 30 ml",
+  "vendor": "Arencia",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:eclat",
+   "eclat",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-serums-ampoules",
+   "sub:kb-serums",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-serums-ampoules",
+  "sub": "sub:kb-serums",
+  "weight_g": 110,
+  "option": "Title",
+  "intro": "Un sérum au collagène, à 8 % de niacinamide et aux peptides, qui aide à raffermir, lisser le grain de peau et redonner de l'éclat. Appliquez quelques gouttes matin et soir sur peau propre, avant votre crème ; le jour, terminez par une crème solaire.",
+  "points": [
+   "Niacinamide 8 %, collagène et peptides",
+   "Peau plus ferme, grain de peau affiné",
+   "Flacon compte-gouttes de 30 ml"
+  ],
+  "seo_desc": "Un sérum au collagène, à 8 % de niacinamide et aux peptides, qui aide à raffermir, lisser le grain de peau et redonner de l'éclat. Appliquez quelques gouttes matin et soir sur peau propre, avant votre crème ; le jour, terminez par une crème solaire. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DJTGHQX6",
+    "label": "Default Title",
+    "aed": 46.55,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/c9139f26d87c9433f8feb15e225d7744fb7d82c5/tmp-photos/B0DJTGHQX6.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "arencia-deep-water-surge-serum-hyaluronique-30-ml",
+  "title": "Arencia Deep Water Surge sérum hydratant à l'acide hyaluronique, 30 ml",
+  "vendor": "Arencia",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-serums-ampoules",
+   "sub:kb-serums",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-serums-ampoules",
+  "sub": "sub:kb-serums",
+  "weight_g": 110,
+  "option": "Title",
+  "intro": "Un sérum léger à l'acide hyaluronique, au PDRN et aux céramides, qui hydrate en profondeur et apaise les peaux qui tirent, surtout avec la chaleur et la climatisation. Quelques gouttes matin et soir sur peau propre, avant votre crème.",
+  "points": [
+   "3 formes d'acide hyaluronique, PDRN et céramides",
+   "Hydratation et confort durables",
+   "Texture fluide, ne colle pas"
+  ],
+  "seo_desc": "Un sérum léger à l'acide hyaluronique, au PDRN et aux céramides, qui hydrate en profondeur et apaise les peaux qui tirent, surtout avec la chaleur et la climatisation. Quelques gouttes matin et soir sur peau propre, avant votre crème. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0F64D61Z8",
+    "label": "Default Title",
+    "aed": 41.12,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/c9139f26d87c9433f8feb15e225d7744fb7d82c5/tmp-photos/B0F64D61Z8.jpg"
+   }
+  ]
+ }
+]
