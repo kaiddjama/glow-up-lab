@@ -217,6 +217,7 @@ def token():
 
 BUSY_CODE = "TOO_MANY_PARALLEL_REQUESTS_FOR_THIS_PRODUCT"
 BUSY_TRIES = 8  # about a minute and a half in all
+DOWN_CODE = "INTERNAL_SERVER_ERROR"
 
 
 def gql(query, variables):
@@ -246,6 +247,15 @@ def gql(query, variables):
         if busy and attempt <= BUSY_TRIES:
             print(f"Shopify: product being modified by another writer, try {attempt} of {BUSY_TRIES}", flush=True)
             time.sleep(min(30, 2 * attempt) + random.uniform(0, 3))
+            continue
+        # Since 27 Dec: "Internal error. Looks like something went wrong on our end" (INTERNAL_SERVER_ERROR) is Shopify
+        # failing for a moment, like a 502 but inside a normal answer. For half an hour on 27 Dec it stopped the MedX sync,
+        # the PadelShop.ae sync and one stock reader at their first call (alerts #151 to #153). Same wait as a cut
+        # connection, 6 tries; if Shopify is still down after that, the error is raised and the alert is real.
+        down = any((e.get("extensions") or {}).get("code") == DOWN_CODE for e in res.get("errors") or [])
+        if down and attempt < 6:
+            print(f"Shopify answered with an internal error, try {attempt} of 6", flush=True)
+            time.sleep(10 * attempt + random.uniform(0, 5))
             continue
         if res.get("errors"):
             raise RuntimeError(res["errors"])
