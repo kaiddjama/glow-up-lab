@@ -671,6 +671,19 @@ def test_token_tries_again():
             raise AssertionError("a product busy for good gave no error")
         except RuntimeError as e:
             assert s.BUSY_CODE in str(e) and len(waits) == 2 + s.BUSY_TRIES, waits
+        # Shopify failing for a moment inside a normal answer (alerts #151 to #153, 27 Dec: two syncs and a reader stopped
+        # at their first call): tried again like a cut connection, and a Shopify that stays down still ends in an error.
+        down = {"errors": [{"message": "Internal error. Looks like something went wrong on our end.",
+                            "extensions": {"code": "INTERNAL_SERVER_ERROR"}, "path": ["products"]}]}
+        del waits[:]
+        s.urllib.request.urlopen = opener([down, down, {"data": {"ok": 2}}])
+        assert s.gql("query{x}", {}) == {"ok": 2} and len(waits) == 2 and waits[0] >= 10, waits
+        s.urllib.request.urlopen = opener([down] * 6 + [{"data": {"never": 1}}])
+        try:
+            s.gql("query{x}", {})
+            raise AssertionError("a Shopify that stays down gave no error")
+        except RuntimeError as e:
+            assert s.DOWN_CODE in str(e) and len(waits) == 2 + 5, waits  # 6 tries, then the real alert
     finally:
         s.urllib.request.urlopen, s.time.sleep = real_open, real_sleep
         for k, v in keep.items():
