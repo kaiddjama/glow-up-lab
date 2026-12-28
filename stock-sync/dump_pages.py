@@ -43,10 +43,6 @@ def summary(asin, html):
 
 
 os.makedirs(sys.argv[1], exist_ok=True)
-import browser_fetch  # noqa: E402
-# TEMPORARY (28 Dec): read the pages without the Dubai address (titles, photos, ingredients only, NEVER delivery dates)
-browser_fetch.BrowserReader.set_location = lambda self: self.page.goto(browser_fetch.HOME, wait_until="domcontentloaded")
-browser_fetch.BrowserReader.location_ok = lambda self: True
 a.start_browser()
 for asin in sys.argv[2:]:
     try:
