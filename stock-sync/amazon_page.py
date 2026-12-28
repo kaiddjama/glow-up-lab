@@ -402,9 +402,13 @@ def page_asin(html):
 
 def location_of(html):
     """Delivery location shown by the page ("Deliver to Dubai, Ras Al Khor"), or None when the page does not say."""
-    m = re.search(r'contextualIngressPtLabel_deliveryShortLine"[^>]*>([^<]*)<', html) or \
-        re.search(r'id="glow-ingress-line2"[^>]*>\s*([^<]*)<', html)
-    return clean(m.group(1)) if m and clean(m.group(1)) else None
+    m = re.search(r'contextualIngressPtLabel_deliveryShortLine"[^>]*>([^<]*)<', html)
+    if m and clean(m.group(1)):
+        return clean(m.group(1))
+    # the header: the city sits on the second line ("Dubai, Ras ...") or, since 28 Dec 2026 for a visitor without an
+    # address, on the first one ("Delivering to Dubai" above "Update location")
+    lines = [re.search(r'id="glow-ingress-line%d"[^>]*>\s*([^<]*)<' % n, html) for n in (1, 2)]
+    return " ".join(clean(x.group(1)) for x in lines if x and clean(x.group(1))) or None
 
 
 def variation_of(html):

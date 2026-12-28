@@ -879,6 +879,14 @@ def test_price_uplift():
         s.PRICE_UPLIFT = 1.05
 
 
+def test_header_location():
+    """28 Dec: a visitor without an address reads "Delivering to Dubai" on the first header line, "Update location" below."""
+    head = lambda a, b: f'<span id="glow-ingress-line1">{a}</span><span id="glow-ingress-line2"> {b} </span>'
+    assert "Dubai" in s.amazon_page.location_of(head("Delivering to Dubai", "Update location"))
+    assert "Dubai" not in s.amazon_page.location_of(head("Delivering to Abu Dhabi", "Update location"))
+    assert s.amazon_page.location_of(head("Deliver to", "Dubai, Ras ...")) == "Deliver to Dubai, Ras ..."
+
+
 def test_manual_source():
     assert s.is_manual({"tags": ["homme", "Source-Manuelle"]}) and not s.is_manual({"tags": ["homme"]}) and not s.is_manual({})
 
