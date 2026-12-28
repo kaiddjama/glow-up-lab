@@ -123,15 +123,21 @@ class BrowserReader:
             raise Captcha("captcha on the home page")
         if self.location_ok():
             return
-        p.click(LOCATION_LINK)
-        try:
-            p.wait_for_selector("#GLUXCityWithDistrictCityInput", state="visible", timeout=10000)
-        except Exception:
-            print("DIAG popup:", re.sub(r"\s+", " ", p.evaluate(
-                "() => { const d = document.querySelector('.a-popover-modal, #GLUXSpecifyLocationDiv, .a-popover');"
-                " return d ? d.innerText.slice(0, 300) + ' | ids: ' + [...d.querySelectorAll('[id]')].map(x => x.id).slice(0, 30).join(' ')"
-                " : 'NO POPUP | title ' + document.title + ' | ' + document.body.innerText.slice(0, 200) }")), flush=True)
-            raise
+        p.on("request", lambda r: "address-change" in r.url and print("DIAG request:", r.url[:120], (r.post_data or "")[:400], flush=True))
+        for n in range(8):  # Amazon.ae sometimes serves a pop-up without the city box: try again in a fresh session
+            try:
+                p.click(LOCATION_LINK)
+                p.wait_for_selector("#GLUXCityWithDistrictCityInput", state="visible", timeout=10000)
+                break
+            except Exception:
+                print("DIAG pop-up without the city box, try", n + 1, flush=True)
+                if n == 7:
+                    raise
+                self.ctx.clear_cookies()
+                p.wait_for_timeout(15000)
+                p.goto(HOME, wait_until="domcontentloaded")
+                p.wait_for_timeout(3000)
+                self._clear_gate()
         self._fill_city_and_district()
         p.wait_for_timeout(2500)
         for sel in ("#GLUXConfirmClose", "input#GLUXConfirmClose", "button:has-text('Continue')"):  # success dialog
