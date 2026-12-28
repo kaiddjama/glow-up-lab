@@ -18,7 +18,7 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like
       "Chrome/130.0.0.0 Safari/537.36")
 HOME = "https://www.amazon.ae/?language=en_AE"
 LOCATION_LINK = "#nav-global-location-popover-link"
-LOCATION_TEXT = "#glow-ingress-line2"
+LOCATION_TEXT = "#nav-global-location-popover-link"  # both header lines: since 28 Dec "Delivering to Dubai / Update location"
 BUYBOX_LOCATION = "#contextualIngressPtLabel_deliveryShortLine"  # "Deliver to Dubai, Ras Al Khor" inside the buy box
 CHECK_EVERY = 25
 
