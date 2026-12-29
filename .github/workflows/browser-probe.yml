@@ -44,13 +44,13 @@ permissions:
   contents: read
 jobs:
   probe:
-    if: ${{ inputs.mode != 'create' && inputs.mode != 'publish' && inputs.mode != 'shades' }}
+    if: ${{ inputs.mode != 'create' && inputs.mode != 'publish' }}
     runs-on: ubuntu-latest
     timeout-minutes: 50
     strategy:
       fail-fast: false
       matrix:
-        shard: ${{ (inputs.mode == 'dump' || inputs.mode == 'sellers') && fromJSON('[0]') || (inputs.mode == 'families' || inputs.mode == 'read') && fromJSON('[0,1,2,3,4,5,6,7,8,9]') || fromJSON('[0, 1, 2, 3, 4, 5]') }}
+        shard: ${{ inputs.mode == 'dump' && fromJSON('[0]') || (inputs.mode == 'families' || inputs.mode == 'read') && fromJSON('[0,1,2,3,4,5,6,7,8,9]') || fromJSON('[0, 1, 2, 3, 4, 5]') }}
     env:
       SHOPIFY_STORE: ${{ secrets.SHOPIFY_STORE }}
       SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
@@ -75,7 +75,6 @@ jobs:
           MODE: ${{ inputs.mode }}
         run: |
           if [ "$MODE" = "dump" ]; then python3 -I dump_pages.py out $ASINS
-          elif [ "$MODE" = "sellers" ]; then python3 -I seller_pages.py out $ASINS
           elif [ "$MODE" = "images" ]; then python3 -I images.py ${{ matrix.shard }} 6 out
           elif [ "$MODE" = "read" ]; then python3 -I read_asins.py ${{ matrix.shard }} 10 out
           elif [ "$MODE" = "families" ]; then python3 -I families.py ${{ matrix.shard }} 8 out
@@ -91,7 +90,7 @@ jobs:
   amz:
     # create: adds stock-sync/amz/selection.json as hidden drafts tagged epuise-auto; publish: puts on the Online Store the
     # selection products that the targeted check made ACTIVE.
-    if: ${{ inputs.mode == 'create' || inputs.mode == 'publish' || inputs.mode == 'shades' }}
+    if: ${{ inputs.mode == 'create' || inputs.mode == 'publish' }}
     runs-on: ubuntu-latest
     timeout-minutes: 50
     env:
@@ -106,19 +105,8 @@ jobs:
           python-version: "3.12"
       - run: pip install pillow
       - name: ${{ inputs.mode }} products
-        if: ${{ inputs.mode != 'shades' }}
         working-directory: stock-sync
         env:
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
           ONLY_HANDLES: ${{ inputs.handles }}
         run: python3 -I amz_create.py ${{ inputs.mode == 'publish' && 'publish' || '' }}
-      - name: shade photos
-        # terms = plan file under stock-sync/shades (shade_photos.py); dry_run writes the pictures without touching the shop.
-        if: ${{ inputs.mode == 'shades' }}
-        working-directory: stock-sync
-        env:
-          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
-          ONLY_HANDLES: ${{ inputs.handles }}
-          PLAN: ${{ inputs.terms }}
-          PYTHONUNBUFFERED: "1"
-        run: python3 -I shade_photos.py "shades/$PLAN" out
