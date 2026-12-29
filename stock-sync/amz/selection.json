@@ -1,13 +1,132 @@
 [
  {
-  "handle": "dr-althea-rapid-brume-acide-hypochloreux-100-ml",
-  "title": "Dr.Althea Rapid brume à l'acide hypochloreux, 100 ml",
+  "handle": "dr-althea-amino-acid-mousse-nettoyante-140-ml",
+  "title": "Dr.Althea mousse nettoyante douce aux acides aminés, 140 ml",
   "vendor": "Dr. Althea",
   "product_type": "Skincare coréen",
   "tags_base": [
    "cat:k-beauty",
-   "concern:acne",
-   "acne",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-nettoyants",
+   "sub:kb-nettoyants",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-nettoyants",
+  "sub": "sub:kb-nettoyants",
+  "weight_g": 220,
+  "option": "Title",
+  "intro": "Une mousse légère qui nettoie le visage en douceur, sans tirailler, idéale pour les peaux sensibles. Appliquez-la sur la peau humide matin et soir, massez puis rincez.",
+  "points": [
+   "Aux acides aminés",
+   "Sort déjà en mousse de la pompe"
+  ],
+  "seo_desc": "Une mousse légère qui nettoie le visage en douceur, sans tirailler, idéale pour les peaux sensibles. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07RY6Q6QM",
+    "label": "Default Title",
+    "aed": 45.3,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B07RY6Q6QM.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-essence-serum-85-30-ml",
+  "title": "Dr.Althea essence-sérum 85 %, 30 ml",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:eclat",
+   "eclat",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-serums-ampoules",
+   "sub:kb-serums",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-serums-ampoules",
+  "sub": "sub:kb-serums",
+  "weight_g": 130,
+  "option": "Formule",
+  "intro": "Un sérum léger à 85 % d'extraits de plantes, en trois formules selon le besoin de votre peau. Appliquez quelques gouttes après la lotion, matin et soir.",
+  "points": [
+   "Centella : apaise les peaux sensibles",
+   "Prune de Kakadu : ravive l'éclat du teint",
+   "Noni : hydrate et apaise"
+  ],
+  "seo_desc": "Un sérum léger à 85 % d'extraits de plantes, en trois formules selon le besoin de votre peau. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CSJMPRFL",
+    "label": "Centella (apaisant)",
+    "aed": 31.8,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0CSJMPRFL.jpg"
+   },
+   {
+    "asin": "B0CSJR69PS",
+    "label": "Kakadu (éclat)",
+    "aed": 43.4,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0CSJR69PS.jpg"
+   },
+   {
+    "asin": "B0C3QYGSQ3",
+    "label": "Noni (hydratation)",
+    "aed": 43.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0C3QYGSQ3.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-rapid-firm-creme-sculptante-45-ml",
+  "title": "Dr.Althea Rapid Firm crème raffermissante, 45 ml",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-cremes",
+   "sub:kb-cremes",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-cremes",
+  "sub": "sub:kb-cremes",
+  "weight_g": 180,
+  "option": "Title",
+  "intro": "Une crème riche au collagène et à l'extrait d'œufs de saumon pour les peaux qui manquent de fermeté et d'éclat. Appliquez-la en dernière étape, matin et soir.",
+  "points": [
+   "Hydrate en profondeur",
+   "Aide à lisser l'apparence des ridules"
+  ],
+  "seo_desc": "Une crème riche au collagène et à l'extrait d'œufs de saumon pour les peaux qui manquent de fermeté et d'éclat. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0912FLQPY",
+    "label": "Default Title",
+    "aed": 55.2,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0912FLQPY.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-anastatica-lotion-tonique-250-ml",
+  "title": "Dr.Althea lotion tonique à la rose de Jéricho 85 %, 250 ml",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
    "concern:sensible",
    "sensible",
    "nouveau",
@@ -18,21 +137,586 @@
   ],
   "rayon": "rayon:k-beaute-toners",
   "sub": "sub:kb-lotions",
-  "weight_g": 170,
+  "weight_g": 330,
   "option": "Title",
-  "intro": "Une brume apaisante à l'acide hypochloreux, à l'arbre à thé et au zinc, pour les peaux sujettes aux boutons et aux rougeurs. Vaporisez-la sur le visage propre, les yeux fermés, matin et soir ou dans la journée pour vous rafraîchir.",
+  "intro": "Une lotion légère à 85 % d'extrait de rose de Jéricho et à l'acide hyaluronique, pour hydrater les peaux assoiffées ou sensibles. Appliquez-la après le nettoyage, à la main ou au coton.",
   "points": [
-   "Acide hypochloreux, eau d'arbre à thé et Zinc PCA",
-   "Aide à purifier et à apaiser la peau",
-   "Convient à tous les types de peau"
+   "Grand format 250 ml",
+   "Texture fraîche, non collante"
   ],
-  "seo_desc": "Brume apaisante Dr.Althea à l'acide hypochloreux, 100 ml, pour les peaux sujettes aux boutons et aux rougeurs. Disponible chez Aimé Essentials à Djibouti.",
+  "seo_desc": "Une lotion légère à 85 % d'extrait de rose de Jéricho et à l'acide hyaluronique, pour hydrater les peaux assoiffées ou sensibles. Disponible chez Aimé Essentials à Djibouti.",
   "variants": [
    {
-    "asin": "B0H6H5P4K2",
+    "asin": "B09MHHBN5P",
     "label": "Default Title",
-    "aed": 64.5,
-    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/6504b7de311b75c87357114645fafcd718eb180a/tmp-photos/B0H6H5P4K2.jpg"
+    "aed": 62.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B09MHHBN5P.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-anastatica-disques-toniques-65",
+  "title": "Dr.Althea disques toniques à la rose de Jéricho, 65 disques",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-toners",
+   "sub:kb-lotions",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-toners",
+  "sub": "sub:kb-lotions",
+  "weight_g": 250,
+  "option": "Title",
+  "intro": "Des disques imbibés d'extrait de rose de Jéricho pour lisser et hydrater la peau en un geste. Passez la face texturée sur le visage propre, puis la face douce.",
+  "points": [
+   "65 disques à double face",
+   "Sans parfum ni colorant"
+  ],
+  "seo_desc": "Des disques imbibés d'extrait de rose de Jéricho pour lisser et hydrater la peau en un geste. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0B3HL56LT",
+    "label": "Default Title",
+    "aed": 49.9,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0B3HL56LT.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-pure-baume-demaquillant-50-ml",
+  "title": "Dr.Althea Pure baume démaquillant à la centella, 50 ml",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-nettoyants",
+   "sub:kb-nettoyants",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-nettoyants",
+  "sub": "sub:kb-nettoyants",
+  "weight_g": 150,
+  "option": "Title",
+  "intro": "Un baume qui fait fondre le maquillage et la crème solaire sans graisser la peau, à la centella pour l'apaiser. Tournez la base, massez le baume sur peau sèche, ajoutez un peu d'eau puis rincez.",
+  "points": [
+   "Format à tourner, sans spatule",
+   "Convient à tous les types de peau"
+  ],
+  "seo_desc": "Un baume qui fait fondre le maquillage et la crème solaire sans graisser la peau, à la centella pour l'apaiser. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CTK1TYNG",
+    "label": "Default Title",
+    "aed": 49.85,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0CTK1TYNG.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-pore-refresh-baume-demaquillant-50-ml",
+  "title": "Dr.Althea Pore Refresh baume démaquillant pores, 50 ml",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "pores",
+   "concern:acne",
+   "acne",
+   "nouveau",
+   "rayon:k-beaute-nettoyants",
+   "sub:kb-nettoyants",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-nettoyants",
+  "sub": "sub:kb-nettoyants",
+  "weight_g": 150,
+  "option": "Title",
+  "intro": "Un baume démaquillant au thé vert pour les peaux mixtes à grasses aux pores visibles. Tournez la base, massez sur peau sèche, ajoutez un peu d'eau puis rincez.",
+  "points": [
+   "Retire maquillage, crème solaire et excès de sébum",
+   "Format à tourner, sans spatule"
+  ],
+  "seo_desc": "Un baume démaquillant au thé vert pour les peaux mixtes à grasses aux pores visibles. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DXPFMBYX",
+    "label": "Default Title",
+    "aed": 39.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0DXPFMBYX.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-cushion-veil-masques-apaisants-4",
+  "title": "Dr.Althea Cushion Veil masques tissu apaisants, boîte de 4",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-masques",
+   "sub:kb-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-masques",
+  "sub": "sub:kb-masques",
+  "weight_g": 150,
+  "option": "Title",
+  "intro": "Des masques tissu à la centella pour calmer les rougeurs et rafraîchir la peau, par exemple après le soleil. Laissez poser 10 à 15 minutes sur le visage propre.",
+  "points": [
+   "4 masques par boîte",
+   "Pour peaux sensibles"
+  ],
+  "seo_desc": "Des masques tissu à la centella pour calmer les rougeurs et rafraîchir la peau, par exemple après le soleil. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0F1S2BCLR",
+    "label": "Default Title",
+    "aed": 18.95,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0F1S2BCLR.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-aqua-blue-masques-hydratants-4",
+  "title": "Dr.Althea Aqua Blue masques tissu hydratants, boîte de 4",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-masques",
+   "sub:kb-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-masques",
+  "sub": "sub:kb-masques",
+  "weight_g": 150,
+  "option": "Title",
+  "intro": "Des masques tissu pour les peaux déshydratées et les visages gonflés ou fatigués. Laissez poser 10 à 20 minutes sur le visage propre.",
+  "points": [
+   "4 masques par boîte",
+   "Effet frais"
+  ],
+  "seo_desc": "Des masques tissu pour les peaux déshydratées et les visages gonflés ou fatigués. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0F1SGQF9F",
+    "label": "Default Title",
+    "aed": 31.5,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0F1SGQF9F.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-345-relief-masques-creme-4",
+  "title": "Dr.Althea 345 Relief masques crème apaisants, boîte de 4",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:sensible",
+   "sensible",
+   "concern:hydratation",
+   "hydratation",
+   "concern:acne",
+   "acne",
+   "nouveau",
+   "rayon:k-beaute-masques",
+   "sub:kb-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-masques",
+  "sub": "sub:kb-masques",
+  "weight_g": 150,
+  "option": "Title",
+  "intro": "Des masques tissu inspirés de la crème 345, pour apaiser et hydrater les peaux fragilisées ou sujettes aux boutons. Laissez poser 10 à 15 minutes sur le visage propre.",
+  "points": [
+   "4 masques par boîte",
+   "À la niacinamide et à l'arbre à thé"
+  ],
+  "seo_desc": "Des masques tissu inspirés de la crème 345, pour apaiser et hydrater les peaux fragilisées ou sujettes aux boutons. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FXG9L86Q",
+    "label": "Default Title",
+    "aed": 37.59,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0FXG9L86Q.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-aqua-marine-deep-serum-30-ml",
+  "title": "Dr.Althea Aqua Marine Deep sérum hydratant, 30 ml",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-serums-ampoules",
+   "sub:kb-serums",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-serums-ampoules",
+  "sub": "sub:kb-serums",
+  "weight_g": 130,
+  "option": "Title",
+  "intro": "Un sérum aqueux à l'eau de bambou et à l'acide hyaluronique pour désaltérer la peau sans la graisser. Appliquez 2 à 3 gouttes avant la crème, matin et soir.",
+  "points": [
+   "Pénètre vite, se porte sous le maquillage",
+   "Convient aussi aux peaux grasses"
+  ],
+  "seo_desc": "Un sérum aqueux à l'eau de bambou et à l'acide hyaluronique pour désaltérer la peau sans la graisser. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FMXQBQLX",
+    "label": "Default Title",
+    "aed": 35.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0FMXQBQLX.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-green-tea-fresh-creme-solaire-45-ml",
+  "title": "Dr.Althea Green Tea crème solaire fraîche SPF50+, 45 ml",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:solaire",
+   "solaire",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-solaires",
+   "sub:kb-solaires",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-solaires",
+  "sub": "sub:kb-solaires",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Une crème solaire légère SPF50+ PA++++ au thé vert et à la centella, pour les peaux sensibles, mixtes ou grasses. Appliquez-en généreusement le matin et renouvelez toutes les 2 à 3 heures dehors.",
+  "points": [
+   "SPF50+ PA++++",
+   "Fini frais"
+  ],
+  "seo_desc": "Une crème solaire légère SPF50+ PA++++ au thé vert et à la centella, pour les peaux sensibles, mixtes ou grasses. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0F8QTRPNW",
+    "label": "Default Title",
+    "aed": 71.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0F8QTRPNW.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-aqua-glowing-creme-solaire-45-ml",
+  "title": "Dr.Althea Aqua Glowing crème solaire hydratante SPF50+, 45 ml",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:solaire",
+   "solaire",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-solaires",
+   "sub:kb-solaires",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-solaires",
+  "sub": "sub:kb-solaires",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Une crème solaire hydratante SPF50+ PA++++ au fini lumineux, pour les peaux sèches ou sensibles. Appliquez-en généreusement le matin et renouvelez toutes les 2 à 3 heures dehors.",
+  "points": [
+   "SPF50+ PA++++",
+   "Fini éclatant, bonne base de maquillage"
+  ],
+  "seo_desc": "Une crème solaire hydratante SPF50+ PA++++ au fini lumineux, pour les peaux sèches ou sensibles. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0F8QTVMFZ",
+    "label": "Default Title",
+    "aed": 77.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0F8QTVMFZ.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-pdrn-reju-5000-creme-20-g",
+  "title": "Dr.Althea PDRN Reju 5000 crème apaisante, 20 g",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:sensible",
+   "sensible",
+   "concern:hydratation",
+   "hydratation",
+   "best-seller",
+   "nouveau",
+   "rayon:k-beaute-cremes",
+   "sub:kb-cremes",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-cremes",
+  "sub": "sub:kb-cremes",
+  "weight_g": 60,
+  "option": "Title",
+  "intro": "Une crème concentrée au PDRN végan et au panthénol pour les peaux irritées ou à la texture irrégulière. Appliquez-en une fine couche matin et soir.",
+  "points": [
+   "PDRN d'origine non animale",
+   "Aide à lisser et à raffermir la peau"
+  ],
+  "seo_desc": "Une crème concentrée au PDRN végan et au panthénol pour les peaux irritées ou à la texture irrégulière. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0G26XC6KT",
+    "label": "Default Title",
+    "aed": 49.9,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0G26XC6KT.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-retinol-roller-contour-des-yeux-25-ml",
+  "title": "Dr.Althea roller contour des yeux au rétinol, 25 ml",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:eclat",
+   "eclat",
+   "nouveau",
+   "rayon:k-beaute-yeux-patchs",
+   "sub:kb-cibles",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-yeux-patchs",
+  "sub": "sub:kb-cibles",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Un soin contour des yeux au rétinol et au bakuchiol, avec un embout métal frais pour lisser le regard. Appliquez une petite noisette le soir, en commençant une à deux fois par semaine.",
+  "points": [
+   "Aide à raffermir le contour des yeux",
+   "Déconseillé pendant la grossesse et l'allaitement ; protection solaire le jour"
+  ],
+  "seo_desc": "Un soin contour des yeux au rétinol et au bakuchiol, avec un embout métal frais pour lisser le regard. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0G64C6NM4",
+    "label": "Default Title",
+    "aed": 49.8,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0G64C6NM4.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-abc-glow-serum-mousse-100-ml",
+  "title": "Dr.Althea ABC Glow sérum mousse éclat, 100 ml",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:eclat",
+   "eclat",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-serums-ampoules",
+   "sub:kb-serums",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-serums-ampoules",
+  "sub": "sub:kb-serums",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Un sérum qui sort en fine mousse pour hydrater et donner de l'éclat au teint. Agitez, appliquez 1 à 2 pressions après le nettoyage et laissez pénétrer.",
+  "points": [
+   "Au collagène végan et au bakuchiol",
+   "Prépare bien la peau au maquillage"
+  ],
+  "seo_desc": "Un sérum qui sort en fine mousse pour hydrater et donner de l'éclat au teint. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GJCJVNYP",
+    "label": "Default Title",
+    "aed": 49.15,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0GJCJVNYP.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-melaclear-creme-anti-taches-20-g",
+  "title": "Dr.Althea Melaclear crème anti-taches, 20 g",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:taches",
+   "taches",
+   "concern:eclat",
+   "eclat",
+   "best-seller",
+   "nouveau",
+   "rayon:k-beaute-cremes",
+   "sub:kb-cremes",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-cremes",
+  "sub": "sub:kb-cremes",
+  "weight_g": 60,
+  "option": "Title",
+  "intro": "Une crème à l'acide tranexamique et à la niacinamide pour les taches brunes et le teint irrégulier. Appliquez-la matin et soir sur les zones à traiter, avec une protection solaire le jour.",
+  "points": [
+   "Acide tranexamique, niacinamide et réglisse",
+   "Protection solaire indispensable en journée"
+  ],
+  "seo_desc": "Une crème à l'acide tranexamique et à la niacinamide pour les taches brunes et le teint irrégulier. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GP648128",
+    "label": "Default Title",
+    "aed": 49.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0GP648128.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-lash-boost-serum-cils-9-ml",
+  "title": "Dr.Althea Lash Boost sérum fortifiant pour les cils, 9 ml",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-yeux-patchs",
+   "sub:kb-cibles",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-yeux-patchs",
+  "sub": "sub:kb-cibles",
+  "weight_g": 40,
+  "option": "Title",
+  "intro": "Un sérum à la biotine et aux peptides pour des cils plus souples et moins cassants. Brossez les cils propres de la racine aux pointes, le soir, sans toucher l'œil.",
+  "points": [
+   "Biotine, panthénol et peptides",
+   "Sans prostaglandines"
+  ],
+  "seo_desc": "Un sérum à la biotine et aux peptides pour des cils plus souples et moins cassants. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GP6MHRGT",
+    "label": "Default Title",
+    "aed": 100.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0GP6MHRGT.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-345-relief-gel-nettoyant-100-ml",
+  "title": "Dr.Althea 345 Relief gel nettoyant apaisant, 100 ml",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:acne",
+   "acne",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-nettoyants",
+   "sub:kb-nettoyants",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-nettoyants",
+  "sub": "sub:kb-nettoyants",
+  "weight_g": 140,
+  "option": "Title",
+  "intro": "Un gel moussant qui nettoie et exfolie en douceur les peaux sujettes aux boutons, sans les dessécher. Faites mousser sur le visage humide, massez puis rincez, matin et soir.",
+  "points": [
+   "pH doux",
+   "Non comédogène"
+  ],
+  "seo_desc": "Un gel moussant qui nettoie et exfolie en douceur les peaux sujettes aux boutons, sans les dessécher. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0HBV83ZHL",
+    "label": "Default Title",
+    "aed": 73.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0HBV83ZHL.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-althea-charbon-masque-argile-capsules-100-ml",
+  "title": "Dr.Althea masque à l'argile et aux capsules de charbon, 100 ml",
+  "vendor": "Dr. Althea",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "pores",
+   "concern:acne",
+   "acne",
+   "nouveau",
+   "rayon:k-beaute-masques",
+   "sub:kb-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-masques",
+  "sub": "sub:kb-masques",
+  "weight_g": 140,
+  "option": "Title",
+  "intro": "Un masque à l'argile avec des capsules de charbon pour purifier les pores et l'excès de sébum. Appliquez sur peau sèche, massez, laissez poser 10 à 20 minutes puis rincez.",
+  "points": [
+   "Kaolin, bentonite et charbon",
+   "Une à deux fois par semaine"
+  ],
+  "seo_desc": "Un masque à l'argile avec des capsules de charbon pour purifier les pores et l'excès de sébum. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0HPJM2L26",
+    "label": "Default Title",
+    "aed": 94.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/aa4e60122f610e6ab7da34652a4a5505fb9169a4/tmp-photos/B0HPJM2L26.jpg"
    }
   ]
  }
