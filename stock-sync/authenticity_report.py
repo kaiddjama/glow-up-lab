@@ -26,6 +26,9 @@ FAKE = re.compile(r"fake|counterfeit|not original|not authentic|not genuine|knoc
                   r"used before|already used|watered|diluted|discontinued version|old version|not real|replica|"
                   r"مقلد|مزيف|غير اصلي|غير أصلي|تقليد|مغشوش", re.I)
 
+# Sellers that are the brand's own store, checked on the brand's official site: never hidden on buyer feedback alone.
+BRAND_SELLERS = {"A2H6Y1SVE56G9E": "VT Cosmetics UAE, linked as the official UAE store on globalvt-cosmetics.com (29 Dec 2026)"}
+
 
 def text_of(h):
     t = re.sub(r"(?s)<(script|style)\b.*?</\1>", " ", h)
@@ -80,6 +83,8 @@ def seller_facts(h):
 def verdict(pf, sf):
     if not pf["seller"]:
         return "OK", ["sold by Amazon.ae"]
+    if pf["seller"][0] in BRAND_SELLERS:
+        return "OK", [BRAND_SELLERS[pf["seller"][0]]]
     why = []
     n_fake = len(sf["fake"]) if sf else 0
     pct = sf["pct"] if sf else None
