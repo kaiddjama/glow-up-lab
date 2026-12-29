@@ -43,7 +43,8 @@ STAGED_M = """mutation($i:[StagedUploadInput!]!){ stagedUploadsCreate(input:$i){
 
 def html(p):
     items = "".join(f"<li>{x}</li>" for x in p["points"])
-    return f"<p>{p['intro']}</p><ul>{items}</ul>"
+    note = f"<p>{p['note']}</p>" if p.get("note") else ""
+    return f"<p>{p['intro']}</p><ul>{items}</ul>{note}"
 
 
 def white_square(raw, crop=None, wipe=None):
