@@ -1255,7 +1255,7 @@
  },
  {
   "handle": "aveeno-baby-creme-hydratante-quotidienne-350-ml",
-  "title": "Aveeno Baby crème hydratante quotidienne à l'avoine, 350 ml",
+  "title": "Aveeno Baby crème hydratante quotidienne à l'avoine, 354 ml",
   "vendor": "Aveeno",
   "product_type": "Bébé",
   "tags_base": [
@@ -1528,7 +1528,7 @@
     "asin": "B00P022ZGU",
     "label": "200 ml",
     "aed": 41.15,
-    "img": "https://m.media-amazon.com/images/I/71v8A+L2M2L._AC_SL1500_.jpg",
+    "img": "https://m.media-amazon.com/images/I/61ex4ON4phL._AC_SL1500_.jpg",
     "weight_g": 260
    }
   ],
@@ -1794,7 +1794,8 @@
   "intro": "Des cuillères en silicone pour apprendre à manger seul, avec une garde qui empêche d'aller trop loin dans la bouche. Dès 6 mois.",
   "points": [
    "Dès 6 mois",
-   "Silicone souple"
+   "Silicone souple",
+   "Couleur selon arrivage"
   ],
   "seo_desc": "Des cuillères en silicone pour apprendre à manger seul, avec une garde qui empêche d'aller trop loin dans la b. Disponible chez Aimé Essentials à Djibouti.",
   "variants": [
@@ -1802,7 +1803,7 @@
     "asin": "B07PJS29V7",
     "label": "Default Title",
     "aed": 31.2,
-    "img": "https://m.media-amazon.com/images/I/71XzghcC+oL._AC_SL1500_.jpg"
+    "img": "https://m.media-amazon.com/images/I/7111gt5p8mL._AC_SL1500_.jpg"
    }
   ]
  },
@@ -1896,7 +1897,8 @@
   "intro": "Des volets en silicone laissent passer la petite main sans renverser les biscuits. Elle tient dans la plupart des porte-gobelets. Dès 12 mois.",
   "points": [
    "Sans BPA",
-   "Couvercle vissé"
+   "Couvercle vissé",
+   "Couleur selon arrivage (bleu, vert, orange ou rose)"
   ],
   "seo_desc": "Des volets en silicone laissent passer la petite main sans renverser les biscuits. Disponible chez Aimé Essentials à Djibouti.",
   "variants": [
@@ -1904,7 +1906,7 @@
     "asin": "B01NBNYYOH",
     "label": "Default Title",
     "aed": 22.34,
-    "img": "https://m.media-amazon.com/images/I/41p+cLM08aL._AC_SL1000_.jpg"
+    "img": "https://m.media-amazon.com/images/I/41aBm7KsJUL._AC_SL1000_.jpg"
    }
   ]
  },
@@ -1930,7 +1932,8 @@
   "intro": "On glisse des morceaux de fruits dans le filet : bébé en goûte le jus et la pulpe sans risque d'avaler de gros morceaux. Dès 6 mois.",
   "points": [
    "Dès 6 mois",
-   "Sans BPA"
+   "Sans BPA",
+   "Couleur selon arrivage"
   ],
   "seo_desc": "On glisse des morceaux de fruits dans le filet : bébé en goûte le jus et la pulpe sans risque d'avaler de gros. Disponible chez Aimé Essentials à Djibouti.",
   "variants": [
@@ -1961,9 +1964,9 @@
   "sub": "sub:bb-repas",
   "weight_g": 130,
   "option": "Title",
-  "intro": "Des cuillères au manche épais et à la base large, faciles à tenir pour manger seul. Dès 4 mois.",
+  "intro": "Des cuillères au manche épais et à la base large, faciles à tenir pour manger seul. Dès 6 mois.",
   "points": [
-   "Dès 4 mois",
+   "Dès 6 mois",
    "Traitement antibactérien"
   ],
   "seo_desc": "Des cuillères au manche épais et à la base large, faciles à tenir pour manger seul. Disponible chez Aimé Essentials à Djibouti.",
@@ -2427,7 +2430,7 @@
     "asin": "B0CV7SCH8N",
     "label": "Default Title",
     "aed": 27.0,
-    "img": "https://m.media-amazon.com/images/I/51bZRdYM+GL._AC_SL1280_.jpg"
+    "img": "https://m.media-amazon.com/images/I/61c9bcHQk3L._AC_SL1280_.jpg"
    }
   ]
  },
@@ -2915,40 +2918,6 @@
     "label": "Taille M (20 mm)",
     "aed": 64.0,
     "img": "https://m.media-amazon.com/images/I/61bkiO2Q3kL._AC_SL1478_.jpg"
-   }
-  ]
- },
- {
-  "handle": "mam-bouts-de-sein-taille-m-2",
-  "title": "MAM bouts de sein en silicone taille M, lot de 2",
-  "vendor": "MAM",
-  "product_type": "Bébé",
-  "tags_base": [
-   "cat:bebe",
-   "concern:bebe",
-   "bebe",
-   "nouveau",
-   "stock:sur-commande",
-   "sur-commande",
-   "sub:bb-maman",
-   "rayon:bebe-allaitement"
-  ],
-  "rayon": "rayon:bebe-allaitement",
-  "sub": "sub:bb-maman",
-  "weight_g": 80,
-  "option": "Title",
-  "intro": "Des bouts de sein en silicone doux pour soulager et faciliter la mise au sein.",
-  "points": [
-   "Taille M",
-   "Silicone"
-  ],
-  "seo_desc": "Des bouts de sein en silicone doux pour soulager et faciliter la mise au sein. Disponible chez Aimé Essentials à Djibouti.",
-  "variants": [
-   {
-    "asin": "B0H3BDKGNM",
-    "label": "Default Title",
-    "aed": 59.0,
-    "img": "https://m.media-amazon.com/images/I/61J9U+C8MzL._AC_SL1500_.jpg"
    }
   ]
  },
