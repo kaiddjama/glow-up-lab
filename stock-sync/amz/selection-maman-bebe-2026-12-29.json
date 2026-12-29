@@ -1,0 +1,3374 @@
+[
+ {
+  "handle": "mustela-gel-lavant-2-en-1-bebe-200-ml",
+  "title": "Mustela gel lavant 2 en 1 bébé, cheveux et corps, 200 ml",
+  "vendor": "Mustela",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 260,
+  "option": "Title",
+  "intro": "Un seul flacon pour laver les cheveux et le corps de bébé à l'avocat. La formule ne pique pas les yeux et laisse la peau douce et délicatement parfumée.",
+  "points": [
+   "Cheveux et corps",
+   "Ne pique pas les yeux",
+   "À rincer"
+  ],
+  "seo_desc": "Un seul flacon pour laver les cheveux et le corps de bébé à l'avocat. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B01M7VFI47",
+    "label": "Default Title",
+    "aed": 31.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/01b256b8ef9fd050598847c53dcb2c53c111fffe/tmp-photos/mb/B01M7VFI47.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "mustela-shampooing-doux-bebe-200-ml",
+  "title": "Mustela shampooing doux bébé à l'avocat, 200 ml",
+  "vendor": "Mustela",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 260,
+  "option": "Title",
+  "intro": "Un shampooing doux pour les cheveux fins de bébé et des enfants. Il lave sans piquer les yeux et aide à éviter les nœuds.",
+  "points": [
+   "Ne pique pas les yeux",
+   "Démêlage facile"
+  ],
+  "seo_desc": "Un shampooing doux pour les cheveux fins de bébé et des enfants. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B01N2IOQS2",
+    "label": "Default Title",
+    "aed": 31.39,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/01b256b8ef9fd050598847c53dcb2c53c111fffe/tmp-photos/mb/B01N2IOQS2.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "mustela-stelatopia-shampooing-mousse-150-ml",
+  "title": "Mustela Stelatopia shampooing mousse peaux à eczéma, 150 ml",
+  "vendor": "Mustela",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 220,
+  "option": "Title",
+  "intro": "Une mousse sans parfum pour le cuir chevelu des bébés à la peau très sèche ou sujette à l'eczéma. Elle nettoie en douceur, puis se rince.",
+  "points": [
+   "Sans parfum",
+   "Texture mousse"
+  ],
+  "seo_desc": "Une mousse sans parfum pour le cuir chevelu des bébés à la peau très sèche ou sujette à l'eczéma. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B076BVMM2P",
+    "label": "Default Title",
+    "aed": 75.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/01b256b8ef9fd050598847c53dcb2c53c111fffe/tmp-photos/mb/B076BVMM2P.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sebamed-baby-bain-moussant-200-ml",
+  "title": "Sebamed Baby bain moussant, 200 ml",
+  "vendor": "Sebamed",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 260,
+  "option": "Title",
+  "intro": "Un bain moussant doux pour la peau délicate de bébé, aux extraits de plantes. Versez un peu de produit dans l'eau du bain.",
+  "points": [
+   "pH 5,5",
+   "Mousse légère"
+  ],
+  "seo_desc": "Un bain moussant doux pour la peau délicate de bébé, aux extraits de plantes. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07D54LQHW",
+    "label": "Default Title",
+    "aed": 19.7,
+    "img": "https://m.media-amazon.com/images/I/61PWZtalsaL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sebamed-baby-gel-lavant-calendula-200-ml",
+  "title": "Sebamed Baby gel lavant au calendula, 200 ml",
+  "vendor": "Sebamed",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 260,
+  "option": "Title",
+  "intro": "Un nettoyant très doux au calendula pour la peau sensible de bébé. Il lave sans agresser, même les peaux qui s'irritent facilement.",
+  "points": [
+   "pH 5,5",
+   "Testé dermatologiquement"
+  ],
+  "seo_desc": "Un nettoyant très doux au calendula pour la peau sensible de bébé. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07T22M3GG",
+    "label": "Default Title",
+    "aed": 22.9,
+    "img": "https://m.media-amazon.com/images/I/71on6Q-9+HL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sebamed-baby-shampooing-demelant-500-ml",
+  "title": "Sebamed Baby shampooing démêlant, 500 ml",
+  "vendor": "Sebamed",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 600,
+  "option": "Title",
+  "intro": "Un shampooing doux qui facilite le démêlage des cheveux fins, mouillés comme secs. Pratique en grand format pour toute la famille.",
+  "points": [
+   "pH 5,5",
+   "Grand format"
+  ],
+  "seo_desc": "Un shampooing doux qui facilite le démêlage des cheveux fins, mouillés comme secs. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0BXL3RYTX",
+    "label": "Default Title",
+    "aed": 40.75,
+    "img": "https://m.media-amazon.com/images/I/51Ej6cb3OSL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sebamed-shampooing-enfant-250-ml",
+  "title": "Sebamed shampooing enfant à la camomille, 250 ml",
+  "vendor": "Sebamed",
+  "product_type": "Enfant",
+  "tags_base": [
+   "cat:enfant",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:en-cheveux",
+   "rayon:enfant-cheveux"
+  ],
+  "rayon": "rayon:enfant-cheveux",
+  "sub": "sub:en-cheveux",
+  "weight_g": 320,
+  "option": "Title",
+  "intro": "Un shampooing doux pour les cheveux fins et le cuir chevelu sensible des bébés et des enfants. L'extrait de camomille apaise et limite le dessèchement.",
+  "points": [
+   "pH 5,5",
+   "À la camomille"
+  ],
+  "seo_desc": "Un shampooing doux pour les cheveux fins et le cuir chevelu sensible des bébés et des enfants. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B00PEPJQPG",
+    "label": "Default Title",
+    "aed": 19.45,
+    "img": "https://m.media-amazon.com/images/I/51T24m6myqL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "johnsons-baby-bain-lavant-doux",
+  "title": "Johnson's Baby gel lavant doux pour le bain",
+  "vendor": "Johnson's",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 260,
+  "option": "Contenance",
+  "intro": "Le bain lavant classique de Johnson's, qui nettoie la peau délicate sans la dessécher. Sa formule « sans larmes » ne pique pas les yeux.",
+  "points": [
+   "Sans larmes",
+   "Sans parabènes ni sulfates",
+   "Hypoallergénique"
+  ],
+  "seo_desc": "Le bain lavant classique de Johnson's, qui nettoie la peau délicate sans la dessécher. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07T2CBD97",
+    "label": "200 ml",
+    "aed": 12.0,
+    "img": "https://m.media-amazon.com/images/I/71c5XpPXhHL._AC_SL1500_.jpg",
+    "weight_g": 260
+   },
+   {
+    "asin": "B07T1BTP3Z",
+    "label": "500 ml",
+    "aed": 21.0,
+    "img": "https://m.media-amazon.com/images/I/51MbEAd0lHL._AC_SL1500_.jpg",
+    "weight_g": 600
+   }
+  ]
+ },
+ {
+  "handle": "johnsons-baby-bain-sleep-time-lavande",
+  "title": "Johnson's Baby bain Sleep Time à la lavande",
+  "vendor": "Johnson's",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 360,
+  "option": "Contenance",
+  "intro": "Un gel de bain au parfum apaisant de lavande, pensé pour le rituel du soir. Il lave en douceur et ne pique pas les yeux.",
+  "points": [
+   "Sans larmes",
+   "Parfum lavande",
+   "Pour la routine du coucher"
+  ],
+  "seo_desc": "Un gel de bain au parfum apaisant de lavande, pensé pour le rituel du soir. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07T4JJZYN",
+    "label": "300 ml",
+    "aed": 23.38,
+    "img": "https://m.media-amazon.com/images/I/61vKpfwJxTL._AC_SL1500_.jpg",
+    "weight_g": 360
+   },
+   {
+    "asin": "B07T5MKQQP",
+    "label": "500 ml",
+    "aed": 30.2,
+    "img": "https://m.media-amazon.com/images/I/61vjEYRjisL._AC_SL1500_.jpg",
+    "weight_g": 600
+   }
+  ]
+ },
+ {
+  "handle": "johnsons-baby-gel-tete-aux-pieds-500-ml",
+  "title": "Johnson's Baby gel lavant tête aux pieds, 500 ml",
+  "vendor": "Johnson's",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 600,
+  "option": "Title",
+  "intro": "Un seul produit pour laver le corps et le cuir chevelu, dès la naissance. Sa formule douce et sans larmes convient au premier bain.",
+  "points": [
+   "Dès la naissance",
+   "Sans larmes",
+   "88 % d'ingrédients d'origine naturelle"
+  ],
+  "seo_desc": "Un seul produit pour laver le corps et le cuir chevelu, dès la naissance. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09846PD5N",
+    "label": "Default Title",
+    "aed": 24.3,
+    "img": "https://m.media-amazon.com/images/I/4196oWvPIIL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "johnsons-baby-shampooing-doux",
+  "title": "Johnson's Baby shampooing doux sans larmes",
+  "vendor": "Johnson's",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 600,
+  "option": "Contenance",
+  "intro": "Un shampooing doux qui laisse les cheveux fins brillants et faciles à coiffer. Sa formule ne pique pas les yeux et convient à toute la famille.",
+  "points": [
+   "Sans larmes",
+   "Sans parabènes ni sulfates"
+  ],
+  "seo_desc": "Un shampooing doux qui laisse les cheveux fins brillants et faciles à coiffer. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07T3FBQ17",
+    "label": "500 ml",
+    "aed": 22.25,
+    "img": "https://m.media-amazon.com/images/I/61yEZIFkTWL._AC_SL1500_.jpg",
+    "weight_g": 600
+   },
+   {
+    "asin": "B07T2CBKDG",
+    "label": "750 ml",
+    "aed": 23.8,
+    "img": "https://m.media-amazon.com/images/I/61y8-Fpl67L._AC_SL1500_.jpg",
+    "weight_g": 880
+   }
+  ]
+ },
+ {
+  "handle": "johnsons-kids-shampooing-apres-shampooing-2-en-1",
+  "title": "Johnson's Kids shampooing et après-shampooing 2 en 1",
+  "vendor": "Johnson's",
+  "product_type": "Enfant",
+  "tags_base": [
+   "cat:enfant",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:en-cheveux",
+   "rayon:enfant-cheveux"
+  ],
+  "rayon": "rayon:enfant-cheveux",
+  "sub": "sub:en-cheveux",
+  "weight_g": 260,
+  "option": "Contenance",
+  "intro": "Il lave et démêle en un seul geste pour des cheveux doux et faciles à peigner. La formule ne pique pas les yeux.",
+  "points": [
+   "2 en 1",
+   "Sans larmes"
+  ],
+  "seo_desc": "Il lave et démêle en un seul geste pour des cheveux doux et faciles à peigner. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07T4JJ7G6",
+    "label": "200 ml",
+    "aed": 16.45,
+    "img": "https://m.media-amazon.com/images/I/71dAhNs75iL._AC_SL1500_.jpg",
+    "weight_g": 260
+   },
+   {
+    "asin": "B07T5MS8TK",
+    "label": "500 ml",
+    "aed": 32.45,
+    "img": "https://m.media-amazon.com/images/I/61BArZWWWsL._AC_SL1500_.jpg",
+    "weight_g": 600
+   }
+  ]
+ },
+ {
+  "handle": "johnsons-kids-shampooing-demelant-500-ml",
+  "title": "Johnson's Kids shampooing démêlant No More Tangles, 500 ml",
+  "vendor": "Johnson's",
+  "product_type": "Enfant",
+  "tags_base": [
+   "cat:enfant",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:en-cheveux",
+   "rayon:enfant-cheveux"
+  ],
+  "rayon": "rayon:enfant-cheveux",
+  "sub": "sub:en-cheveux",
+  "weight_g": 600,
+  "option": "Title",
+  "intro": "Un shampooing qui aide à défaire les nœuds, même sur les cheveux longs ou bouclés. Il est doux pour les yeux des enfants.",
+  "points": [
+   "Cheveux longs ou bouclés",
+   "Sans larmes"
+  ],
+  "seo_desc": "Un shampooing qui aide à défaire les nœuds, même sur les cheveux longs ou bouclés. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07T2CBQ8N",
+    "label": "Default Title",
+    "aed": 37.25,
+    "img": "https://m.media-amazon.com/images/I/71kkgNyhJsL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "johnsons-kids-shampooing-brillance-argan",
+  "title": "Johnson's Kids shampooing Shiny Drops à l'huile d'argan",
+  "vendor": "Johnson's",
+  "product_type": "Enfant",
+  "tags_base": [
+   "cat:enfant",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:en-cheveux",
+   "rayon:enfant-cheveux"
+  ],
+  "rayon": "rayon:enfant-cheveux",
+  "sub": "sub:en-cheveux",
+  "weight_g": 600,
+  "option": "Contenance",
+  "intro": "Un shampooing à l'huile d'argan qui apporte brillance et douceur aux cheveux des enfants.",
+  "points": [
+   "Huile d'argan",
+   "Sans larmes"
+  ],
+  "seo_desc": "Un shampooing à l'huile d'argan qui apporte brillance et douceur aux cheveux des enfants. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07T3FDN3Q",
+    "label": "500 ml",
+    "aed": 37.25,
+    "img": "https://m.media-amazon.com/images/I/71b-QeAVs2L._AC_SL1500_.jpg",
+    "weight_g": 600
+   },
+   {
+    "asin": "B07T4JJZY6",
+    "label": "750 ml",
+    "aed": 50.29,
+    "img": "https://m.media-amazon.com/images/I/61Q0w8eK7JL._AC_SL1500_.jpg",
+    "weight_g": 880
+   }
+  ],
+  "extend": "johnsons-kids-shampooing-shiny-drops-argan-300-ml",
+  "first_label": "300 ml"
+ },
+ {
+  "handle": "johnsons-kids-spray-demelant-argan-200-ml",
+  "title": "Johnson's Kids spray démêlant à l'huile d'argan, 200 ml",
+  "vendor": "Johnson's",
+  "product_type": "Enfant",
+  "tags_base": [
+   "cat:enfant",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:en-cheveux",
+   "rayon:enfant-cheveux"
+  ],
+  "rayon": "rayon:enfant-cheveux",
+  "sub": "sub:en-cheveux",
+  "weight_g": 260,
+  "option": "Title",
+  "intro": "Un spray sans rinçage qui facilite le coiffage et apporte de la brillance. Vaporisez sur cheveux humides puis peignez.",
+  "points": [
+   "Sans rinçage",
+   "Huile d'argan"
+  ],
+  "seo_desc": "Un spray sans rinçage qui facilite le coiffage et apporte de la brillance. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07T5MS8SB",
+    "label": "Default Title",
+    "aed": 22.6,
+    "img": "https://m.media-amazon.com/images/I/61VtWno2EUL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "weleda-calendula-shampooing-gel-lavant-bebe-200-ml",
+  "title": "Weleda Bébé gel lavant cheveux et corps au calendula, 200 ml",
+  "vendor": "Weleda",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 260,
+  "option": "Title",
+  "intro": "Un nettoyant sans savon au calendula et à l'huile d'amande douce. Il lave les cheveux et le corps en laissant la peau souple.",
+  "points": [
+   "Calendula et amande douce",
+   "Cheveux et corps"
+  ],
+  "seo_desc": "Un nettoyant sans savon au calendula et à l'huile d'amande douce. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0144LWN8W",
+    "label": "Default Title",
+    "aed": 50.0,
+    "img": "https://m.media-amazon.com/images/I/71BbT6DGZRL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "weleda-calendula-savon-100-g",
+  "title": "Weleda savon au calendula, 100 g",
+  "vendor": "Weleda",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 130,
+  "option": "Title",
+  "intro": "Un pain de savon végétal au calendula et à la camomille, sans parfum ni colorant de synthèse. Pour la toilette des peaux sensibles de bébé et des adultes.",
+  "points": [
+   "Certifié naturel NATRUE",
+   "Testé dermatologiquement",
+   "Vegan"
+  ],
+  "seo_desc": "Un pain de savon végétal au calendula et à la camomille, sans parfum ni colorant de synthèse. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B00737INSO",
+    "label": "Default Title",
+    "aed": 34.0,
+    "img": "https://m.media-amazon.com/images/I/616tsxtROUL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "aveeno-baby-bain-doux-400-ml",
+  "title": "Aveeno Baby gel lavant doux à l'avoine, 400 ml",
+  "vendor": "Aveeno",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 480,
+  "option": "Title",
+  "intro": "Un lavant à l'avoine colloïdale, à l'aloe et à la camomille pour la peau sensible de bébé, dès les premières semaines. Il nettoie sans piquer les yeux.",
+  "points": [
+   "Avoine colloïdale",
+   "Ne pique pas les yeux",
+   "Usage quotidien"
+  ],
+  "seo_desc": "Un lavant à l'avoine colloïdale, à l'aloe et à la camomille pour la peau sensible de bébé, dès les premières s. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09NF181FN",
+    "label": "Default Title",
+    "aed": 45.92,
+    "img": "https://m.media-amazon.com/images/I/61A4KteqFbL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "aveeno-baby-dermexa-gel-lavant-250-ml",
+  "title": "Aveeno Baby Dermexa gel lavant peaux très sèches, 250 ml",
+  "vendor": "Aveeno",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 320,
+  "option": "Title",
+  "intro": "Un gel lavant sans savon pour les peaux très sèches à tendance eczéma. Il associe avoine et céramides pour nettoyer sans fragiliser la peau.",
+  "points": [
+   "Sans savon",
+   "Avoine et céramides"
+  ],
+  "seo_desc": "Un gel lavant sans savon pour les peaux très sèches à tendance eczéma. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09NDZS2HQ",
+    "label": "Default Title",
+    "aed": 69.0,
+    "img": "https://m.media-amazon.com/images/I/61ZzolMSk+L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "aveeno-baby-soothing-relief-gel-lavant-250-ml",
+  "title": "Aveeno Baby Soothing Relief gel lavant à l'huile d'avoine, 250 ml",
+  "vendor": "Aveeno",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 320,
+  "option": "Title",
+  "intro": "Un gel lavant crémeux pour les peaux sèches et sensibles. L'huile d'avoine et la vitamine E nettoient en apaisant.",
+  "points": [
+   "Sans sulfates ni savon",
+   "Huile d'avoine"
+  ],
+  "seo_desc": "Un gel lavant crémeux pour les peaux sèches et sensibles. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09NDZNZNX",
+    "label": "Default Title",
+    "aed": 34.29,
+    "img": "https://m.media-amazon.com/images/I/51s0HR0Dn1L._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "chicco-baby-moments-gel-lavant-shampooing-500-ml",
+  "title": "Chicco Baby Moments gel lavant et shampooing à l'avoine, 500 ml",
+  "vendor": "Chicco",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 600,
+  "option": "Title",
+  "intro": "Un lavant doux corps et cheveux dès la naissance, à l'avoine. Son pH proche de celui des larmes limite l'irritation des yeux.",
+  "points": [
+   "Dès la naissance",
+   "92 % d'ingrédients d'origine naturelle"
+  ],
+  "seo_desc": "Un lavant doux corps et cheveux dès la naissance, à l'avoine. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09J563SHD",
+    "label": "Default Title",
+    "aed": 43.35,
+    "img": "https://m.media-amazon.com/images/I/51ZbM4w2VKL._AC_SL1292_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "pigeon-gel-lavant-bebe-2-en-1-500-ml",
+  "title": "Pigeon gel lavant bébé tête et corps 2 en 1, 500 ml",
+  "vendor": "Pigeon",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 600,
+  "option": "Title",
+  "intro": "Un lavant doux aux ingrédients végétaux pour les cheveux et le corps. Il laisse le cuir chevelu confortable et la peau douce.",
+  "points": [
+   "2 en 1",
+   "Grand format"
+  ],
+  "seo_desc": "Un lavant doux aux ingrédients végétaux pour les cheveux et le corps. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09X18BWWR",
+    "label": "Default Title",
+    "aed": 31.5,
+    "img": "https://m.media-amazon.com/images/I/51YTwZVjPmL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "pigeon-shampooing-bebe-500-ml",
+  "title": "Pigeon shampooing bébé à l'olive et à l'argan, 500 ml",
+  "vendor": "Pigeon",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 600,
+  "option": "Title",
+  "intro": "Un shampooing doux aux huiles d'olive et d'argan avec extrait de camomille. Hypoallergénique et doux pour les yeux.",
+  "points": [
+   "Plus de 90 % d'ingrédients d'origine naturelle",
+   "Hypoallergénique"
+  ],
+  "seo_desc": "Un shampooing doux aux huiles d'olive et d'argan avec extrait de camomille. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09X161V46",
+    "label": "Default Title",
+    "aed": 33.08,
+    "img": "https://m.media-amazon.com/images/I/41tWco0ZK4L._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "munchkin-canard-temperature-du-bain",
+  "title": "Munchkin canard de bain indicateur de température",
+  "vendor": "Munchkin",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 150,
+  "option": "Title",
+  "intro": "Ce petit canard flottant sert de jouet et de repère : un disque fait apparaître « HOT » quand l'eau est trop chaude. Vérifiez toujours la température avec la main.",
+  "points": [
+   "Alerte dès 40 °C environ",
+   "Dès la naissance"
+  ],
+  "seo_desc": "Ce petit canard flottant sert de jouet et de repère : un disque fait apparaître « HOT » quand l'eau est trop c. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B000GUZC2A",
+    "label": "Default Title",
+    "aed": 23.2,
+    "img": "https://m.media-amazon.com/images/I/71YsO5v5PuL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "chicco-carres-de-coton-bebe-60",
+  "title": "Chicco carrés de coton bébé, 60 pièces",
+  "vendor": "Chicco",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-toilette",
+   "rayon:bebe-toilette"
+  ],
+  "rayon": "rayon:bebe-toilette",
+  "sub": "sub:bb-toilette",
+  "weight_g": 120,
+  "option": "Title",
+  "intro": "De grands carrés en coton pur pour la toilette et le change de bébé. Ils nettoient sans laisser de fibres.",
+  "points": [
+   "100 % coton",
+   "60 carrés"
+  ],
+  "seo_desc": "De grands carrés en coton pur pour la toilette et le change de bébé. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07DBNWPBN",
+    "label": "Default Title",
+    "aed": 26.55,
+    "img": "https://m.media-amazon.com/images/I/61rZxtZ6MWL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "johnsons-baby-lotion-coco",
+  "title": "Johnson's Baby lait hydratant à l'huile de coco",
+  "vendor": "Johnson's",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 300,
+  "option": "Contenance",
+  "intro": "Un lait léger à l'huile de coco qui hydrate la peau délicate pendant 24 heures, avec le parfum bébé classique.",
+  "points": [
+   "Hypoallergénique",
+   "Testé par pédiatres et dermatologues"
+  ],
+  "seo_desc": "Un lait léger à l'huile de coco qui hydrate la peau délicate pendant 24 heures, avec le parfum bébé classique. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07T2CBVYY",
+    "label": "200 ml",
+    "aed": 18.5,
+    "img": "https://m.media-amazon.com/images/I/61o5vOzxQDL._AC_SL1500_.jpg",
+    "weight_g": 260
+   },
+   {
+    "asin": "B07T3FBQ1J",
+    "label": "500 ml",
+    "aed": 19.99,
+    "img": "https://m.media-amazon.com/images/I/61VpMqvgR+L._AC_SL1500_.jpg",
+    "weight_g": 600
+   }
+  ]
+ },
+ {
+  "handle": "johnsons-baby-huile",
+  "title": "Johnson's Baby huile pour bébé",
+  "vendor": "Johnson's",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 260,
+  "option": "Contenance",
+  "intro": "L'huile classique pour le massage de bébé et pour retenir l'hydratation après le bain. Elle convient aussi aux adultes.",
+  "points": [
+   "Idéale pour le massage",
+   "Sans parabènes ni colorants"
+  ],
+  "seo_desc": "L'huile classique pour le massage de bébé et pour retenir l'hydratation après le bain. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B01FURXSGA",
+    "label": "200 ml",
+    "aed": 13.44,
+    "img": "https://m.media-amazon.com/images/I/619C6HvH-hL._AC_SL1500_.jpg",
+    "weight_g": 260
+   },
+   {
+    "asin": "B00BN7ZZ8Q",
+    "label": "500 ml",
+    "aed": 20.84,
+    "img": "https://m.media-amazon.com/images/I/61pqo4lSlTL._AC_SL1500_.jpg",
+    "weight_g": 600
+   }
+  ]
+ },
+ {
+  "handle": "johnsons-baby-huile-aloe-vera",
+  "title": "Johnson's Baby huile à l'aloe vera",
+  "vendor": "Johnson's",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 360,
+  "option": "Contenance",
+  "intro": "Une huile à l'aloe vera, facile à étaler pour le massage et l'hydratation de la peau délicate.",
+  "points": [
+   "À l'aloe vera",
+   "Sans parabènes ni sulfates"
+  ],
+  "seo_desc": "Une huile à l'aloe vera, facile à étaler pour le massage et l'hydratation de la peau délicate. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07P67PKKV",
+    "label": "300 ml",
+    "aed": 17.99,
+    "img": "https://m.media-amazon.com/images/I/61ZUwhhzeVL._AC_SL1500_.jpg",
+    "weight_g": 360
+   },
+   {
+    "asin": "B07T4JJNF9",
+    "label": "500 ml",
+    "aed": 39.18,
+    "img": "https://m.media-amazon.com/images/I/61Qwr-IUXdL._AC_SL1500_.jpg",
+    "weight_g": 600
+   }
+  ]
+ },
+ {
+  "handle": "johnsons-baby-gel-huile-aloe-vera-200-ml",
+  "title": "Johnson's Baby huile en gel aloe vera et vitamine E, 200 ml",
+  "vendor": "Johnson's",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 260,
+  "option": "Title",
+  "intro": "Une huile en gel qui ne coule pas, pour apaiser et hydrater les zones sèches. Elle retient l'eau dans la peau après le bain.",
+  "points": [
+   "Texture gel",
+   "Aloe vera et vitamine E"
+  ],
+  "seo_desc": "Une huile en gel qui ne coule pas, pour apaiser et hydrater les zones sèches. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CNH7DZWX",
+    "label": "Default Title",
+    "aed": 26.27,
+    "img": "https://m.media-amazon.com/images/I/61kY0GHkJCL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "mustela-creme-hydratante-bio-150-ml",
+  "title": "Mustela crème hydratante bio sans parfum, 150 ml",
+  "vendor": "Mustela",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Une crème certifiée bio pour le visage et le corps des bébés, des enfants et des adultes. Elle hydrate sans coller.",
+  "points": [
+   "99 % d'ingrédients d'origine naturelle",
+   "Sans parfum",
+   "Huile d'olive et aloe vera"
+  ],
+  "seo_desc": "Une crème certifiée bio pour le visage et le corps des bébés, des enfants et des adultes. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07YQ5PLV1",
+    "label": "Default Title",
+    "aed": 52.0,
+    "img": "https://m.media-amazon.com/images/I/518bvMffZjL._AC_SL1080_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "mustela-stelatopia-creme-relipidante-150-ml",
+  "title": "Mustela Stelatopia+ crème relipidante peaux à eczéma, 150 ml",
+  "vendor": "Mustela",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Une crème riche pour les peaux extrêmement sèches ou à tendance eczéma. Elle nourrit jusqu'à 24 heures et aide à calmer les démangeaisons.",
+  "points": [
+   "Certifiée bio, vegan",
+   "Visage et corps"
+  ],
+  "seo_desc": "Une crème riche pour les peaux extrêmement sèches ou à tendance eczéma. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0BZGB3JHK",
+    "label": "Default Title",
+    "aed": 72.0,
+    "img": "https://m.media-amazon.com/images/I/51Xbi83lFHL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "weleda-calendula-lait-corporel-bebe-200-ml",
+  "title": "Weleda Bébé lait corporel au calendula, 200 ml",
+  "vendor": "Weleda",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 260,
+  "option": "Title",
+  "intro": "Un lait doux au calendula bio qui hydrate et apaise la peau délicate de bébé après le bain.",
+  "points": [
+   "Au calendula",
+   "Peaux délicates"
+  ],
+  "seo_desc": "Un lait doux au calendula bio qui hydrate et apaise la peau délicate de bébé après le bain. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B00E6OH9RS",
+    "label": "Default Title",
+    "aed": 60.94,
+    "img": "https://m.media-amazon.com/images/I/51uJJu7nTGS._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "weleda-calendula-creme-visage-50-ml",
+  "title": "Weleda Bébé crème visage au calendula, 50 ml",
+  "vendor": "Weleda",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Une crème protectrice pour le visage de bébé, au calendula bio. Elle laisse la peau douce et préserve son hydratation.",
+  "points": [
+   "Au calendula bio",
+   "Visage"
+  ],
+  "seo_desc": "Une crème protectrice pour le visage de bébé, au calendula bio. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B00CULLWN6",
+    "label": "Default Title",
+    "aed": 34.75,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/01b256b8ef9fd050598847c53dcb2c53c111fffe/tmp-photos/mb/B00CULLWN6.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "weleda-calendula-creme-protection-froid-vent-30-ml",
+  "title": "Weleda Bébé crème protectrice vent et froid au calendula, 30 ml",
+  "vendor": "Weleda",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 70,
+  "option": "Title",
+  "intro": "Une crème qui forme une barrière contre le vent, le froid ou l'air sec, sans boucher la peau. Utile aussi sur les lèvres et les joues.",
+  "points": [
+   "Visage et lèvres",
+   "Peaux sensibles"
+  ],
+  "seo_desc": "Une crème qui forme une barrière contre le vent, le froid ou l'air sec, sans boucher la peau. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B01BMDT5ZO",
+    "label": "Default Title",
+    "aed": 47.25,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/01b256b8ef9fd050598847c53dcb2c53c111fffe/tmp-photos/mb/B01BMDT5ZO.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "aveeno-baby-calming-comfort-lotion-lavande-240-ml",
+  "title": "Aveeno Baby Calming Comfort lait lavande et vanille, 240 ml",
+  "vendor": "Aveeno",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 300,
+  "option": "Title",
+  "intro": "Un lait non gras à l'avoine, au parfum doux de lavande et de vanille, pour le moment du coucher.",
+  "points": [
+   "Avoine colloïdale",
+   "Sans parabènes",
+   "Parfum relaxant"
+  ],
+  "seo_desc": "Un lait non gras à l'avoine, au parfum doux de lavande et de vanille, pour le moment du coucher. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B01EMYYFAU",
+    "label": "Default Title",
+    "aed": 38.0,
+    "img": "https://m.media-amazon.com/images/I/61fbkkhBJhL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "aveeno-baby-creme-hydratante-quotidienne-350-ml",
+  "title": "Aveeno Baby crème hydratante quotidienne à l'avoine, 354 ml",
+  "vendor": "Aveeno",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 420,
+  "option": "Title",
+  "intro": "Une crème à l'avoine, à l'huile de coco et au karité qui hydrate la peau sensible pendant 24 heures.",
+  "points": [
+   "Hypoallergénique",
+   "Coco et karité"
+  ],
+  "seo_desc": "Une crème à l'avoine, à l'huile de coco et au karité qui hydrate la peau sensible pendant 24 heures. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0BMD8SQ36",
+    "label": "Default Title",
+    "aed": 60.0,
+    "img": "https://m.media-amazon.com/images/I/61+28oLzijL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "aveeno-baby-eczema-therapy-creme",
+  "title": "Aveeno Baby Eczema Therapy crème apaisante",
+  "vendor": "Aveeno",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 260,
+  "option": "Contenance",
+  "intro": "Une crème à l'avoine colloïdale pour les peaux de bébé sèches, irritées ou à eczéma. Elle renforce la barrière de la peau ; demandez l'avis d'un médecin si les plaques persistent.",
+  "points": [
+   "Avoine colloïdale",
+   "Sans stéroïdes"
+  ],
+  "seo_desc": "Une crème à l'avoine colloïdale pour les peaux de bébé sèches, irritées ou à eczéma. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0080I51NK",
+    "label": "207 ml",
+    "aed": 72.84,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/01b256b8ef9fd050598847c53dcb2c53c111fffe/tmp-photos/mb/B0080I51NK.jpg",
+    "weight_g": 260
+   },
+   {
+    "asin": "B01HI7VXB2",
+    "label": "354 ml",
+    "aed": 97.52,
+    "img": "https://m.media-amazon.com/images/I/612b3U+NgpL._AC_SL1500_.jpg",
+    "weight_g": 430
+   }
+  ]
+ },
+ {
+  "handle": "cetaphil-baby-lotion-quotidienne-karite-300-ml",
+  "title": "Cetaphil Baby lait quotidien au karité, 300 ml",
+  "vendor": "Cetaphil",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 360,
+  "option": "Title",
+  "intro": "Un lait visage et corps au karité et à la glycérine pour les peaux sensibles des nouveau-nés et des bébés.",
+  "points": [
+   "Sans parfum",
+   "Testé dermatologiquement"
+  ],
+  "seo_desc": "Un lait visage et corps au karité et à la glycérine pour les peaux sensibles des nouveau-nés et des bébés. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07MVW5PBN",
+    "label": "Default Title",
+    "aed": 51.0,
+    "img": "https://m.media-amazon.com/images/I/61oSXTZ3-4L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sebamed-baby-creme-reparatrice-100-ml",
+  "title": "Sebamed Baby crème réparatrice, 100 ml",
+  "vendor": "Sebamed",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-hydratation"
+  ],
+  "rayon": "rayon:bebe-hydratation",
+  "sub": "sub:bb-soin",
+  "weight_g": 140,
+  "option": "Title",
+  "intro": "Une crème pour les petites rougeurs et irritations : plis, contour de la bouche, frottements. Elle protège la peau tout en la laissant respirer.",
+  "points": [
+   "pH 5,5",
+   "Résiste à l'humidité"
+  ],
+  "seo_desc": "Une crème pour les petites rougeurs et irritations : plis, contour de la bouche, frottements. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07P75TS3F",
+    "label": "Default Title",
+    "aed": 23.9,
+    "img": "https://m.media-amazon.com/images/I/71x-zqVWZjL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "desitin-creme-pour-le-siege-maximum",
+  "title": "Desitin crème pour le change haute protection à l'oxyde de zinc, 136 g",
+  "vendor": "Desitin",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-change",
+   "rayon:bebe-change"
+  ],
+  "rayon": "rayon:bebe-change",
+  "sub": "sub:bb-change",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "La crème épaisse à l'oxyde de zinc pour soulager les rougeurs du siège et protéger contre l'humidité, surtout la nuit.",
+  "points": [
+   "Protection renforcée",
+   "À chaque change en cas de rougeurs"
+  ],
+  "seo_desc": "La crème épaisse à l'oxyde de zinc pour soulager les rougeurs du siège et protéger contre l'humidité, surtout . Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B00ZQXT4EY",
+    "label": "Default Title",
+    "aed": 58.04,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/01b256b8ef9fd050598847c53dcb2c53c111fffe/tmp-photos/mb/B00ZQXT4EY.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "aveeno-baby-creme-barriere-change-100-ml",
+  "title": "Aveeno Baby crème barrière pour le change à l'avoine, 100 ml",
+  "vendor": "Aveeno",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-change",
+   "rayon:bebe-change"
+  ],
+  "rayon": "rayon:bebe-change",
+  "sub": "sub:bb-change",
+  "weight_g": 150,
+  "option": "Title",
+  "intro": "Une crème qui forme une barrière respirante et hydrate à chaque change. Elle calme les rougeurs et les irritations.",
+  "points": [
+   "Sans alcool ni parabènes",
+   "Testée par des pédiatres"
+  ],
+  "seo_desc": "Une crème qui forme une barrière respirante et hydrate à chaque change. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B001AI7G8K",
+    "label": "Default Title",
+    "aed": 38.0,
+    "img": "https://m.media-amazon.com/images/I/61SBFnxFGmL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "qv-baby-barrier-cream-50-g",
+  "title": "QV Baby crème barrière pour le change sans parfum, 50 g",
+  "vendor": "QV",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-change",
+   "rayon:bebe-change"
+  ],
+  "rayon": "rayon:bebe-change",
+  "sub": "sub:bb-change",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Une crème protectrice sans parfum contre les rougeurs du siège et les frottements, pour la peau sensible.",
+  "points": [
+   "Sans parfum",
+   "Hypoallergénique"
+  ],
+  "seo_desc": "Une crème protectrice sans parfum contre les rougeurs du siège et les frottements, pour la peau sensible. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B087Q1G7X6",
+    "label": "Default Title",
+    "aed": 25.2,
+    "img": "https://m.media-amazon.com/images/I/71xqR76slhL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sebamed-baby-diaper-rash-cream-100-ml",
+  "title": "Sebamed Baby crème pour le change",
+  "vendor": "Sebamed",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-change",
+   "rayon:bebe-change"
+  ],
+  "rayon": "rayon:bebe-change",
+  "sub": "sub:bb-change",
+  "weight_g": 260,
+  "option": "Contenance",
+  "intro": "Une crème qui protège les fesses de bébé de l'humidité et aide à préserver le film protecteur de la peau.",
+  "points": [
+   "pH 5,5"
+  ],
+  "seo_desc": "Une crème qui protège les fesses de bébé de l'humidité et aide à préserver le film protecteur de la peau. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B00P022ZGU",
+    "label": "200 ml",
+    "aed": 41.15,
+    "img": "https://m.media-amazon.com/images/I/61ex4ON4phL._AC_SL1500_.jpg",
+    "weight_g": 260
+   }
+  ],
+  "extend": "sebamed-baby-diaper-rash-cream-100-ml",
+  "first_label": "100 ml"
+ },
+ {
+  "handle": "johnsons-baby-gelee-protectrice-250-ml",
+  "title": "Johnson's Baby gelée protectrice pour le change sans parfum, 250 ml",
+  "vendor": "Johnson's",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-change",
+   "rayon:bebe-change"
+  ],
+  "rayon": "rayon:bebe-change",
+  "sub": "sub:bb-change",
+  "weight_g": 320,
+  "option": "Title",
+  "intro": "Une gelée légère qui forme une barrière contre l'humidité et prévient les rougeurs. Sans parfum, elle convient dès la naissance.",
+  "points": [
+   "Sans parfum",
+   "Dès la naissance"
+  ],
+  "seo_desc": "Une gelée légère qui forme une barrière contre l'humidité et prévient les rougeurs. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B019FCKFD0",
+    "label": "Default Title",
+    "aed": 17.25,
+    "img": "https://m.media-amazon.com/images/I/61tLSnK8z+L._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sebamed-baby-lingettes-aloe-vera-72",
+  "title": "Sebamed Baby lingettes à l'aloe vera, 72 pièces",
+  "vendor": "Sebamed",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-change",
+   "rayon:bebe-change"
+  ],
+  "rayon": "rayon:bebe-change",
+  "sub": "sub:bb-change",
+  "weight_g": 480,
+  "option": "Title",
+  "intro": "Des lingettes douces à l'aloe vera pour le change et les petites toilettes, à la maison comme dehors.",
+  "points": [
+   "Sans alcool",
+   "pH 5,5"
+  ],
+  "seo_desc": "Des lingettes douces à l'aloe vera pour le change et les petites toilettes, à la maison comme dehors. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07PBKP1QQ",
+    "label": "Default Title",
+    "aed": 16.5,
+    "img": "https://m.media-amazon.com/images/I/61viySgZI0L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sebamed-baby-lingettes-a-l-huile-70",
+  "title": "Sebamed Baby lingettes à l'huile, 70 pièces",
+  "vendor": "Sebamed",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-change",
+   "rayon:bebe-change"
+  ],
+  "rayon": "rayon:bebe-change",
+  "sub": "sub:bb-change",
+  "weight_g": 480,
+  "option": "Title",
+  "intro": "Des lingettes imbibées d'huile pour nettoyer en laissant un voile protecteur sur la peau, pratiques sur les zones sèches ou irritées.",
+  "points": [
+   "70 lingettes"
+  ],
+  "seo_desc": "Des lingettes imbibées d'huile pour nettoyer en laissant un voile protecteur sur la peau, pratiques sur les zo. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07PQPC32B",
+    "label": "Default Title",
+    "aed": 21.9,
+    "img": "https://m.media-amazon.com/images/I/71l3x6A+9SL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "cool-cool-sacs-a-couches-parfumes-100",
+  "title": "Cool & Cool sacs à couches parfumés, 100 pièces",
+  "vendor": "Cool & Cool",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-change",
+   "rayon:bebe-change"
+  ],
+  "rayon": "rayon:bebe-change",
+  "sub": "sub:bb-change",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Des sacs à poignées pour fermer les couches usagées et limiter les odeurs, à la maison ou en sortie.",
+  "points": [
+   "Légèrement parfumés",
+   "Poignées à nouer"
+  ],
+  "seo_desc": "Des sacs à poignées pour fermer les couches usagées et limiter les odeurs, à la maison ou en sortie. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09SV9QBXR",
+    "label": "Default Title",
+    "aed": 8.56,
+    "img": "https://m.media-amazon.com/images/I/51h2c3GkEdL._AC_SL1080_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sky-touch-organisateur-a-couches",
+  "title": "Sky-Touch organisateur de change en feutre",
+  "vendor": "Sky-Touch",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-change",
+   "rayon:bebe-change"
+  ],
+  "rayon": "rayon:bebe-change",
+  "sub": "sub:bb-change",
+  "weight_g": 450,
+  "option": "Title",
+  "intro": "Un panier à compartiments et poignées pour garder couches, lingettes et crèmes à portée de main, à la maison ou en voiture.",
+  "points": [
+   "Plusieurs poches",
+   "Transportable"
+  ],
+  "seo_desc": "Un panier à compartiments et poignées pour garder couches, lingettes et crèmes à portée de main, à la maison o. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B088PWHPJJ",
+    "label": "Default Title",
+    "aed": 18.9,
+    "img": "https://m.media-amazon.com/images/I/61CuUi-4U6L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "munchkin-cuilleres-souples-lot-de-6",
+  "title": "Munchkin cuillères bébé à bout souple, lot de 6",
+  "vendor": "Munchkin",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-repas",
+   "rayon:bebe-repas"
+  ],
+  "rayon": "rayon:bebe-repas",
+  "sub": "sub:bb-repas",
+  "weight_g": 120,
+  "option": "Title",
+  "intro": "Des cuillères au bout arrondi et doux pour les gencives, avec un long manche qui atteint le fond des petits pots. Dès 4 mois.",
+  "points": [
+   "Dès 4 mois",
+   "6 couleurs"
+  ],
+  "seo_desc": "Des cuillères au bout arrondi et doux pour les gencives, avec un long manche qui atteint le fond des petits po. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B003WUGR6G",
+    "label": "Default Title",
+    "aed": 17.18,
+    "img": "https://m.media-amazon.com/images/I/61jwpa4pDkL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "munchkin-cuilleres-thermosensibles-lot-de-4",
+  "title": "Munchkin cuillères thermosensibles, lot de 4",
+  "vendor": "Munchkin",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-repas",
+   "rayon:bebe-repas"
+  ],
+  "rayon": "rayon:bebe-repas",
+  "sub": "sub:bb-repas",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Le bout de la cuillère devient blanc quand le repas est trop chaud. Bouts souples, dès 3 mois.",
+  "points": [
+   "Sans BPA ni phtalates",
+   "Lave-vaisselle (panier du haut)"
+  ],
+  "seo_desc": "Le bout de la cuillère devient blanc quand le repas est trop chaud. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B00IFWP9BK",
+    "label": "Default Title",
+    "aed": 15.25,
+    "img": "https://m.media-amazon.com/images/I/61rW8zDrKvL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "munchkin-cuilleres-silicone-gentle-scoop-2",
+  "title": "Munchkin cuillères en silicone Gentle Scoop, lot de 2",
+  "vendor": "Munchkin",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-repas",
+   "rayon:bebe-repas"
+  ],
+  "rayon": "rayon:bebe-repas",
+  "sub": "sub:bb-repas",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Des cuillères en silicone pour apprendre à manger seul, avec une garde qui empêche d'aller trop loin dans la bouche. Dès 6 mois.",
+  "points": [
+   "Dès 6 mois",
+   "Silicone souple",
+   "Couleur selon arrivage"
+  ],
+  "seo_desc": "Des cuillères en silicone pour apprendre à manger seul, avec une garde qui empêche d'aller trop loin dans la b. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07PJS29V7",
+    "label": "Default Title",
+    "aed": 31.2,
+    "img": "https://m.media-amazon.com/images/I/7111gt5p8mL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "munchkin-bols-avec-couvercle-10-pieces",
+  "title": "Munchkin set de bols avec couvercles et cuillères, 10 pièces",
+  "vendor": "Munchkin",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-repas",
+   "rayon:bebe-repas"
+  ],
+  "rayon": "rayon:bebe-repas",
+  "sub": "sub:bb-repas",
+  "weight_g": 550,
+  "option": "Title",
+  "intro": "4 bols avec couvercles et 2 cuillères souples pour préparer, conserver et servir les purées. Les couvercles sont interchangeables.",
+  "points": [
+   "Sans BPA",
+   "Anti-fuite"
+  ],
+  "seo_desc": "4 bols avec couvercles et 2 cuillères souples pour préparer, conserver et servir les purées. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07MVVVWHZ",
+    "label": "Default Title",
+    "aed": 39.2,
+    "img": "https://m.media-amazon.com/images/I/512lYxwrITL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "munchkin-couverts-tout-petit-3-pieces",
+  "title": "Munchkin couverts tout-petit fourchette, couteau et cuillère",
+  "vendor": "Munchkin",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-repas",
+   "rayon:bebe-repas"
+  ],
+  "rayon": "rayon:bebe-repas",
+  "sub": "sub:bb-repas",
+  "weight_g": 120,
+  "option": "Title",
+  "intro": "Des couverts à la taille des petites mains, avec un couteau sans bord coupant. Dès 18 mois.",
+  "points": [
+   "Dès 18 mois",
+   "Lave-vaisselle"
+  ],
+  "seo_desc": "Des couverts à la taille des petites mains, avec un couteau sans bord coupant. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07Z4GNHM9",
+    "label": "Default Title",
+    "aed": 15.98,
+    "img": "https://m.media-amazon.com/images/I/4125c4coBfL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "munchkin-boite-a-gouter-anti-renversement",
+  "title": "Munchkin boîte à goûter anti-renversement",
+  "vendor": "Munchkin",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-repas",
+   "rayon:bebe-repas"
+  ],
+  "rayon": "rayon:bebe-repas",
+  "sub": "sub:bb-repas",
+  "weight_g": 180,
+  "option": "Title",
+  "intro": "Des volets en silicone laissent passer la petite main sans renverser les biscuits. Elle tient dans la plupart des porte-gobelets. Dès 12 mois.",
+  "points": [
+   "Sans BPA",
+   "Couvercle vissé",
+   "Couleur selon arrivage (bleu, vert, orange ou rose)"
+  ],
+  "seo_desc": "Des volets en silicone laissent passer la petite main sans renverser les biscuits. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B01NBNYYOH",
+    "label": "Default Title",
+    "aed": 22.34,
+    "img": "https://m.media-amazon.com/images/I/41aBm7KsJUL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "munchkin-tetine-d-alimentation-fruits",
+  "title": "Munchkin tétine d'alimentation à filet pour fruits",
+  "vendor": "Munchkin",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-repas",
+   "rayon:bebe-repas"
+  ],
+  "rayon": "rayon:bebe-repas",
+  "sub": "sub:bb-repas",
+  "weight_g": 90,
+  "option": "Title",
+  "intro": "On glisse des morceaux de fruits dans le filet : bébé en goûte le jus et la pulpe sans risque d'avaler de gros morceaux. Dès 6 mois.",
+  "points": [
+   "Dès 6 mois",
+   "Sans BPA",
+   "Couleur selon arrivage"
+  ],
+  "seo_desc": "On glisse des morceaux de fruits dans le filet : bébé en goûte le jus et la pulpe sans risque d'avaler de gros. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B004QQ5HMU",
+    "label": "Default Title",
+    "aed": 14.5,
+    "img": "https://m.media-amazon.com/images/I/61c+mTIqVPL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "tommee-tippee-cuilleres-easigrip-5",
+  "title": "Tommee Tippee cuillères Easigrip, lot de 5",
+  "vendor": "Tommee Tippee",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-repas",
+   "rayon:bebe-repas"
+  ],
+  "rayon": "rayon:bebe-repas",
+  "sub": "sub:bb-repas",
+  "weight_g": 130,
+  "option": "Title",
+  "intro": "Des cuillères au manche épais et à la base large, faciles à tenir pour manger seul. Dès 6 mois.",
+  "points": [
+   "Dès 6 mois",
+   "Traitement antibactérien"
+  ],
+  "seo_desc": "Des cuillères au manche épais et à la base large, faciles à tenir pour manger seul. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B08P34LB6F",
+    "label": "Default Title",
+    "aed": 26.0,
+    "img": "https://m.media-amazon.com/images/I/61jwICmlvsL._AC_SL1480_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "tommee-tippee-pots-de-sevrage-pop-up",
+  "title": "Tommee Tippee pots de congélation à fond poussoir, lot de 2",
+  "vendor": "Tommee Tippee",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-repas",
+   "rayon:bebe-repas"
+  ],
+  "rayon": "rayon:bebe-repas",
+  "sub": "sub:bb-repas",
+  "weight_g": 180,
+  "option": "Title",
+  "intro": "Pour portionner et congeler les purées maison : le fond se pousse pour démouler facilement.",
+  "points": [
+   "Avec couvercles",
+   "Congélation"
+  ],
+  "seo_desc": "Pour portionner et congeler les purées maison : le fond se pousse pour démouler facilement. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B008VDPE3G",
+    "label": "Default Title",
+    "aed": 17.08,
+    "img": "https://m.media-amazon.com/images/I/61RbhFgJ9dL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "pandaear-bacs-de-congelation-bebe-3",
+  "title": "PandaEar bacs de congélation en silicone avec couvercles, lot de 3",
+  "vendor": "PandaEar",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-repas",
+   "rayon:bebe-repas"
+  ],
+  "rayon": "rayon:bebe-repas",
+  "sub": "sub:bb-repas",
+  "weight_g": 450,
+  "option": "Title",
+  "intro": "Des bacs en silicone souple pour préparer les purées à l'avance et les congeler en petites portions. On démoule en appuyant.",
+  "points": [
+   "Avec couvercles",
+   "Aussi pour le lait maternel"
+  ],
+  "seo_desc": "Des bacs en silicone souple pour préparer les purées à l'avance et les congeler en petites portions. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CP8WP46Y",
+    "label": "Default Title",
+    "aed": 34.99,
+    "img": "https://m.media-amazon.com/images/I/61msdWBYvVL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "pandaear-tetines-d-alimentation-3-tailles",
+  "title": "PandaEar tétines d'alimentation en silicone, 3 tailles",
+  "vendor": "PandaEar",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-repas",
+   "rayon:bebe-repas"
+  ],
+  "rayon": "rayon:bebe-repas",
+  "sub": "sub:bb-repas",
+  "weight_g": 150,
+  "option": "Title",
+  "intro": "Des tétines à petits trous pour faire découvrir les fruits en sécurité, avec trois tailles d'embouts qui suivent bébé.",
+  "points": [
+   "Silicone alimentaire sans BPA",
+   "3 tailles"
+  ],
+  "seo_desc": "Des tétines à petits trous pour faire découvrir les fruits en sécurité, avec trois tailles d'embouts qui suive. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09ZQP9J9P",
+    "label": "Default Title",
+    "aed": 32.99,
+    "img": "https://m.media-amazon.com/images/I/51UkxtfNlPL._AC_SL1001_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nuby-gourde-paille-super-straw-360-ml",
+  "title": "Nuby gourde à paille anti-fuite Super Straw, 360 ml",
+  "vendor": "Nuby",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-repas",
+   "rayon:bebe-repas"
+  ],
+  "rayon": "rayon:bebe-repas",
+  "sub": "sub:bb-repas",
+  "weight_g": 250,
+  "option": "Title",
+  "intro": "Une gourde à paille avec poignée de transport pour boire seul sans en mettre partout. Dès 12 à 18 mois.",
+  "points": [
+   "Anti-fuite",
+   "Lave-vaisselle"
+  ],
+  "seo_desc": "Une gourde à paille avec poignée de transport pour boire seul sans en mettre partout. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0C7CLJ2N3",
+    "label": "Default Title",
+    "aed": 45.65,
+    "img": "https://m.media-amazon.com/images/I/71Ay9gQ0IPL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "pigeon-softouch-biberon-plastique",
+  "title": "Pigeon SofTouch biberon col large en plastique anti-colique",
+  "vendor": "Pigeon",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-biberons",
+   "rayon:bebe-tetines-biberons"
+  ],
+  "rayon": "rayon:bebe-tetines-biberons",
+  "sub": "sub:bb-biberons",
+  "weight_g": 180,
+  "option": "Contenance",
+  "intro": "Un biberon en plastique (PP) sans BPA avec une tétine large et souple qui facilite l'alternance avec le sein. Valve anti-colique.",
+  "points": [
+   "Plastique sans BPA",
+   "Anti-colique",
+   "160 ml dès la naissance, 240 ml dès 3 mois"
+  ],
+  "seo_desc": "Un biberon en plastique (PP) sans BPA avec une tétine large et souple qui facilite l'alternance avec le sein. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DCP2KB5V",
+    "label": "160 ml (débit SS)",
+    "aed": 31.2,
+    "img": "https://m.media-amazon.com/images/I/517W7nt2iQL._AC_SL1000_.jpg",
+    "weight_g": 170
+   },
+   {
+    "asin": "B0DCP29879",
+    "label": "240 ml (débit M)",
+    "aed": 35.75,
+    "img": "https://m.media-amazon.com/images/I/51BUJLWUaJL._AC_SL1000_.jpg",
+    "weight_g": 200
+   }
+  ],
+  "red": "<p style=\"color:#c00000;font-weight:700\">Tétine fournie : 160 ml = débit SS (très lent, dès la naissance) · 240 ml = débit M (moyen, dès 3 mois). Biberon en plastique.</p>"
+ },
+ {
+  "handle": "pigeon-softouch-biberon-en-verre-240-ml",
+  "title": "Pigeon SofTouch biberon col large en verre, 240 ml (débit M)",
+  "vendor": "Pigeon",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-biberons",
+   "rayon:bebe-tetines-biberons"
+  ],
+  "rayon": "rayon:bebe-tetines-biberons",
+  "sub": "sub:bb-biberons",
+  "weight_g": 380,
+  "option": "Title",
+  "intro": "Un biberon en verre borosilicate, résistant à la chaleur et facile à stériliser, avec une tétine large et souple anti-colique.",
+  "points": [
+   "Verre",
+   "Sans BPA",
+   "Dès 3 mois"
+  ],
+  "seo_desc": "Un biberon en verre borosilicate, résistant à la chaleur et facile à stériliser, avec une tétine large et soup. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DCP22Q77",
+    "label": "Default Title",
+    "aed": 43.23,
+    "img": "https://m.media-amazon.com/images/I/51MoTQL1WIL._AC_SL1000_.jpg"
+   }
+  ],
+  "red": "<p style=\"color:#c00000;font-weight:700\">Tétine fournie : débit M (moyen, dès 3 mois). Biberon en verre.</p>"
+ },
+ {
+  "handle": "tommee-tippee-tetines-anti-colique-debit-rapide-2",
+  "title": "Tommee Tippee tétines anti-colique débit rapide, lot de 2",
+  "vendor": "Tommee Tippee",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-tetines",
+   "rayon:bebe-tetines-biberons"
+  ],
+  "rayon": "rayon:bebe-tetines-biberons",
+  "sub": "sub:bb-tetines",
+  "weight_g": 60,
+  "option": "Title",
+  "intro": "Deux tétines de rechange en silicone souple avec valve anti-colique, pour les biberons anti-colique Tommee Tippee.",
+  "points": [
+   "Dès 6 mois",
+   "Silicone souple"
+  ],
+  "seo_desc": "Deux tétines de rechange en silicone souple avec valve anti-colique, pour les biberons anti-colique Tommee Tip. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B004IHWTHS",
+    "label": "Default Title",
+    "aed": 19.0,
+    "img": "https://m.media-amazon.com/images/I/51i3b4MZR4L._AC_SL1000_.jpg"
+   }
+  ],
+  "red": "<p style=\"color:#c00000;font-weight:700\">Débit rapide (dès 6 mois).</p>"
+ },
+ {
+  "handle": "nuk-nettoyant-biberons-500-ml",
+  "title": "NUK liquide vaisselle biberons et tétines, 500 ml",
+  "vendor": "NUK",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-biberons",
+   "rayon:bebe-tetines-biberons"
+  ],
+  "rayon": "rayon:bebe-tetines-biberons",
+  "sub": "sub:bb-biberons",
+  "weight_g": 580,
+  "option": "Title",
+  "intro": "Un nettoyant aux enzymes pour éliminer le lait et les restes de purée sur les biberons, tétines et accessoires. Rincez bien à l'eau claire.",
+  "points": [
+   "Sans parfum ni colorant",
+   "pH neutre"
+  ],
+  "seo_desc": "Un nettoyant aux enzymes pour éliminer le lait et les restes de purée sur les biberons, tétines et accessoires. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0921QK55P",
+    "label": "Default Title",
+    "aed": 34.95,
+    "img": "https://m.media-amazon.com/images/I/71cyvrTsvpL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "chicco-nettoyant-biberons-300-ml",
+  "title": "Chicco liquide vaisselle biberons, 300 ml",
+  "vendor": "Chicco",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-biberons",
+   "rayon:bebe-tetines-biberons"
+  ],
+  "rayon": "rayon:bebe-tetines-biberons",
+  "sub": "sub:bb-biberons",
+  "weight_g": 360,
+  "option": "Title",
+  "intro": "Un nettoyant doux pour biberons et tétines, avec des ingrédients d'origine naturelle.",
+  "points": [
+   "Sans parfum ni colorant",
+   "Testé dermatologiquement"
+  ],
+  "seo_desc": "Un nettoyant doux pour biberons et tétines, avec des ingrédients d'origine naturelle. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07KDG6YPK",
+    "label": "Default Title",
+    "aed": 14.21,
+    "img": "https://m.media-amazon.com/images/I/61wC4EiphqL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "ecolunes-liquide-vaisselle-biberons-500-ml",
+  "title": "Ecolunes liquide vaisselle biberons hypoallergénique, 500 ml",
+  "vendor": "Ecolunes",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-biberons",
+   "rayon:bebe-tetines-biberons"
+  ],
+  "rayon": "rayon:bebe-tetines-biberons",
+  "sub": "sub:bb-biberons",
+  "weight_g": 580,
+  "option": "Title",
+  "intro": "Un liquide vaisselle doux aux nettoyants d'origine végétale pour les biberons et accessoires de bébé.",
+  "points": [
+   "99,5 % d'ingrédients naturels",
+   "Sans parfum"
+  ],
+  "seo_desc": "Un liquide vaisselle doux aux nettoyants d'origine végétale pour les biberons et accessoires de bébé. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B08G867YGH",
+    "label": "Default Title",
+    "aed": 22.3,
+    "img": "https://m.media-amazon.com/images/I/611o5V3MFfL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "sky-touch-brosses-a-biberons-6",
+  "title": "Sky-Touch set de brosses à biberons, tétines et pailles, 6 pièces",
+  "vendor": "Sky-Touch",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-biberons",
+   "rayon:bebe-tetines-biberons"
+  ],
+  "rayon": "rayon:bebe-tetines-biberons",
+  "sub": "sub:bb-biberons",
+  "weight_g": 220,
+  "option": "Title",
+  "intro": "Une grande brosse à long manche, une brosse à tétines, une à paille et de petites brosses de détail pour tout nettoyer.",
+  "points": [
+   "6 brosses",
+   "Cols étroits"
+  ],
+  "seo_desc": "Une grande brosse à long manche, une brosse à tétines, une à paille et de petites brosses de détail pour tout . Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0G34H6Q8Q",
+    "label": "Default Title",
+    "aed": 16.9,
+    "img": "https://m.media-amazon.com/images/I/412B30d6qzL._AC_SL1106_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "chicco-physioforma-tetines-16-24-mois-2",
+  "title": "Chicco PhysioForma sucettes silicone 16-24 mois, lot de 2",
+  "vendor": "Chicco",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-tetines",
+   "rayon:bebe-tetines-biberons"
+  ],
+  "rayon": "rayon:bebe-tetines-biberons",
+  "sub": "sub:bb-tetines",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Des sucettes en silicone d'une seule pièce à forme orthodontique, avec un boîtier de rangement réutilisable.",
+  "points": [
+   "16-24 mois",
+   "Sans BPA ni latex"
+  ],
+  "seo_desc": "Des sucettes en silicone d'une seule pièce à forme orthodontique, avec un boîtier de rangement réutilisable. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0D79HF8ZW",
+    "label": "Default Title",
+    "aed": 47.42,
+    "img": "https://m.media-amazon.com/images/I/61itWLQUhPL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "chicco-physioforma-crystal-tetines-16-36-mois-2",
+  "title": "Chicco PhysioForma Crystal sucettes transparentes 16-36 mois, lot de 2",
+  "vendor": "Chicco",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-tetines",
+   "rayon:bebe-tetines-biberons"
+  ],
+  "rayon": "rayon:bebe-tetines-biberons",
+  "sub": "sub:bb-tetines",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Des sucettes en silicone extra doux avec une base souple qui ne marque pas la peau.",
+  "points": [
+   "16-36 mois",
+   "Silicone"
+  ],
+  "seo_desc": "Des sucettes en silicone extra doux avec une base souple qui ne marque pas la peau. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CV7SCH8N",
+    "label": "Default Title",
+    "aed": 27.0,
+    "img": "https://m.media-amazon.com/images/I/61c9bcHQk3L._AC_SL1280_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nuk-first-choice-tetines-de-nuit-18-36-mois-2",
+  "title": "NUK First Choice sucettes de nuit phosphorescentes 18-36 mois, lot de 2",
+  "vendor": "NUK",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-tetines",
+   "rayon:bebe-tetines-biberons"
+  ],
+  "rayon": "rayon:bebe-tetines-biberons",
+  "sub": "sub:bb-tetines",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Des sucettes orthodontiques qui brillent dans le noir pour les retrouver sans allumer la lumière. Boîte de transport stérilisable.",
+  "points": [
+   "18-36 mois",
+   "Lumineuses la nuit"
+  ],
+  "seo_desc": "Des sucettes orthodontiques qui brillent dans le noir pour les retrouver sans allumer la lumière. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FTFDLTP2",
+    "label": "Default Title",
+    "aed": 65.0,
+    "img": "https://m.media-amazon.com/images/I/71xhvlc8x9L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "chicco-brosse-et-peigne-bebe",
+  "title": "Chicco brosse et peigne bébé en poils naturels",
+  "vendor": "Chicco",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-sante"
+  ],
+  "rayon": "rayon:bebe-sante",
+  "sub": "sub:bb-soin",
+  "weight_g": 120,
+  "option": "Couleur",
+  "intro": "Une brosse en poils naturels très doux et un peigne à bouts arrondis pour les cheveux fins et le cuir chevelu de bébé.",
+  "points": [
+   "Poils naturels",
+   "Dès la naissance"
+  ],
+  "seo_desc": "Une brosse en poils naturels très doux et un peigne à bouts arrondis pour les cheveux fins et le cuir chevelu . Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B00H56EHCE",
+    "label": "Jaune",
+    "aed": 32.43,
+    "img": "https://m.media-amazon.com/images/I/61dREpHUcML._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B00GN598IQ",
+    "label": "Bleu",
+    "aed": 26.97,
+    "img": "https://m.media-amazon.com/images/I/51Rm-vBSFDL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "dr-browns-brosse-et-peigne-bebe",
+  "title": "Dr. Brown's brosse et peigne bébé, aide contre les croûtes de lait",
+  "vendor": "Dr. Brown's",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-sante"
+  ],
+  "rayon": "rayon:bebe-sante",
+  "sub": "sub:bb-soin",
+  "weight_g": 130,
+  "option": "Title",
+  "intro": "Une brosse souple qui aide à décoller les croûtes de lait en protégeant la fontanelle, avec son peigne.",
+  "points": [
+   "Taille adaptée à la tête de bébé"
+  ],
+  "seo_desc": "Une brosse souple qui aide à décoller les croûtes de lait en protégeant la fontanelle, avec son peigne. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0B1S7BTJF",
+    "label": "Default Title",
+    "aed": 52.0,
+    "img": "https://m.media-amazon.com/images/I/81er1zo87IL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "frida-baby-kit-croutes-de-lait-dermafrida",
+  "title": "Frida Baby kit croûtes de lait DermaFrida, 3 étapes",
+  "vendor": "Frida Baby",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-sante"
+  ],
+  "rayon": "rayon:bebe-sante",
+  "sub": "sub:bb-soin",
+  "weight_g": 180,
+  "option": "Title",
+  "intro": "Une éponge, une brosse et un peigne pour mousser, décoller puis retirer les croûtes de lait en douceur, avec leur support de rangement.",
+  "points": [
+   "3 étapes",
+   "Avec support"
+  ],
+  "seo_desc": "Une éponge, une brosse et un peigne pour mousser, décoller puis retirer les croûtes de lait en douceur, avec l. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B08XXP976F",
+    "label": "Default Title",
+    "aed": 61.95,
+    "img": "https://m.media-amazon.com/images/I/712hslAO0sL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "frida-baby-medifrida-tetine-doseur",
+  "title": "Frida Baby MediFrida tétine doseuse pour médicaments",
+  "vendor": "Frida Baby",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-soin",
+   "rayon:bebe-sante"
+  ],
+  "rayon": "rayon:bebe-sante",
+  "sub": "sub:bb-soin",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Une tétine qui laisse couler le médicament dans la joue, pour éviter que bébé ne le recrache. Compatible avec les seringues orales standard ; respectez la dose prescrite.",
+  "points": [
+   "Graduée",
+   "Avec seringue orale standard"
+  ],
+  "seo_desc": "Une tétine qui laisse couler le médicament dans la joue, pour éviter que bébé ne le recrache. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B073XVXQ6R",
+    "label": "Default Title",
+    "aed": 51.45,
+    "img": "https://m.media-amazon.com/images/I/61WGS1FZ9wL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "matchstick-monkey-mini-anneau-de-dentition",
+  "title": "Matchstick Monkey mini anneau de dentition en silicone",
+  "vendor": "Matchstick Monkey",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-dentition",
+   "rayon:bebe-sante"
+  ],
+  "rayon": "rayon:bebe-sante",
+  "sub": "sub:bb-dentition",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Un petit jouet en silicone souple à mordiller, qui masse les gencives douloureuses. Dès 3 mois.",
+  "points": [
+   "Dès 3 mois",
+   "Silicone"
+  ],
+  "seo_desc": "Un petit jouet en silicone souple à mordiller, qui masse les gencives douloureuses. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B072XHLRC9",
+    "label": "Default Title",
+    "aed": 45.0,
+    "img": "https://m.media-amazon.com/images/I/51XAK2YEBPL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "matchstick-monkey-anneau-de-dentition-ludo-le-lion",
+  "title": "Matchstick Monkey anneau de dentition Ludo le lion",
+  "vendor": "Matchstick Monkey",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-dentition",
+   "rayon:bebe-sante"
+  ],
+  "rayon": "rayon:bebe-sante",
+  "sub": "sub:bb-dentition",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Un lion en silicone facile à attraper, avec des reliefs qui soulagent les gencives pendant les poussées dentaires. Dès 3 mois.",
+  "points": [
+   "Dès 3 mois",
+   "Silicone"
+  ],
+  "seo_desc": "Un lion en silicone facile à attraper, avec des reliefs qui soulagent les gencives pendant les poussées dentai. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07YXDNZSG",
+    "label": "Default Title",
+    "aed": 58.66,
+    "img": "https://m.media-amazon.com/images/I/51X2JXhSnnL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "philips-avent-coussinets-d-allaitement-60",
+  "title": "Philips Avent coussinets d'allaitement jetables, 60 pièces",
+  "vendor": "Philips Avent",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-allaitement"
+  ],
+  "rayon": "rayon:bebe-allaitement",
+  "sub": "sub:bb-maman",
+  "weight_g": 280,
+  "option": "Title",
+  "intro": "Des coussinets très absorbants à trois couches, à surface nid d'abeille, qui restent en place avec deux bandes adhésives.",
+  "points": [
+   "Emballés un par un",
+   "60 coussinets"
+  ],
+  "seo_desc": "Des coussinets très absorbants à trois couches, à surface nid d'abeille, qui restent en place avec deux bandes. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0788CC2Y1",
+    "label": "Default Title",
+    "aed": 48.96,
+    "img": "https://m.media-amazon.com/images/I/61YohauWlUL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "lil-lets-coussinets-d-allaitement-30",
+  "title": "Lil-lets coussinets d'allaitement, 30 pièces",
+  "vendor": "Lil-lets",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-allaitement"
+  ],
+  "rayon": "rayon:bebe-allaitement",
+  "sub": "sub:bb-maman",
+  "weight_g": 140,
+  "option": "Title",
+  "intro": "Des coussinets fins, souples et absorbants qui épousent la forme du sein et se fixent au soutien-gorge.",
+  "points": [
+   "Ultra fins",
+   "30 coussinets"
+  ],
+  "seo_desc": "Des coussinets fins, souples et absorbants qui épousent la forme du sein et se fixent au soutien-gorge. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B08NWN6NDX",
+    "label": "Default Title",
+    "aed": 14.9,
+    "img": "https://m.media-amazon.com/images/I/71ZqtCmOcnL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "frida-mom-coussinets-d-allaitement-60",
+  "title": "Frida Mom coussinets d'allaitement All Day Dry, 60 pièces",
+  "vendor": "Frida Mom",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-allaitement"
+  ],
+  "rayon": "rayon:bebe-allaitement",
+  "sub": "sub:bb-maman",
+  "weight_g": 300,
+  "option": "Title",
+  "intro": "Des coussinets jetables qui absorbent vite pour garder les mamelons au sec et discrets sous les vêtements.",
+  "points": [
+   "Double bande adhésive",
+   "60 coussinets"
+  ],
+  "seo_desc": "Des coussinets jetables qui absorbent vite pour garder les mamelons au sec et discrets sous les vêtements. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CCPV8Q28",
+    "label": "Default Title",
+    "aed": 72.45,
+    "img": "https://m.media-amazon.com/images/I/71PI9fkdq3L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "frida-mom-compresses-hydrogel-mamelons-8",
+  "title": "Frida Mom compresses rafraîchissantes mamelons, 8 pièces",
+  "vendor": "Frida Mom",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-allaitement"
+  ],
+  "rayon": "rayon:bebe-allaitement",
+  "sub": "sub:bb-maman",
+  "weight_g": 120,
+  "option": "Title",
+  "intro": "Des compresses hydrogel à la vitamine E qui apaisent les mamelons sensibles dès la pose, jusqu'à quelques heures.",
+  "points": [
+   "Effet frais",
+   "8 compresses"
+  ],
+  "seo_desc": "Des compresses hydrogel à la vitamine E qui apaisent les mamelons sensibles dès la pose, jusqu'à quelques heur. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CCQ8XCSX",
+    "label": "Default Title",
+    "aed": 64.87,
+    "img": "https://m.media-amazon.com/images/I/710+6ddBg-L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "momcozy-compresses-hydrogel-allaitement-6",
+  "title": "Momcozy compresses hydrogel d'allaitement, 6 pièces",
+  "vendor": "Momcozy",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-allaitement"
+  ],
+  "rayon": "rayon:bebe-allaitement",
+  "sub": "sub:bb-maman",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Des coussinets hydrogel rafraîchissants pour soulager les mamelons irrités entre les tétées.",
+  "points": [
+   "Effet frais",
+   "6 pièces"
+  ],
+  "seo_desc": "Des coussinets hydrogel rafraîchissants pour soulager les mamelons irrités entre les tétées. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DB4QF7WN",
+    "label": "Default Title",
+    "aed": 60.0,
+    "img": "https://m.media-amazon.com/images/I/61o6S5SJsAL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "medela-purelan-creme-lanoline-37-g",
+  "title": "Medela Purelan crème d'allaitement à la lanoline, 37 g",
+  "vendor": "Medela",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-allaitement"
+  ],
+  "rayon": "rayon:bebe-allaitement",
+  "sub": "sub:bb-maman",
+  "weight_g": 70,
+  "option": "Title",
+  "intro": "Une crème 100 % lanoline pour les mamelons secs et sensibles. Pas besoin de la retirer avant la tétée.",
+  "points": [
+   "Un seul ingrédient",
+   "Sans parfum"
+  ],
+  "seo_desc": "Une crème 100 % lanoline pour les mamelons secs et sensibles. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B08L68WR4B",
+    "label": "Default Title",
+    "aed": 38.2,
+    "img": "https://m.media-amazon.com/images/I/71EcNCcvszL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "medela-bouts-de-sein-contact",
+  "title": "Medela Contact bouts de sein en silicone, lot de 2",
+  "vendor": "Medela",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-allaitement"
+  ],
+  "rayon": "rayon:bebe-allaitement",
+  "sub": "sub:bb-maman",
+  "weight_g": 80,
+  "option": "Taille",
+  "intro": "Des bouts de sein ultra fins qui aident bébé à prendre le sein quand la mise au sein est difficile ou douloureuse, avec leur boîte.",
+  "points": [
+   "Sans BPA",
+   "Demandez conseil à votre sage-femme pour la taille"
+  ],
+  "seo_desc": "Des bouts de sein ultra fins qui aident bébé à prendre le sein quand la mise au sein est difficile ou douloure. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B001UFB52G",
+    "label": "Taille S (16 mm)",
+    "aed": 54.89,
+    "img": "https://m.media-amazon.com/images/I/61DU4X17soL._AC_SL1478_.jpg"
+   },
+   {
+    "asin": "B001M0VW86",
+    "label": "Taille M (20 mm)",
+    "aed": 64.0,
+    "img": "https://m.media-amazon.com/images/I/61bkiO2Q3kL._AC_SL1478_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "lansinoh-bouts-de-sein-2",
+  "title": "Lansinoh bouts de sein contact 20 mm, lot de 2",
+  "vendor": "Lansinoh",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-allaitement"
+  ],
+  "rayon": "rayon:bebe-allaitement",
+  "sub": "sub:bb-maman",
+  "weight_g": 80,
+  "option": "Title",
+  "intro": "Des bouts de sein fins et souples, avec découpe qui garde le contact peau à peau, et leur boîte de rangement.",
+  "points": [
+   "20 mm",
+   "Sans BPA"
+  ],
+  "seo_desc": "Des bouts de sein fins et souples, avec découpe qui garde le contact peau à peau, et leur boîte de rangement. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B079PLMG41",
+    "label": "Default Title",
+    "aed": 47.86,
+    "img": "https://m.media-amazon.com/images/I/71pP3QWiOPL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "medela-coussinets-gel-apaisants-4",
+  "title": "Medela coussinets gel apaisants pour mamelons, 4 pièces",
+  "vendor": "Medela",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-allaitement"
+  ],
+  "rayon": "rayon:bebe-allaitement",
+  "sub": "sub:bb-maman",
+  "weight_g": 90,
+  "option": "Title",
+  "intro": "Des coussinets en gel pour apaiser les mamelons douloureux pendant les premières semaines d'allaitement.",
+  "points": [
+   "4 coussinets"
+  ],
+  "seo_desc": "Des coussinets en gel pour apaiser les mamelons douloureux pendant les premières semaines d'allaitement. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0011ECPA2",
+    "label": "Default Title",
+    "aed": 69.92,
+    "img": "https://m.media-amazon.com/images/I/61EE-IDCnDL._SL1213_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "lansinoh-sachets-de-conservation-du-lait",
+  "title": "Lansinoh sachets de conservation du lait maternel, 180 ml",
+  "vendor": "Lansinoh",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-allaitement"
+  ],
+  "rayon": "rayon:bebe-allaitement",
+  "sub": "sub:bb-maman",
+  "weight_g": 180,
+  "option": "Quantité",
+  "intro": "Des sachets pré-stérilisés à fermeture renforcée pour conserver ou congeler le lait maternel à plat.",
+  "points": [
+   "Sans BPA",
+   "180 ml par sachet"
+  ],
+  "seo_desc": "Des sachets pré-stérilisés à fermeture renforcée pour conserver ou congeler le lait maternel à plat. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B000V3Q04Q",
+    "label": "25 sachets",
+    "aed": 28.0,
+    "img": "https://m.media-amazon.com/images/I/71ffZfs6icL._AC_SL1500_.jpg",
+    "weight_g": 180
+   },
+   {
+    "asin": "B0037XQT7A",
+    "label": "50 sachets",
+    "aed": 37.53,
+    "img": "https://m.media-amazon.com/images/I/7134f243A6L._AC_SL1500_.jpg",
+    "weight_g": 320
+   }
+  ]
+ },
+ {
+  "handle": "momcozy-sachets-de-conservation-du-lait-120",
+  "title": "Momcozy sachets à lait thermosensibles 240 ml, 120 pièces",
+  "vendor": "Momcozy",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-allaitement"
+  ],
+  "rayon": "rayon:bebe-allaitement",
+  "sub": "sub:bb-maman",
+  "weight_g": 700,
+  "option": "Title",
+  "intro": "Des sachets avec bec verseur qui changent de couleur selon la température, pratiques pour réchauffer le lait sans thermomètre.",
+  "points": [
+   "Violet = froid, bleu = bonne température",
+   "120 sachets"
+  ],
+  "seo_desc": "Des sachets avec bec verseur qui changent de couleur selon la température, pratiques pour réchauffer le lait s. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FGXJ8R4N",
+    "label": "Default Title",
+    "aed": 85.5,
+    "img": "https://m.media-amazon.com/images/I/61wh+BW5GQL._AC_SL1320_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "haakaa-tire-lait-silicone",
+  "title": "Haakaa tire-lait manuel en silicone, 150 ml",
+  "vendor": "Haakaa",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-allaitement"
+  ],
+  "rayon": "rayon:bebe-allaitement",
+  "sub": "sub:bb-maman",
+  "weight_g": 220,
+  "option": "Contenance",
+  "intro": "Un recueil-lait à ventouse qui récupère le lait du sein opposé pendant la tétée, sans pile ni câble. Silicone sans BPA.",
+  "points": [
+   "Sans BPA",
+   "Se stérilise"
+  ],
+  "seo_desc": "Un recueil-lait à ventouse qui récupère le lait du sein opposé pendant la tétée, sans pile ni câble. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07DJ1F97S",
+    "label": "150 ml",
+    "aed": 80.3,
+    "img": "https://m.media-amazon.com/images/I/71nA7bMaO3L._AC_SL1500_.jpg",
+    "weight_g": 220
+   }
+  ]
+ },
+ {
+  "handle": "lansinoh-tire-lait-silicone",
+  "title": "Lansinoh tire-lait recueil-lait en silicone, 118 ml",
+  "vendor": "Lansinoh",
+  "product_type": "Bébé",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-allaitement"
+  ],
+  "rayon": "rayon:bebe-allaitement",
+  "sub": "sub:bb-maman",
+  "weight_g": 220,
+  "option": "Title",
+  "intro": "Il récupère les gouttes de lait de l'autre sein pendant la tétée, pour ne rien perdre.",
+  "points": [
+   "Mains libres",
+   "Silicone"
+  ],
+  "seo_desc": "Il récupère les gouttes de lait de l'autre sein pendant la tétée, pour ne rien perdre. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07JPK5DWQ",
+    "label": "Default Title",
+    "aed": 68.0,
+    "img": "https://m.media-amazon.com/images/I/61TwNpTEOSL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "organyc-serviettes-de-maternite-coton-bio-12",
+  "title": "Organyc serviettes de maternité en coton bio, 12 pièces",
+  "vendor": "Organyc",
+  "product_type": "Maman",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-soins-maman"
+  ],
+  "rayon": "rayon:bebe-soins-maman",
+  "sub": "sub:bb-maman",
+  "weight_g": 450,
+  "option": "Title",
+  "intro": "Des serviettes en coton biologique, respectueuses des peaux sensibles, pour les premiers jours après l'accouchement.",
+  "points": [
+   "100 % coton bio",
+   "Biodégradables"
+  ],
+  "seo_desc": "Des serviettes en coton biologique, respectueuses des peaux sensibles, pour les premiers jours après l'accouch. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0117SZKJ4",
+    "label": "Default Title",
+    "aed": 43.27,
+    "img": "https://m.media-amazon.com/images/I/71JczUXTXsL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "colleen-serviettes-de-maternite-5",
+  "title": "Colleen serviettes de maternité 340 mm, 5 pièces",
+  "vendor": "Colleen",
+  "product_type": "Maman",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-soins-maman"
+  ],
+  "rayon": "rayon:bebe-soins-maman",
+  "sub": "sub:bb-maman",
+  "weight_g": 220,
+  "option": "Title",
+  "intro": "De longues serviettes très absorbantes et respirantes pour les pertes après l'accouchement.",
+  "points": [
+   "Flux abondant",
+   "Sans parfum"
+  ],
+  "seo_desc": "De longues serviettes très absorbantes et respirantes pour les pertes après l'accouchement. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0CDRWMD8S",
+    "label": "Default Title",
+    "aed": 13.99,
+    "img": "https://m.media-amazon.com/images/I/61Z-FGAMP+L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "frida-mom-serviettes-post-partum-18",
+  "title": "Frida Mom serviettes post-partum maxi, 18 pièces",
+  "vendor": "Frida Mom",
+  "product_type": "Maman",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-soins-maman"
+  ],
+  "rayon": "rayon:bebe-soins-maman",
+  "sub": "sub:bb-maman",
+  "weight_g": 650,
+  "option": "Title",
+  "intro": "Des serviettes épaisses à 6 couches pensées pour les suites de couches, contre les fuites.",
+  "points": [
+   "6 couches",
+   "18 serviettes"
+  ],
+  "seo_desc": "Des serviettes épaisses à 6 couches pensées pour les suites de couches, contre les fuites. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0BL5T4QF2",
+    "label": "Default Title",
+    "aed": 73.58,
+    "img": "https://m.media-amazon.com/images/I/61pPp7wFxsL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "frida-mom-mousse-perineale-hamamelis",
+  "title": "Frida Mom mousse périnéale à l'hamamélis, 150 ml",
+  "vendor": "Frida Mom",
+  "product_type": "Maman",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-soins-maman"
+  ],
+  "rayon": "rayon:bebe-soins-maman",
+  "sub": "sub:bb-maman",
+  "weight_g": 220,
+  "option": "Title",
+  "intro": "Une mousse fraîche à l'hamamélis pour soulager le périnée après l'accouchement ; elle se pose sur la serviette ou sur la zone sensible.",
+  "points": [
+   "Effet frais",
+   "À l'hamamélis"
+  ],
+  "seo_desc": "Une mousse fraîche à l'hamamélis pour soulager le périnée après l'accouchement ; elle se pose sur la serviette. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07THDSJKT",
+    "label": "Default Title",
+    "aed": 90.0,
+    "img": "https://m.media-amazon.com/images/I/616+reIJRRL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "palmers-creme-de-massage-vergetures-125-g",
+  "title": "Palmer's crème de massage anti-vergetures au beurre de cacao, 125 g",
+  "vendor": "Palmer's",
+  "product_type": "Maman",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-soins-maman"
+  ],
+  "rayon": "rayon:bebe-soins-maman",
+  "sub": "sub:bb-maman",
+  "weight_g": 170,
+  "option": "Title",
+  "intro": "Une crème riche au beurre de cacao et au karité qui assouplit la peau et aide à atténuer l'aspect des vergetures pendant et après la grossesse.",
+  "points": [
+   "Cacao et karité",
+   "Massage quotidien"
+  ],
+  "seo_desc": "Une crème riche au beurre de cacao et au karité qui assouplit la peau et aide à atténuer l'aspect des vergetur. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B004X8K93S",
+    "label": "Default Title",
+    "aed": 36.0,
+    "img": "https://m.media-amazon.com/images/I/51Mbu5t9CmL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "mustela-maternite-huile-vergetures-105-ml",
+  "title": "Mustela Maternité huile bio prévention vergetures, 105 ml",
+  "vendor": "Mustela",
+  "product_type": "Maman",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-soins-maman"
+  ],
+  "rayon": "rayon:bebe-soins-maman",
+  "sub": "sub:bb-maman",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Une huile à l'avocat et au maracuja qui améliore l'élasticité de la peau et aide à prévenir les vergetures. Compatible avec l'allaitement.",
+  "points": [
+   "100 % d'origine naturelle",
+   "Pendant et après la grossesse"
+  ],
+  "seo_desc": "Une huile à l'avocat et au maracuja qui améliore l'élasticité de la peau et aide à prévenir les vergetures. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0185ZIV20",
+    "label": "Default Title",
+    "aed": 71.66,
+    "img": "https://m.media-amazon.com/images/I/519U2aDRYOL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "traditional-medicinals-tisane-allaitement-16",
+  "title": "Traditional Medicinals tisane d'allaitement bio, 16 sachets",
+  "vendor": "Traditional Medicinals",
+  "product_type": "Maman",
+  "tags_base": [
+   "cat:bebe",
+   "concern:bebe",
+   "bebe",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:bb-maman",
+   "rayon:bebe-soins-maman"
+  ],
+  "rayon": "rayon:bebe-soins-maman",
+  "sub": "sub:bb-maman",
+  "weight_g": 90,
+  "option": "Title",
+  "intro": "Une infusion au fenouil et au fenugrec, sans caféine, traditionnellement consommée pendant l'allaitement. Demandez l'avis de votre médecin avant de la boire.",
+  "points": [
+   "Bio",
+   "Sans caféine"
+  ],
+  "seo_desc": "Une infusion au fenouil et au fenugrec, sans caféine, traditionnellement consommée pendant l'allaitement. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B000VK6FPS",
+    "label": "Default Title",
+    "aed": 30.5,
+    "img": "https://m.media-amazon.com/images/I/81KOtHVqxdL._AC_SL1500_.jpg"
+   }
+  ]
+ }
+]
