@@ -44,7 +44,7 @@ permissions:
   contents: read
 jobs:
   probe:
-    if: ${{ inputs.mode != 'create' && inputs.mode != 'publish' }}
+    if: ${{ inputs.mode != 'create' && inputs.mode != 'publish' && inputs.mode != 'shades' }}
     runs-on: ubuntu-latest
     timeout-minutes: 50
     strategy:
@@ -91,7 +91,7 @@ jobs:
   amz:
     # create: adds stock-sync/amz/selection.json as hidden drafts tagged epuise-auto; publish: puts on the Online Store the
     # selection products that the targeted check made ACTIVE.
-    if: ${{ inputs.mode == 'create' || inputs.mode == 'publish' }}
+    if: ${{ inputs.mode == 'create' || inputs.mode == 'publish' || inputs.mode == 'shades' }}
     runs-on: ubuntu-latest
     timeout-minutes: 50
     env:
@@ -106,8 +106,19 @@ jobs:
           python-version: "3.12"
       - run: pip install pillow
       - name: ${{ inputs.mode }} products
+        if: ${{ inputs.mode != 'shades' }}
         working-directory: stock-sync
         env:
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
           ONLY_HANDLES: ${{ inputs.handles }}
         run: python3 -I amz_create.py ${{ inputs.mode == 'publish' && 'publish' || '' }}
+      - name: shade photos
+        # terms = plan file under stock-sync/shades (shade_photos.py); dry_run writes the pictures without touching the shop.
+        if: ${{ inputs.mode == 'shades' }}
+        working-directory: stock-sync
+        env:
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+          ONLY_HANDLES: ${{ inputs.handles }}
+          PLAN: ${{ inputs.terms }}
+          PYTHONUNBUFFERED: "1"
+        run: python3 -I shade_photos.py "shades/$PLAN" out
