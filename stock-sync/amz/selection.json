@@ -46,7 +46,9 @@
    "rayon:complements-vitamines",
    "sub:cp-bienetre",
    "concern:omega-3",
-   "omega-3"
+   "omega-3",
+   "rayon:complements-omega3",
+   "sub:cp-omega3"
   ],
   "rayon": "rayon:complements-vitamines",
   "sub": "sub:cp-bienetre",
@@ -83,7 +85,9 @@
    "rayon:complements-vitamines",
    "sub:cp-bienetre",
    "concern:omega-3",
-   "omega-3"
+   "omega-3",
+   "rayon:complements-omega3",
+   "sub:cp-omega3"
   ],
   "rayon": "rayon:complements-vitamines",
   "sub": "sub:cp-bienetre",
@@ -120,7 +124,9 @@
    "rayon:complements-vitamines",
    "sub:cp-bienetre",
    "concern:omega-3",
-   "omega-3"
+   "omega-3",
+   "rayon:complements-omega3",
+   "sub:cp-omega3"
   ],
   "rayon": "rayon:complements-vitamines",
   "sub": "sub:cp-bienetre",
