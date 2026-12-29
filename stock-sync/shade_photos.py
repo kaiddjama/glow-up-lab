@@ -7,7 +7,8 @@ PLAN.json: {"products": [{"handle": "...", "variants": [
     {"sku": "B0...",            the variant (or "id": the variant gid when it has no SKU)
      "url": "https://...",      new source picture (brand packshot); absent = the variant's current photo
      "label": "330 Pecan",      text written under the product; "" = the source picture already names the shade
-     "rename": "330 Pecan"}     optional new option value
+     "rename": "330 Pecan",     optional new option value
+     "crop": [0, 0, 0.6, 1]}    optional, fractions of the source picture to keep
 ]}]}
 
 The new picture is a 1600 px pure-white square: the real packshot, and under it the shade name in large letters. Nothing is
@@ -47,12 +48,14 @@ def font(size):
         return ImageFont.load_default(size=size)
 
 
-def compose(raw, label):
+def compose(raw, label, crop=None):
     """Source picture -> 1600 px white square: the product trimmed of its empty margins, the shade name under it."""
     from PIL import Image, ImageChops, ImageDraw
     im = Image.open(io.BytesIO(raw)).convert("RGBA")
     flat = Image.new("RGB", im.size, (255, 255, 255))
     flat.paste(im, mask=im.getchannel("A"))
+    if crop:  # fractions of the source: [left, top, right, bottom], to leave out an icon or a badge beside the product
+        flat = flat.crop((int(crop[0] * flat.width), int(crop[1] * flat.height), int(crop[2] * flat.width), int(crop[3] * flat.height)))
     diff = ImageChops.difference(flat, Image.new("RGB", flat.size, (255, 255, 255))).convert("L")
     box = diff.point(lambda v: 255 if v > 4 else 0).getbbox()
     if box:
@@ -152,7 +155,7 @@ def product(entry, outdir, dry, log):
             errors += 1
             continue
         try:
-            data = compose(c.download(src), v.get("label", ""))
+            data = compose(c.download(src), v.get("label", ""), v.get("crop"))
         except (RuntimeError, OSError) as e:
             print("  picture error:", n["title"], e)
             errors += 1

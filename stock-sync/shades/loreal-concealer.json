@@ -80,6 +80,17 @@
      "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/322-ivory-2.jpg?w=1000",
      "label": "",
      "rename": "322 Ivory"
+    },
+    {
+     "sku": "B07MR3N2PK",
+     "label": "328 Biscuit",
+     "rename": "328 Biscuit",
+     "crop": [
+      0.2,
+      0.12,
+      0.57,
+      0.88
+     ]
     }
    ]
   }
