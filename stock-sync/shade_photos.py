@@ -6,6 +6,8 @@
 PLAN.json: {"products": [{"handle": "...", "variants": [
     {"sku": "B0...",            the variant (or "id": the variant gid when it has no SKU)
      "url": "https://...",      new source picture (brand packshot); absent = the variant's current photo
+     "urls": ["...", "..."],    or several pictures side by side (closed pack + swatch); an item can be
+                                {"url": ..., "crop": [...] or "circle": [x, y, r], "h": 0.45}
      "label": "330 Pecan",      text written under the product; "" = the source picture already names the shade
      "rename": "330 Pecan",     optional new option value
      "crop": [0, 0, 0.6, 1]}    optional, fractions of the source picture to keep
@@ -78,6 +80,46 @@ def compose(raw, label, crop=None):
     return out.getvalue()
 
 
+def side_by_side(raws, shapes=None):
+    """Several source pictures -> one white picture, left to right. Each is trimmed and scaled to the same height, or to
+    the part of that height its shape asks for ({"h": 0.45}: a colour swatch beside the product). {"circle": [x, y, r]}
+    (fractions of the source width, height, width) keeps a round sample of the real product colour."""
+    from PIL import Image, ImageDraw
+    parts = []
+    for raw, shape in zip(raws, shapes or [{}] * len(raws)):
+        if shape.get("circle"):
+            im = Image.open(io.BytesIO(raw)).convert("RGB")
+            x, y, r = shape["circle"][0] * im.width, shape["circle"][1] * im.height, shape["circle"][2] * im.width
+            im = im.crop((round(x - r), round(y - r), round(x + r), round(y + r))).resize((600, 600), Image.LANCZOS)
+            mask = Image.new("L", (2400, 2400), 0)
+            ImageDraw.Draw(mask).ellipse((8, 8, 2392, 2392), fill=255)
+            dot = Image.new("RGB", (600, 600), (255, 255, 255))
+            dot.paste(im, mask=mask.resize((600, 600), Image.LANCZOS))
+            im = dot
+        else:
+            im = Image.open(io.BytesIO(compose(raw, "", shape.get("crop")))).convert("RGB")
+            box = im.point(lambda v: 255 if v < 247 else 0).convert("L").point(lambda v: 255 if v else 0).getbbox()
+            im = im.crop(box) if box else im
+        h = round(1000 * shape.get("h", 1.0))
+        parts.append(im.resize((max(round(im.width * h / im.height), 1), h), Image.LANCZOS))
+    canvas = Image.new("RGB", (sum(p.width for p in parts) + 80 * (len(parts) - 1), 1000), (255, 255, 255))
+    x = 0
+    for p in parts:
+        canvas.paste(p, (x, (1000 - p.height) // 2))
+        x += p.width + 80
+    out = io.BytesIO()
+    canvas.save(out, "PNG")
+    return out.getvalue()
+
+
+def source(src):
+    """One url, or a list of urls and {"url": ..., shape keys} -> the source picture."""
+    if not isinstance(src, list):
+        return c.download(src)
+    shapes = [u if isinstance(u, dict) else {"url": u} for u in src]
+    return side_by_side([c.download(u["url"]) for u in shapes], shapes)
+
+
 def find_variant(prod, v):
     for n in prod["variants"]["nodes"]:
         if (v.get("id") and n["id"] == v["id"]) or (v.get("sku") and n["sku"] == v["sku"]):
@@ -146,18 +188,18 @@ def product(entry, outdir, dry, log):
             continue
         if v.get("rename"):
             renames[n["id"]] = v["rename"]
-        if "label" not in v and "url" not in v:
+        if "label" not in v and "url" not in v and "urls" not in v:
             continue
         old = (n["media"]["nodes"] or [None])[0]
         if PREFIX + key_of(n) in url_of(old):
             continue
-        src = v.get("url") or url_of(old)
+        src = v.get("urls") or v.get("url") or url_of(old)
         if not src:
             print("  no source picture:", n["title"])
             errors += 1
             continue
         try:
-            data = compose(c.download(src), v.get("label", ""), v.get("crop"))
+            data = compose(source(src), v.get("label", ""), v.get("crop"))
         except (RuntimeError, OSError) as e:
             print("  picture error:", n["title"], e)
             errors += 1

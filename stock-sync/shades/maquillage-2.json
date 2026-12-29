@@ -1,0 +1,1395 @@
+{
+ "products": [
+  {
+   "handle": "tirtir-mask-fit-ai-filter-cushion",
+   "variants": [
+    {
+     "sku": "B0FH6492N6",
+     "label": "28N Oat (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH64SJGF",
+     "label": "30N Rich Honey (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH63HJ8J",
+     "label": "33N Macchiato (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH6256JB",
+     "label": "34W Toffee (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH64NTD3",
+     "label": "37N Peanut Almond (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH5TLPFQ",
+     "label": "39W Caramel (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH647XPT",
+     "label": "43N Deep Cocoa (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH6454KB",
+     "label": "45W Chestnut (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH63DZ2J",
+     "label": "49N Deep Chestnut (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH649R2W",
+     "label": "51N Fudge (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH63RBFT",
+     "label": "24W Soft Beige (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH643VWJ",
+     "label": "25C Cool Taupe (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH641QXX",
+     "label": "25N Mocha (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH5TLWKT",
+     "label": "27C Cool Beige (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH63X1Z3",
+     "label": "27N Camel (mini 4,5 g)"
+    },
+    {
+     "sku": "B0F6CB3GGT",
+     "label": "29N Natural Beige (mini 4,5 g)"
+    },
+    {
+     "sku": "B0F6C9RL1Q",
+     "label": "22N Shell Beige (mini 4,5 g)"
+    },
+    {
+     "sku": "B0F6C9TD2L",
+     "label": "23N Sand (mini 4,5 g)",
+     "urls": [
+      "https://m.media-amazon.com/images/I/61vpfvJOwiL._AC_SL1500_.jpg",
+      {
+       "url": "https://m.media-amazon.com/images/I/61ue09fUc1L._AC_SL1080_.jpg",
+       "crop": [
+        0.112,
+        0.52,
+        0.25,
+        0.612
+       ],
+       "h": 0.3
+      }
+     ]
+    },
+    {
+     "sku": "B0F6C7YR28",
+     "label": "21C Cool Ivory (mini 4,5 g)"
+    },
+    {
+     "sku": "B0F6C8ZLYJ",
+     "label": "21N Ivory (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH648PMM",
+     "label": "21W Natural Ivory (mini 4,5 g)"
+    },
+    {
+     "sku": "B0F6C8KWDM",
+     "label": "17C Porcelain (mini 4,5 g)"
+    },
+    {
+     "sku": "B0F6C88JH3",
+     "label": "17N Vanilla (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH646982",
+     "label": "10C Shell (mini 4,5 g)"
+    },
+    {
+     "sku": "B0FH5TM25G",
+     "label": "11C Cool Rosy (mini 4,5 g)"
+    },
+    {
+     "sku": "B0F6C1K44T",
+     "label": "29N Natural Beige (18 g)"
+    },
+    {
+     "sku": "B0FH64LVGY",
+     "label": "25C Cool Taupe (18 g)"
+    },
+    {
+     "sku": "B0FH63G4TL",
+     "label": "55N Espresso (18 g)"
+    },
+    {
+     "sku": "B0F6C8MHJM",
+     "label": "22N Shell Beige (18 g)"
+    },
+    {
+     "sku": "B0F6C7ZCR3",
+     "label": "24N Latte (18 g)"
+    }
+   ]
+  },
+  {
+   "handle": "loreal-paris-infaillible-serum-teinte-24h",
+   "variants": [
+    {
+     "sku": "B0F2MQV796",
+     "label": "0.5-2 Très clair"
+    },
+    {
+     "sku": "B0F2MS618V",
+     "label": "2-3 Clair"
+    },
+    {
+     "sku": "B0F2MSCFMJ",
+     "label": "3-4 Clair à moyen"
+    },
+    {
+     "sku": "B0F2MQX83N",
+     "label": "1-2 Rosy Light",
+     "rename": "1-2 Rosy Light"
+    }
+   ]
+  },
+  {
+   "handle": "milani-conceal-perfect-longwear-concealer-5-ml",
+   "variants": [
+    {
+     "sku": "B07PQN297G",
+     "label": "Warm Beige"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-lock-and-go-cushion-fond-de-teint-mat",
+   "variants": [
+    {
+     "sku": "B0FKT36Q36",
+     "label": "Fair",
+     "url": "https://img.ltwebstatic.com/v4/j/dps/PS2026081915055/de12675057d87e50ec2910953843530e119d7359389f16965125719e341d29f5.jpg",
+     "crop": [
+      0.52,
+      0.31,
+      0.97,
+      0.67
+     ]
+    },
+    {
+     "sku": "B0FKSPCDDB",
+     "label": "Porcelain",
+     "url": "https://img.ltwebstatic.com/v4/j/dps/PS2026081912418/9dcc41656459824bdd1db6bc8f8c0ab032ebb1f600ae0e7aeb40ff8e21a5bb50.jpg",
+     "crop": [
+      0.52,
+      0.31,
+      0.97,
+      0.67
+     ]
+    },
+    {
+     "sku": "B0FKSYVPMG",
+     "label": "Shell",
+     "url": "https://img.ltwebstatic.com/v4/j/dps/PS2026081912417/e96fc7ccc081399b4ce85c56e0be605b830f94b29385dcb193fe9c179449229e.jpg",
+     "crop": [
+      0.52,
+      0.31,
+      0.97,
+      0.67
+     ]
+    },
+    {
+     "sku": "B0FKSQZRBW",
+     "label": "Sand",
+     "url": "https://img.ltwebstatic.com/v4/j/dps/PS2026081912409/b2f9f64d6fad4e35b6de27ce9d14a85d637a06ef8037126f74c8c6adc073f0ee.jpg",
+     "crop": [
+      0.52,
+      0.31,
+      0.97,
+      0.67
+     ]
+    },
+    {
+     "sku": "B0FKSTLCJV",
+     "label": "Bamboo",
+     "url": "https://img.ltwebstatic.com/v4/j/dps/PS2026081912411/371c94f795a53fc07767115980fe79f8581f42f17af9a4c3798bee2cc8fb69d4.jpg",
+     "crop": [
+      0.52,
+      0.31,
+      0.97,
+      0.67
+     ]
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-complexion-pro-fond-de-teint-mat",
+   "variants": [
+    {
+     "sku": "B0DL6BPVQS",
+     "label": "Fair"
+    },
+    {
+     "sku": "B0DL6D46NL",
+     "label": "Shell"
+    },
+    {
+     "sku": "B0DP7YKNHJ",
+     "label": "Nude"
+    },
+    {
+     "sku": "B0DL6D1SKM",
+     "label": "Golden",
+     "url": "https://img.ltwebstatic.com/v4/j/pi/2026/04/13/b9/1776073154a01b85719b78ec7c32f4f6b9d7f48c2c.jpg"
+    }
+   ]
+  },
+  {
+   "handle": "loreal-true-match-foundation-30-ml",
+   "variants": [
+    {
+     "sku": "B0BFRVQGXH",
+     "label": "N1 Light",
+     "rename": "N1 Light"
+    }
+   ]
+  },
+  {
+   "handle": "nyx-wonder-snatch-correcteur-liquide-3-ml",
+   "variants": [
+    {
+     "sku": "B0F33ZJLL4",
+     "label": "Neutral Beige",
+     "urls": [
+      "https://m.media-amazon.com/images/I/61JMoi6NOcL._AC_SL1500_.jpg",
+      {
+       "url": "https://m.media-amazon.com/images/I/61ObBLlfPnL._AC_SL1500_.jpg",
+       "h": 0.4
+      }
+     ]
+    },
+    {
+     "sku": "B0F33S1YNV",
+     "label": "Vanilla",
+     "urls": [
+      "https://m.media-amazon.com/images/I/61+zFd2+uAL._AC_SL1500_.jpg",
+      {
+       "url": "https://m.media-amazon.com/images/I/61FGbN+QmlL._AC_SL1500_.jpg",
+       "h": 0.4
+      }
+     ]
+    },
+    {
+     "sku": "B0F33XP59C",
+     "label": "Natural",
+     "urls": [
+      "https://m.media-amazon.com/images/I/616f5IfFFhL._AC_SL1500_.jpg",
+      {
+       "url": "https://m.media-amazon.com/images/I/61AVlkt8rJL._AC_SL1500_.jpg",
+       "h": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "handle": "nyx-make-em-wonder-fond-de-teint-mat-24h-30-ml",
+   "variants": [
+    {
+     "sku": "B0FZCBBG85",
+     "label": "06 Light",
+     "rename": "06 Light",
+     "url": "https://m.media-amazon.com/images/I/61hkh5CLjHL._AC_SL1500_.jpg"
+    },
+    {
+     "sku": "B0FZCJB8FM",
+     "label": "27 True Caramel",
+     "rename": "27 True Caramel",
+     "url": "https://m.media-amazon.com/images/I/61tFRzuT8CL._AC_SL1500_.jpg"
+    }
+   ]
+  },
+  {
+   "handle": "revlon-colorstay-foundation-peau-mixte-a-grasse-spf-15-30-ml",
+   "variants": [
+    {
+     "sku": "B0039UTV4E",
+     "label": "360 Golden Caramel"
+    }
+   ]
+  },
+  {
+   "handle": "essence-camouflage-matte-correcteur-8-ml",
+   "variants": [
+    {
+     "sku": "B0FK5MJ6D1",
+     "label": "100"
+    },
+    {
+     "sku": "B0FKC3YXHJ",
+     "label": "150"
+    },
+    {
+     "sku": "B0FK5KKR5R",
+     "label": "160"
+    }
+   ]
+  },
+  {
+   "handle": "essence-i-love-flawless-skin-correcteur-4-ml",
+   "variants": [
+    {
+     "sku": "B0CWJW7W6M",
+     "label": "40 Dark Beige"
+    },
+    {
+     "sku": "B0CWJZRKXC",
+     "label": "50 Light Sand"
+    }
+   ]
+  },
+  {
+   "handle": "catrice-hd-liquid-coverage-foundation-30-ml",
+   "variants": [
+    {
+     "sku": "B01LZT2C73",
+     "label": "020 Rose Beige"
+    },
+    {
+     "sku": "B01LXJ0GF3",
+     "label": "010 Light Beige",
+     "rename": "010 Light Beige"
+    },
+    {
+     "sku": "B01M1E53HL",
+     "label": "030 Sand Beige"
+    },
+    {
+     "sku": "B07LHJ87BS",
+     "label": "036 Hazelnut Beige"
+    },
+    {
+     "sku": "B07QCNVXRT",
+     "label": "080 Caramel Beige"
+    },
+    {
+     "sku": "B01M0FTSTL",
+     "label": "040 Warm Beige"
+    },
+    {
+     "sku": "B07LHJDNZM",
+     "label": "032 Nude Beige"
+    }
+   ]
+  },
+  {
+   "handle": "e-l-f-hydrating-camo-concealer",
+   "variants": [
+    {
+     "sku": "B07ZR1CQHP",
+     "label": "Fair Beige"
+    },
+    {
+     "sku": "B07ZR19DJC",
+     "label": "Light Beige"
+    },
+    {
+     "sku": "B07ZQZVMRW",
+     "label": "Light Ivory"
+    },
+    {
+     "sku": "B07ZR14WBZ",
+     "label": "Light Sand"
+    },
+    {
+     "sku": "B07ZR1DXGX",
+     "label": "Fair Warm"
+    },
+    {
+     "sku": "B085P3CCPQ",
+     "label": "Tan Sand"
+    },
+    {
+     "sku": "B085P2FRHT",
+     "label": "Tan Latte",
+     "rename": "Tan Latte"
+    },
+    {
+     "sku": "B07ZR18532",
+     "label": "Peach Medium"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-buttery-bliss-blush-stick",
+   "variants": [
+    {
+     "sku": "B0F1RZR7SS",
+     "label": "Hush Hush"
+    },
+    {
+     "sku": "B0F1STTL2J",
+     "label": "Rose Ritual"
+    },
+    {
+     "sku": "B0F1SGKPB6",
+     "label": "Painted Peony"
+    },
+    {
+     "sku": "B0F1SBRC34",
+     "label": "Guava Juice"
+    },
+    {
+     "sku": "B0F1S2GXHP",
+     "label": "Cherry Pick"
+    },
+    {
+     "sku": "B0F1SLQLZ2",
+     "label": "Love Cake"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-snatch-n-glow-highlighter-stick",
+   "variants": [
+    {
+     "sku": "B0CG3SW96T",
+     "label": "Vanilla Frost"
+    },
+    {
+     "sku": "B0CG3V1P1M",
+     "label": "Tea Cake"
+    },
+    {
+     "sku": "B0CG3WBV9Q",
+     "label": "Bellini Brunch"
+    }
+   ]
+  },
+  {
+   "handle": "summer-fridays-lip-butter-balm-15-g",
+   "variants": [
+    {
+     "sku": "B0CJ3C9BKV",
+     "label": "Sweet Mint"
+    },
+    {
+     "sku": "B09FYJWPDB",
+     "label": "Vanilla Beige"
+    },
+    {
+     "sku": "B0C42HJRBF",
+     "label": "Pink Sugar"
+    },
+    {
+     "sku": "B0C7WMJPFD",
+     "label": "Poppy"
+    },
+    {
+     "sku": "B0BYP81HN8",
+     "label": "Brown Sugar"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-mascara-2-en-1-volume-et-longueur-waterproof",
+   "variants": [
+    {
+     "sku": "B0BDQXZG41",
+     "label": "Waterproof Black",
+     "url": "https://m.media-amazon.com/images/I/61-Q178vndL._AC_SL1500_.jpg"
+    },
+    {
+     "sku": "B0DSKZ9SHR",
+     "label": "Waterproof Macchiato"
+    },
+    {
+     "sku": "B0GVX5J3X7",
+     "label": "Tubing Black"
+    },
+    {
+     "sku": "B0DSL3R8JW",
+     "label": "Waterproof Blue"
+    },
+    {
+     "sku": "B0DSL4MT26",
+     "label": "Waterproof Burgundy"
+    },
+    {
+     "sku": "B0C6KRJK7G",
+     "label": "Black lavable (non waterproof)"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-glow-bloom-highlighter-liquide-vanilla-frost",
+   "variants": [
+    {
+     "sku": "B0BHQQSX91",
+     "label": "Vanilla Frost",
+     "url": "https://m.media-amazon.com/images/I/31stsWfUllL._AC_SL1199_.jpg"
+    },
+    {
+     "sku": "B0BHQSPRDD",
+     "label": "Golden Shimmer"
+    },
+    {
+     "sku": "B0BHQPSBQ1",
+     "label": "Bellini Brunch"
+    }
+   ]
+  },
+  {
+   "handle": "e-l-f-putty-blush-10-g",
+   "variants": [
+    {
+     "sku": "B0947CYBHW",
+     "label": "Tahiti"
+    }
+   ]
+  },
+  {
+   "handle": "e-l-f-camo-liquid-blush-4-ml",
+   "variants": [
+    {
+     "sku": "B0CPFYGNR7",
+     "label": "Dusty Rosé"
+    },
+    {
+     "sku": "B0CPFVVRSY",
+     "label": "Coral Crush"
+    },
+    {
+     "sku": "B0CPFXYL97",
+     "label": "Peach Perfect"
+    },
+    {
+     "sku": "B0CPFX8Z72",
+     "label": "Comin' In Hot Pink"
+    },
+    {
+     "sku": "B0054KM1FS",
+     "label": "Pinky Promise"
+    }
+   ]
+  },
+  {
+   "handle": "maybelline-lifter-gloss-a-lacide-hyaluronique-5-4-ml",
+   "variants": [
+    {
+     "sku": "B082XRFVNN",
+     "label": "002 Ice",
+     "rename": "002 Ice"
+    },
+    {
+     "sku": "B08XXKNND2",
+     "label": "007 Amber",
+     "rename": "007 Amber"
+    },
+    {
+     "sku": "B08XXQSDTH",
+     "label": "005 Petal"
+    },
+    {
+     "sku": "B08HLSL2FV",
+     "label": "003 Moon",
+     "rename": "003 Moon"
+    },
+    {
+     "sku": "B08XXSYKL1",
+     "label": "009 Topaz",
+     "rename": "009 Topaz"
+    },
+    {
+     "sku": "B082XRC4DC",
+     "label": "006 Reef",
+     "rename": "006 Reef"
+    },
+    {
+     "sku": "B082XRRPK9",
+     "label": "004 Silk",
+     "rename": "004 Silk"
+    },
+    {
+     "sku": "B08XXRK9BS",
+     "label": "008 Stone",
+     "rename": "008 Stone"
+    }
+   ]
+  },
+  {
+   "handle": "nyx-stain-loud-encre-et-gloss-levres",
+   "variants": [
+    {
+     "sku": "B0HMD34SH1",
+     "label": "Bare-Ly Quiet"
+    },
+    {
+     "sku": "B0HMD2K3YX",
+     "label": "Mouth Off Magenta"
+    },
+    {
+     "sku": "B0HMCZWXCX",
+     "label": "On About Opal"
+    }
+   ]
+  },
+  {
+   "handle": "e-l-f-sheer-for-it-blush-tint-levres-joues",
+   "variants": [
+    {
+     "sku": "B0F3J6CWRW",
+     "label": "Orange Crush"
+    },
+    {
+     "sku": "B0F3J8RY35",
+     "label": "Pink Positive"
+    },
+    {
+     "sku": "B0F3J92Z7B",
+     "label": "Plums Up"
+    },
+    {
+     "sku": "B0F3J6W5KW",
+     "label": "Cherry Cola"
+    }
+   ]
+  },
+  {
+   "handle": "maybelline-superstay-teddy-tint-encre-levres",
+   "variants": [
+    {
+     "sku": "B0DHCSZFDM",
+     "label": "10 Current Mood"
+    },
+    {
+     "sku": "B0DH87QLNL",
+     "label": "15 Skinny Dip"
+    },
+    {
+     "sku": "B0DH86WKRM",
+     "label": "25 Baby Tee"
+    },
+    {
+     "sku": "B07M7WSD29",
+     "label": "30 Coquettish"
+    },
+    {
+     "sku": "B0DHY4R8T8",
+     "label": "55 Knee High"
+    }
+   ]
+  },
+  {
+   "handle": "maybelline-lifter-liner-crayon-levres",
+   "variants": [
+    {
+     "sku": "B0D231Y8CQ",
+     "label": "03 Player"
+    },
+    {
+     "sku": "B0D233VNQ7",
+     "label": "04 Out of Line"
+    },
+    {
+     "sku": "B0D23234TG",
+     "label": "05 On It"
+    },
+    {
+     "sku": "B0D2344JLH",
+     "label": "07 Big Lift"
+    },
+    {
+     "sku": "B0D22YFJ3G",
+     "label": "08 Fine Line"
+    },
+    {
+     "sku": "B0D231GZGK",
+     "label": "09 Peaking"
+    },
+    {
+     "sku": "B0D23393R5",
+     "label": "10 Main Character"
+    },
+    {
+     "sku": "B0FVFMZ98X",
+     "label": "11 Upstate"
+    }
+   ]
+  },
+  {
+   "handle": "nyx-hd-finishing-powder-8-g",
+   "variants": [
+    {
+     "sku": "B014WOHZES",
+     "label": "01 Translucent"
+    }
+   ]
+  },
+  {
+   "handle": "e-l-f-cream-glide-crayon-a-levres",
+   "variants": [
+    {
+     "sku": "B0CMY8MPN3",
+     "label": "Plum & Get It"
+    },
+    {
+     "sku": "B0CMYQBRTW",
+     "label": "Truth or Bare"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-pout-phresh-rouge-levres-couleur-changeante",
+   "variants": [
+    {
+     "sku": "B0DSP9CSZZ",
+     "label": "Avocado"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-hydra-jelly-pot-a-levres",
+   "variants": [
+    {
+     "sku": "B0F6CB37TN",
+     "label": "Fig Flirt"
+    },
+    {
+     "sku": "B0F6CKSX18",
+     "label": "Guava Glow"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-lip-dazzler-kit-paillettes-levres",
+   "variants": [
+    {
+     "sku": "B0CY36C6QC",
+     "label": "Red Carpet"
+    },
+    {
+     "sku": "B0CY3BYW73",
+     "label": "Center Stage"
+    },
+    {
+     "sku": "B0F9TMPVN1",
+     "label": "Curtain Call"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-glass-lock-gloss-effet-verre",
+   "variants": [
+    {
+     "sku": "B0G2XVCC25",
+     "label": "Hard Candy",
+     "url": "https://img.ltwebstatic.com/v4/j/pi/2025/10/22/4f/17611210354fbc52585bf2e58ba79862e22aeccc18.jpg"
+    },
+    {
+     "sku": "B0G2XVS8P9",
+     "label": "French Toast",
+     "url": "https://img.ltwebstatic.com/v4/j/pi/2025/10/22/e3/1761121023d0b07f232e6b01992d326cc03e9bba10.jpg"
+    },
+    {
+     "sku": "B0G2XX5WJN",
+     "label": "High Key",
+     "url": "https://img.ltwebstatic.com/v4/j/dps/PS202608285141/201eb0915ca95f142b664fca769107a50116965234f46f039e9d2af0f1714aeb.jpg"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-bold-booster-gloss-repulpant",
+   "variants": [
+    {
+     "sku": "B0DWRJFBPQ",
+     "label": "Honey Glaze"
+    },
+    {
+     "sku": "B0DWS4CS3D",
+     "label": "Rosé Veil"
+    },
+    {
+     "sku": "B0DWRKZ6QF",
+     "label": "Cherry Gleam"
+    },
+    {
+     "sku": "B0DWRYHGXJ",
+     "label": "Latte Luxe"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-true-stain-crayon-liquide-levres",
+   "variants": [
+    {
+     "sku": "B0H93MG9BW",
+     "label": "012 Bare Blush"
+    },
+    {
+     "sku": "B0H93GZ3S8",
+     "label": "010 Marvelous"
+    },
+    {
+     "sku": "B0H93VV4TL",
+     "label": "110 Pinky Promise"
+    },
+    {
+     "sku": "B0H93LNHK2",
+     "label": "112 Plum Sauce"
+    },
+    {
+     "sku": "B0H93B12BB",
+     "label": "505 But First, Coffee"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-line-to-shine-duo-peel-off-et-gloss",
+   "variants": [
+    {
+     "sku": "B0H416889G",
+     "label": "114 Pink Macaron"
+    },
+    {
+     "sku": "B0H416CZ2J",
+     "label": "113 Rose Latte"
+    },
+    {
+     "sku": "B0H41M3YPY",
+     "label": "110 Pinky Promise"
+    },
+    {
+     "sku": "B0H41BPRSP",
+     "label": "311 Berry Milkshake"
+    },
+    {
+     "sku": "B0H4167Y7Q",
+     "label": "515 Fig Cookie"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-tint-lock-gel-teinte-sourcils-peel-off",
+   "variants": [
+    {
+     "sku": "B0GFM6Q1JQ",
+     "label": "Taupe"
+    },
+    {
+     "sku": "B0GFM3F7TB",
+     "label": "Chocolate"
+    },
+    {
+     "sku": "B0GFLQ3K9M",
+     "label": "Ebony"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-microdefine-crayon-sourcils-ultra-fin",
+   "variants": [
+    {
+     "sku": "B0H1WCXLJ3",
+     "label": "Taupe"
+    },
+    {
+     "sku": "B0H1W2XW2R",
+     "label": "Chocolate"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-ez-glide-crayon-yeux-mat",
+   "variants": [
+    {
+     "sku": "B0DP4FFL9Z",
+     "label": "Noir"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-boldline-gel-liner-waterproof",
+   "variants": [
+    {
+     "sku": "B0GDCHCMP1",
+     "label": "Noir"
+    },
+    {
+     "sku": "B0GDDPPGNX",
+     "label": "Chocolat"
+    },
+    {
+     "sku": "B0GDF3389Z",
+     "label": "Bordeaux"
+    },
+    {
+     "sku": "B0GDD1LSB5",
+     "label": "Argent"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-sunkissed-highlighter-corps-et-visage",
+   "variants": [
+    {
+     "sku": "B0GFN1KYKQ",
+     "label": "Medusa"
+    },
+    {
+     "sku": "B0BL6K78QY",
+     "label": "Eros"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-fine-line-stylo-contour-nez-2-en-1",
+   "variants": [
+    {
+     "sku": "B0DT476DZ8",
+     "label": "Buff"
+    },
+    {
+     "sku": "B0GKMLJF8B",
+     "label": "05 Soft Tan"
+    },
+    {
+     "sku": "B0DT44T485",
+     "label": "Chestnut"
+    },
+    {
+     "sku": "B0DT4411LG",
+     "label": "Umber"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-squeeze-and-dot-blush-liquide-mat",
+   "variants": [
+    {
+     "sku": "B0HFHYDYT8",
+     "label": "001 Love Cake"
+    },
+    {
+     "sku": "B0HFJ3P14T",
+     "label": "009 Painted Peony"
+    },
+    {
+     "sku": "B0HFJ4NZJ5",
+     "label": "020 Knock Out"
+    },
+    {
+     "sku": "B0HFJ2DGXN",
+     "label": "032 Pink About You"
+    },
+    {
+     "sku": "B0HFJB7WYX",
+     "label": "213 Chili Rouge"
+    },
+    {
+     "sku": "B0HFHYQLS9",
+     "label": "406 Almond Brittle"
+    },
+    {
+     "sku": "B0HFJFSDBG",
+     "label": "504 Gray-tiful"
+    }
+   ]
+  },
+  {
+   "handle": "l-oreal-paris-telescopic-mascara-noir",
+   "variants": [
+    {
+     "sku": "B004BD107O",
+     "label": "Blackest Black"
+    }
+   ]
+  },
+  {
+   "handle": "e-l-f-power-grip-dewy-setting-spray-80-ml",
+   "variants": [
+    {
+     "sku": "B0CXQR14J3",
+     "label": "Transparent",
+     "rename": "Transparent"
+    },
+    {
+     "sku": "B0GVGCKV53",
+     "label": "Rose",
+     "rename": "Rose"
+    }
+   ]
+  },
+  {
+   "handle": "essence-hydra-kiss-huile-levres-brillante-4-ml",
+   "variants": [
+    {
+     "sku": "B0DQTS61L6",
+     "label": "08 Mocha Glow (Dark Nude)"
+    },
+    {
+     "sku": "B0C78H2YNQ",
+     "label": "03 Pink Champagne"
+    },
+    {
+     "sku": "B0DQTRTXFP",
+     "label": "06 Cranberry Is Back"
+    },
+    {
+     "sku": "B0FK5KS5CQ",
+     "label": "09 Cookie Sparkle"
+    },
+    {
+     "sku": "B0GJPLLZ7G",
+     "label": "11 Rosy Sparkle"
+    },
+    {
+     "sku": "B0C78DYNDN",
+     "label": "01 Kiss From A Rose"
+    },
+    {
+     "sku": "B0DQTTJ3FC",
+     "label": "07 Classy Glassy"
+    },
+    {
+     "sku": "B0GNJVJKX1",
+     "label": "102 Édition Eid"
+    },
+    {
+     "sku": "B0GNJ81LLR",
+     "label": "103 Édition Eid"
+    }
+   ]
+  },
+  {
+   "handle": "nyx-epic-wear-liner-stick",
+   "variants": [
+    {
+     "sku": "B08B23DG99",
+     "label": "All Time Olive"
+    },
+    {
+     "sku": "B08B22XWC2",
+     "label": "14 Periwinkle Pop"
+    },
+    {
+     "sku": "B08B23FD8F",
+     "label": "Magenta Shock"
+    }
+   ]
+  },
+  {
+   "handle": "revolution-loose-baking-powder-poudre-libre-32-g",
+   "variants": [
+    {
+     "sku": "B0D476D1F9",
+     "label": "Peach"
+    },
+    {
+     "sku": "B0D4752RVV",
+     "label": "Rose"
+    }
+   ]
+  },
+  {
+   "handle": "nyx-suede-matte-lip-liner-1-g",
+   "variants": [
+    {
+     "sku": "B07GXDD1FX",
+     "label": "Girl, Bye 58",
+     "rename": "Girl, Bye 58"
+    },
+    {
+     "sku": "B06WD76Q85",
+     "label": "Orange County 05"
+    },
+    {
+     "sku": "B07GXGC4BL",
+     "label": "STFU 65",
+     "rename": "STFU 65"
+    }
+   ]
+  },
+  {
+   "handle": "revolution-air-blur-rouge-levres-liquide-mat",
+   "variants": [
+    {
+     "sku": "B0DSWLY9L3",
+     "label": "Chauffeur Nude"
+    },
+    {
+     "sku": "B0DSWND86F",
+     "label": "Siren Brown Nude"
+    },
+    {
+     "sku": "B0DZP3P2WF",
+     "label": "Coco"
+    },
+    {
+     "sku": "B0DSWX79RP",
+     "label": "Cool Natural Nude"
+    }
+   ]
+  },
+  {
+   "handle": "nyx-buttermelt-stix-enlumineur-creme-stick",
+   "variants": [
+    {
+     "sku": "B0FZC9W25K",
+     "label": "1 Big Melt Energy"
+    },
+    {
+     "sku": "B0FZC99K5B",
+     "label": "4 My Melt Era"
+    }
+   ]
+  },
+  {
+   "handle": "revolution-relove-baby-tint-levres-joues",
+   "variants": [
+    {
+     "sku": "B0BS41MFP6",
+     "label": "Fuchsia"
+    }
+   ]
+  },
+  {
+   "handle": "essence-make-me-brow-eyebrow-gel-mascara-3-8-ml",
+   "variants": [
+    {
+     "sku": "B010T6Y2SU",
+     "label": "02 Browny Brows"
+    },
+    {
+     "sku": "B0DQTV5CX2",
+     "label": "07 Dark Browny Brows"
+    }
+   ]
+  },
+  {
+   "handle": "sally-hansen-good-kind-pure-vernis-a-ongles-vegane-10-ml",
+   "variants": [
+    {
+     "sku": "B08149568R",
+     "label": "Cherry Amore"
+    },
+    {
+     "sku": "B08148VFKJ",
+     "label": "Eco-Rose"
+    },
+    {
+     "sku": "B081FBSP9K",
+     "label": "Laven-Dear"
+    },
+    {
+     "sku": "B08148QQNQ",
+     "label": "White Tea"
+    }
+   ]
+  },
+  {
+   "handle": "essence-baby-got-glow-stick-illuminateur",
+   "variants": [
+    {
+     "sku": "B0FK5KPPLG",
+     "label": "10"
+    }
+   ]
+  },
+  {
+   "handle": "essence-hydra-kiss-encre-levres-4-ml",
+   "variants": [
+    {
+     "sku": "B0FK5KVNR9",
+     "label": "01 Nude"
+    },
+    {
+     "sku": "B0FK5PDC1D",
+     "label": "02 Vintage Rose"
+    },
+    {
+     "sku": "B0FKC34P3D",
+     "label": "04 Classy Red"
+    },
+    {
+     "sku": "B0FKC3SNQ9",
+     "label": "06 Berry Crush"
+    },
+    {
+     "sku": "B0FKC282YW",
+     "label": "07 Hazelnut Haze"
+    },
+    {
+     "sku": "B0FK5MBBT8",
+     "label": "Rosy Blossom"
+    }
+   ]
+  },
+  {
+   "handle": "essence-call-me-queen-mascara-effet-faux-cils",
+   "variants": [
+    {
+     "sku": "B0CQKHXLJ1",
+     "label": "Classique"
+    },
+    {
+     "sku": "B0D6NFNCGB",
+     "label": "Waterproof"
+    }
+   ]
+  },
+  {
+   "handle": "e-l-f-halo-glow-contour-beauty-wand",
+   "variants": [
+    {
+     "sku": "B0C6CFTB9D",
+     "label": "Medium/Tan"
+    },
+    {
+     "sku": "B0C6C8Q228",
+     "label": "Light/Medium"
+    }
+   ]
+  },
+  {
+   "handle": "essence-extreme-shine-gloss-volume-5-ml",
+   "variants": [
+    {
+     "sku": "B0D6NF1NRV",
+     "label": "13 Glazed Berry"
+    },
+    {
+     "sku": "B0FLPZNL2W",
+     "label": "16 Nude Sorbet"
+    }
+   ]
+  },
+  {
+   "handle": "essence-baby-got-blush-blush-5-5-g",
+   "variants": [
+    {
+     "sku": "B0D6NDR12R",
+     "label": "40 Sweets & Roses"
+    },
+    {
+     "sku": "B0D6NDLX36",
+     "label": "50"
+    }
+   ]
+  },
+  {
+   "handle": "essence-the-super-peptide-soin-levres-glossy-10-ml",
+   "variants": [
+    {
+     "sku": "B0DQ5C8QM8",
+     "label": "02 Pinkified!"
+    },
+    {
+     "sku": "B0GJQBTVT8",
+     "label": "05"
+    },
+    {
+     "sku": "B0GJQF5RS9",
+     "label": "06"
+    },
+    {
+     "sku": "B0DQ59KY5Z",
+     "label": "03 Brown",
+     "rename": "03 Brown"
+    }
+   ]
+  },
+  {
+   "handle": "essence-kajal-crayon-yeux",
+   "variants": [
+    {
+     "sku": "B0038E334K",
+     "label": "01 Black"
+    },
+    {
+     "sku": "B00SEEJGMC",
+     "label": "25 Feel the Mari-time"
+    },
+    {
+     "sku": "B08YFDKBZN",
+     "label": "30 Classic Blue"
+    }
+   ]
+  },
+  {
+   "handle": "essence-8h-matte-rouge-levres-liquide",
+   "variants": [
+    {
+     "sku": "B0BQZ3GG4P",
+     "label": "01 Cinnamon Spice"
+    },
+    {
+     "sku": "B0BQYYWZVS",
+     "label": "04 Rosy Nude"
+    },
+    {
+     "sku": "B0CJJQYHHG",
+     "label": "10 Deep Rust"
+    },
+    {
+     "sku": "B0CJJNTTMW",
+     "label": "11 Misty Rose"
+    },
+    {
+     "sku": "B0CJJPJVR2",
+     "label": "12"
+    },
+    {
+     "sku": "B0D6NDLX32",
+     "label": "16"
+    }
+   ]
+  },
+  {
+   "handle": "tirtir-prism-highlighter-duo",
+   "variants": [
+    {
+     "sku": "B0FWHKSRFV",
+     "label": "03 Purple Meteo"
+    },
+    {
+     "sku": "B0FWJBQH38",
+     "label": "02 Rosegold Solar"
+    },
+    {
+     "sku": "B0FWJ63K4C",
+     "label": "01 Champagne Halo"
+    }
+   ]
+  },
+  {
+   "handle": "huda-beauty-faux-filler-lip-gloss-3-9-ml",
+   "variants": [
+    {
+     "sku": "B0DLLH3JD3",
+     "label": "She Fire"
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-blur-in-a-bottle-poudre-libre-fixante",
+   "variants": [
+    {
+     "sku": "B0GGB6R1X1",
+     "label": "Translucent"
+    },
+    {
+     "sku": "B0GG9V3W8M",
+     "label": "Banana"
+    }
+   ]
+  }
+ ]
+}
