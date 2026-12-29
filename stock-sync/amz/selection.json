@@ -3066,7 +3066,7 @@
  },
  {
   "handle": "haakaa-tire-lait-silicone",
-  "title": "Haakaa tire-lait manuel en silicone",
+  "title": "Haakaa tire-lait manuel en silicone, 150 ml",
   "vendor": "Haakaa",
   "product_type": "Bébé",
   "tags_base": [
@@ -3081,7 +3081,7 @@
   ],
   "rayon": "rayon:bebe-allaitement",
   "sub": "sub:bb-maman",
-  "weight_g": 200,
+  "weight_g": 220,
   "option": "Contenance",
   "intro": "Un recueil-lait à ventouse qui récupère le lait du sein opposé pendant la tétée, sans pile ni câble. Silicone sans BPA.",
   "points": [
@@ -3090,13 +3090,6 @@
   ],
   "seo_desc": "Un recueil-lait à ventouse qui récupère le lait du sein opposé pendant la tétée, sans pile ni câble. Disponible chez Aimé Essentials à Djibouti.",
   "variants": [
-   {
-    "asin": "B01F8W7CF0",
-    "label": "100 ml",
-    "aed": 89.0,
-    "img": "https://m.media-amazon.com/images/I/613of6iN-HL._AC_SL1204_.jpg",
-    "weight_g": 200
-   },
    {
     "asin": "B07DJ1F97S",
     "label": "150 ml",
