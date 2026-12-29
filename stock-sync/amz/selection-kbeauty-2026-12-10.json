@@ -1,0 +1,187 @@
+[
+ {
+  "handle": "medicube-no-cast-just-dew-pdrn-serum-solaire-spf50-50-ml",
+  "title": "Medicube No Cast Just Dew sérum solaire au PDRN SPF 50, 50 ml",
+  "vendor": "Medicube",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:solaire",
+   "solaire",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-solaires",
+   "sub:kb-solaires",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-solaires",
+  "sub": "sub:kb-solaires",
+  "weight_g": 130,
+  "option": "Title",
+  "intro": "Un sérum solaire SPF 50 à la texture fluide, qui ne laisse aucune trace blanche, même sur peau mate à foncée. Appliquez-le en dernière étape de la routine du matin, environ 30 minutes avant de sortir.",
+  "points": [
+   "Protection SPF 50, sans trace blanche",
+   "PDRN, panthénol et centella pour hydrater et apaiser",
+   "Fini frais, non gras, se porte sous le maquillage"
+  ],
+  "seo_desc": "Un sérum solaire SPF 50 à la texture fluide, qui ne laisse aucune trace blanche, même sur peau mate à foncée. Appliquez-le en dernière étape de la routine du matin, environ 30 minutes avant de sortir. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GQ2Q4QYP",
+    "label": "Default Title",
+    "aed": 55.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/be5955b6e187a6f2b65bc1da999ca536afb54248/tmp-photos/B0GQ2Q4QYP.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "medicube-collagen-milky-glow-masque-peel-off-75-ml",
+  "title": "Medicube Collagen Milky Glow masque peel-off éclat, 75 ml",
+  "vendor": "Medicube",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:eclat",
+   "eclat",
+   "concern:taches",
+   "taches",
+   "nouveau",
+   "rayon:k-beaute-masques",
+   "sub:kb-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-masques",
+  "sub": "sub:kb-masques",
+  "weight_g": 150,
+  "option": "Title",
+  "intro": "Un masque peel-off au collagène, à la niacinamide et au glutathion, qui laisse la peau lisse et lumineuse en 20 minutes. Appliquez une couche sur peau propre, laissez poser 20 minutes puis retirez le film, sans rincer.",
+  "points": [
+   "Collagène, niacinamide et glutathion pour un teint plus uniforme",
+   "Utilisable matin ou soir, prêt en 20 minutes",
+   "Aucun rinçage nécessaire"
+  ],
+  "seo_desc": "Un masque peel-off au collagène, à la niacinamide et au glutathion, qui laisse la peau lisse et lumineuse en 20 minutes. Appliquez une couche sur peau propre, laissez poser 20 minutes puis retirez le film, sans rincer. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FLQ3DCH2",
+    "label": "Default Title",
+    "aed": 49.98,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/be5955b6e187a6f2b65bc1da999ca536afb54248/tmp-photos/B0FLQ3DCH2.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "beplain-matcha-catechin-creme-anti-taches-20-ml",
+  "title": "beplain Matcha Catechin crème ciblée anti-taches, 20 ml",
+  "vendor": "beplain",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:taches",
+   "taches",
+   "concern:eclat",
+   "eclat",
+   "nouveau",
+   "rayon:k-beaute-cremes",
+   "sub:kb-cremes",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-cremes",
+  "sub": "sub:kb-cremes",
+  "weight_g": 60,
+  "option": "Title",
+  "intro": "Une crème ciblée à la niacinamide 5 % et à l'acide tranexamique 1 %, pour estomper les taches brunes et les marques laissées par les boutons. Appliquez une petite quantité sur les zones concernées, le soir, après le sérum.",
+  "points": [
+   "Niacinamide 5 % et acide tranexamique 1 % contre les taches",
+   "Extrait de matcha antioxydant qui apaise les rougeurs",
+   "Texture qui reste en place, pour une application précise"
+  ],
+  "seo_desc": "Une crème ciblée à la niacinamide 5 % et à l'acide tranexamique 1 %, pour estomper les taches brunes et les marques laissées par les boutons. Appliquez une petite quantité sur les zones concernées, le soir, après le sérum. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0G2B2DPBP",
+    "label": "Default Title",
+    "aed": 29.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/be5955b6e187a6f2b65bc1da999ca536afb54248/tmp-photos/B0G2B2DPBP.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "haruharu-wonder-black-rice-probiotics-barrier-essence-120-ml",
+  "title": "Haruharu Wonder Black Rice Probiotics essence barrière, 120 ml",
+  "vendor": "Haruharu Wonder",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:sensible",
+   "sensible",
+   "nouveau",
+   "rayon:k-beaute-serums-ampoules",
+   "sub:kb-serums",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-serums-ampoules",
+  "sub": "sub:kb-serums",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Une essence laiteuse au riz noir, aux probiotiques et aux céramides, qui renforce la barrière de la peau et laisse un toucher doux. Appliquez-la après le toner, matin et soir, en tapotant jusqu'à absorption.",
+  "points": [
+   "Céramides, cholestérol et acides gras pour une peau plus résistante",
+   "Riz noir et probiotiques pour apaiser",
+   "Texture laiteuse, non collante"
+  ],
+  "seo_desc": "Une essence laiteuse au riz noir, aux probiotiques et aux céramides, qui renforce la barrière de la peau et laisse un toucher doux. Appliquez-la après le toner, matin et soir, en tapotant jusqu'à absorption. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0D95M72BF",
+    "label": "Default Title",
+    "aed": 46.16,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/be5955b6e187a6f2b65bc1da999ca536afb54248/tmp-photos/B0D95M72BF.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "axis-y-txa-2-5-creme-eclat-anti-taches-50-ml",
+  "title": "AXIS-Y TXA 2,5 % crème éclat anti-taches, 50 ml",
+  "vendor": "AXIS-Y",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:taches",
+   "taches",
+   "concern:eclat",
+   "eclat",
+   "nouveau",
+   "rayon:k-beaute-cremes",
+   "sub:kb-cremes",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-cremes",
+  "sub": "sub:kb-cremes",
+  "weight_g": 130,
+  "option": "Title",
+  "intro": "Une crème hydratante à l'acide tranexamique 2,5 %, à la niacinamide et au glutathion, pensée pour les taches brunes et le teint irrégulier. Appliquez-la matin et soir sur peau propre, et protégez-vous du soleil la journée.",
+  "points": [
+   "Acide tranexamique 2,5 % et niacinamide contre les taches",
+   "Glutathion pour un teint plus lumineux",
+   "Formule vegan, texture crème légère"
+  ],
+  "seo_desc": "Une crème hydratante à l'acide tranexamique 2,5 %, à la niacinamide et au glutathion, pensée pour les taches brunes et le teint irrégulier. Appliquez-la matin et soir sur peau propre, et protégez-vous du soleil la journée. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0G33FSY2F",
+    "label": "Default Title",
+    "aed": 45.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/be5955b6e187a6f2b65bc1da999ca536afb54248/tmp-photos/B0G33FSY2F.jpg"
+   }
+  ]
+ }
+]
