@@ -43,7 +43,7 @@ STAGED_M = """mutation($i:[StagedUploadInput!]!){ stagedUploadsCreate(input:$i){
 
 def html(p):
     items = "".join(f"<li>{x}</li>" for x in p["points"])
-    return f"<p>{p['intro']}</p><ul>{items}</ul>"
+    return f"{p.get('red', '')}<p>{p['intro']}</p><ul>{items}</ul>"
 
 
 def white_square(raw, crop=None, wipe=None):
@@ -317,6 +317,9 @@ def main():
                 {"namespace": "internal", "key": "cost_aed", "type": "number_decimal", "value": f"{p['variants'][0]['aed']:.2f}"},
                 {"namespace": "internal", "key": "weight_g", "type": "number_integer", "value": str(p["weight_g"])},
                 {"namespace": "global", "key": "description_tag", "type": "string", "value": p["seo_desc"]}]}
+        if len({v.get("weight_g", p["weight_g"]) for v in p["variants"]}) > 1:
+            # sizes with different weights: the robots must price each one with its own variant weight
+            inp["metafields"] = [m for m in inp["metafields"] if m["key"] != "weight_g"]
         res = s.gql(SET_M, {"input": inp})["productSet"]
         if res["userErrors"]:
             errors += 1
