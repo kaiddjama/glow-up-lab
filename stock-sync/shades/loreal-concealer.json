@@ -1,0 +1,87 @@
+{
+ "products": [
+  {
+   "handle": "loreal-paris-infaillible-more-than-concealer-anti-cernes-11-ml",
+   "variants": [
+    {
+     "sku": "B07MD5CN7M",
+     "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/331-latte-2.jpg?w=1000",
+     "label": "",
+     "rename": "331 Latte"
+    },
+    {
+     "sku": "B07MNL9JKS",
+     "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/326-vanilla-2.jpg?w=1000",
+     "label": "",
+     "rename": "326 Vanilla"
+    },
+    {
+     "sku": "B07MDK7FZR",
+     "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/329-cashew-2.jpg?w=1000",
+     "label": "",
+     "rename": "329 Cashew"
+    },
+    {
+     "sku": "B07M9KFD78",
+     "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/330-pecan-2.jpg?w=1000",
+     "label": "",
+     "rename": "330 Pecan"
+    },
+    {
+     "sku": "B07MD5BLVP",
+     "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/327-cashmere-2.jpg?w=1000",
+     "label": "",
+     "rename": "327 Cashmere"
+    },
+    {
+     "sku": "B09RQ6C54M",
+     "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/328-5-creme-brulee-2.jpg?w=1000",
+     "label": "",
+     "rename": "328.5 Crème Brûlée"
+    },
+    {
+     "sku": "B07MR214BC",
+     "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/320-porcelain-2.jpg?w=1000",
+     "label": "",
+     "rename": "320 Porcelain"
+    },
+    {
+     "sku": "B007P4ZGPI",
+     "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/328-linen-2.jpg?w=1000",
+     "label": "",
+     "rename": "328 Linen"
+    },
+    {
+     "sku": "B07N4CVQZC",
+     "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/324-oatmeal-2.jpg?w=1000",
+     "label": "",
+     "rename": "324 Oatmeal"
+    },
+    {
+     "sku": "B07M9KG789",
+     "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/332-amber-2.jpg?w=1000",
+     "label": "",
+     "rename": "332 Amber"
+    },
+    {
+     "sku": "B07N3Y6QZ7",
+     "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/323-fawn-2.jpg?w=1000",
+     "label": "",
+     "rename": "323 Fawn"
+    },
+    {
+     "sku": "B07MR3SZ8D",
+     "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/325-bisque-2.jpg?w=1000",
+     "label": "",
+     "rename": "325 Bisque"
+    },
+    {
+     "sku": "B07MNLBYJ4",
+     "url": "https://www.loreal-paris.co.uk/-/media/project/loreal/brand-sites/oap/emea/uk/uk-local-content/products/make-up/feb-2023/322-ivory-2.jpg?w=1000",
+     "label": "",
+     "rename": "322 Ivory"
+    }
+   ]
+  }
+ ]
+}
