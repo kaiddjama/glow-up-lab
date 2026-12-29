@@ -54,10 +54,12 @@ def compose(raw, label, crop=None):
     im = Image.open(io.BytesIO(raw)).convert("RGBA")
     flat = Image.new("RGB", im.size, (255, 255, 255))
     flat.paste(im, mask=im.getchannel("A"))
+    r, g, b = flat.split()  # near-white backgrounds (Amazon: 247-255) become pure white, as in amz_create.white_square
+    flat.paste((255, 255, 255), mask=ImageChops.darker(ImageChops.darker(r, g), b).point(lambda v: 255 if v >= 247 else 0))
     if crop:  # fractions of the source: [left, top, right, bottom], to leave out an icon or a badge beside the product
         flat = flat.crop((int(crop[0] * flat.width), int(crop[1] * flat.height), int(crop[2] * flat.width), int(crop[3] * flat.height)))
     diff = ImageChops.difference(flat, Image.new("RGB", flat.size, (255, 255, 255))).convert("L")
-    box = diff.point(lambda v: 255 if v > 4 else 0).getbbox()
+    box = diff.point(lambda v: 255 if v > 8 else 0).getbbox()
     if box:
         flat = flat.crop((max(box[0] - 8, 0), max(box[1] - 8, 0), min(box[2] + 8, flat.width), min(box[3] + 8, flat.height)))
     area_h = 1290 if label else 1480
