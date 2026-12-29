@@ -114,7 +114,8 @@ def upload(data, name):
 
 def photo_file(p, v):
     raw = download(v["img"])
-    return {"originalSource": upload(white_square(raw, v.get("crop"), v.get("wipe")), f"{v['asin']}.jpg"), "alt": f"{p['title']} - {v['label']}",
+    data = raw if v.get("ready") else white_square(raw, v.get("crop"), v.get("wipe"))  # ready: square already made and checked
+    return {"originalSource": upload(data, v.get("file") or f"{v['asin']}.jpg"), "alt": f"{p['title']} - {v['label']}",
             "contentType": "IMAGE"}
 
 
