@@ -36,6 +36,7 @@ PRODUCT_Q = """query($q:String!){ products(first:2, query:$q){ nodes{ id handle 
   media(first:250){ nodes{ id alt status ... on MediaImage { image{ url } } } }
   variants(first:250){ nodes{ id sku title selectedOptions{ name value }
     media(first:5){ nodes{ id ... on MediaImage { image{ url } } } } } } } } }"""
+MEDIA_Q = """query($id:ID!){ product(id:$id){ media(first:250){ nodes{ id alt status } } } }"""  # 100 is too few for a long range
 DETACH_M = """mutation($p:ID!,$m:[ProductVariantDetachMediaInput!]!){ productVariantDetachMedia(productId:$p, variantMedia:$m){
   userErrors{ field message } } }"""
 REORDER_M = """mutation($p:ID!,$m:[MoveInput!]!){ productReorderMedia(id:$p, moves:$m){ mediaUserErrors{ field message } } }"""
@@ -138,7 +139,7 @@ def key_of(n):
 def wait_ready(pid, before, alts):
     new = {}
     for _ in range(80):
-        nodes = s.gql(c.MEDIA_Q, {"id": pid})["product"]["media"]["nodes"]
+        nodes = s.gql(MEDIA_Q, {"id": pid})["product"]["media"]["nodes"]
         new = {m["alt"]: m for m in nodes if m["id"] not in before}
         if all(a in new and new[a]["status"] in ("READY", "FAILED") for a in alts):
             break
@@ -212,6 +213,14 @@ def product(entry, outdir, dry, log):
     if dry:
         print(f"  DRY RUN: {len(todo)} pictures, {len(renames)} names")
         return errors
+    used = {m["id"] for n in prod["variants"]["nodes"] for m in n["media"]["nodes"]}
+    orphans = [m["id"] for m in prod["media"]["nodes"] if "/" + PREFIX in url_of(m) and m["id"] not in used]
+    if orphans:  # pictures uploaded by a run that stopped before linking them: off the page, kept in Files
+        errs = s.gql(UNLINK_M, {"f": [{"id": i, "referencesToRemove": [prod["id"]]} for i in orphans]})["fileUpdate"]["userErrors"]
+        if errs:
+            print("  old picture removal error:", errs)
+        print(f"  {len(orphans)} unlinked pictures removed")
+        prod["media"]["nodes"] = [m for m in prod["media"]["nodes"] if m["id"] not in orphans]
     if todo:
         media, alts = [], []
         for v, n, old, name, data in todo:
