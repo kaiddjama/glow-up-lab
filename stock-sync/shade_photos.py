@@ -158,7 +158,7 @@ def rename(prod, wanted, log):
             new = wanted.get(n["id"])
             old = next((x["value"] for x in n["selectedOptions"] if x["name"] == o["name"]), None)
             if new and old and new != old and len(prod["options"]) == 1:
-                if new in ids:
+                if new in ids or new in (upd.values()):  # two variants of one shade would reject the whole call
                     print(f"  name already used, not renamed: {old} -> {new}")
                     continue
                 upd[ids[old]] = new
