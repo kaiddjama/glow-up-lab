@@ -5,19 +5,23 @@
    "variants": [
     {
      "sku": "B09FK3GC8Q",
-     "label": "23N Sand"
+     "label": "23N Sand",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/61qTF4jpE2L._AC_SL1500.jpg?v=1792824488"
     },
     {
      "sku": "B0DG2KTXNW",
-     "label": "24N Latte Macchiato"
+     "label": "24N Latte Macchiato",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/61sqng_KbXL._AC_SL1500.jpg?v=1792824815"
     },
     {
      "sku": "B0DG2L1WD7",
-     "label": "29N Natural Beige"
+     "label": "29N Natural Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/71UyOmpbZoL._AC_SL1500.jpg?v=1792824815"
     },
     {
      "sku": "B0DG2KX7WH",
-     "label": "27N Camel"
+     "label": "27N Camel",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DG2KX7WH.jpg?v=1798140791"
     }
    ]
   },
@@ -26,7 +30,8 @@
    "variants": [
     {
      "sku": "B0DGD5BP3S",
-     "label": "220N Custard"
+     "label": "220N Custard",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/huda-beauty-easy-blur-natural-airbrush-foundation-30-ml-220n-custard.jpg?v=1792131768"
     }
    ]
   },
@@ -35,19 +40,23 @@
    "variants": [
     {
      "sku": "B0CG952Y9P",
-     "label": "Honey"
+     "label": "Honey",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-skin-focus-fond-de-teint-poudre-honey_ef9a6178-e1cd-44f9-b51a-b0fb7c18a1e7.jpg?v=1792130270"
     },
     {
      "sku": "B0CG4GL7GB",
-     "label": "Sand"
+     "label": "Sand",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-skin-focus-fond-de-teint-poudre-sand_7fad8c1d-9c4d-420d-8b1e-7703701b88ab.jpg?v=1792131003"
     },
     {
      "sku": "B0CG4GZD6Q",
-     "label": "Peach"
+     "label": "Peach",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-skin-focus-fond-de-teint-poudre-peach.jpg?v=1792131195"
     },
     {
      "sku": "B0C8887LPD",
-     "label": "Nude"
+     "label": "Nude",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-skin-focus-fond-de-teint-poudre-nude.jpg?v=1792131195"
     }
    ]
   },
@@ -56,43 +65,52 @@
    "variants": [
     {
      "sku": "B01JQ1T1E4",
-     "label": "03 Fair"
+     "label": "03 Fair",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-instant-age-rewind-eraser-concealer-6-8-ml-03-fair.jpg?v=1792130460"
     },
     {
      "sku": "B06Y442VV3",
-     "label": "06 Neutraliser"
+     "label": "06 Neutraliser",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-instant-age-rewind-eraser-concealer-6-8-ml-06-neutraliser.jpg?v=1792130639"
     },
     {
      "sku": "B00JR76TKW",
-     "label": "01 Light"
+     "label": "01 Light",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-instant-age-rewind-eraser-concealer-6-8-ml-01-light.jpg?v=1792130639"
     },
     {
      "sku": "B07CT32WPL",
-     "label": "07 Sand"
+     "label": "07 Sand",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-instant-age-rewind-eraser-concealer-6-8-ml-07-sand.jpg?v=1792130639"
     },
     {
      "sku": "B07CS41GPS",
      "label": "08 Buff",
-     "rename": "08 Buff"
+     "rename": "08 Buff",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-instant-age-rewind-eraser-concealer-6-8-ml-buff.jpg?v=1792130639"
     },
     {
      "sku": "B06Y3T2GQK",
      "label": "04 Honey",
-     "rename": "04 Honey"
+     "rename": "04 Honey",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-instant-age-rewind-eraser-concealer-6-8-ml-honey-04.jpg?v=1792130639"
     },
     {
      "sku": "B00JR76S2Q",
      "label": "02 Nude",
-     "rename": "02 Nude"
+     "rename": "02 Nude",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-instant-age-rewind-eraser-concealer-6-8-ml-nude.jpg?v=1792130640"
     },
     {
      "sku": "B07CT2NSCH",
      "label": "10 Caramel",
-     "rename": "10 Caramel"
+     "rename": "10 Caramel",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-instant-age-rewind-eraser-concealer-6-8-ml-caramel.jpg?v=1792130639"
     },
     {
      "sku": "B07G91H6S8",
-     "label": "13 Cocoa"
+     "label": "13 Cocoa",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-instant-age-rewind-eraser-concealer-6-8-ml-medium-warm.jpg?v=1792130640"
     }
    ]
   },
@@ -272,7 +290,8 @@
    "variants": [
     {
      "sku": "B0C78G31F9",
-     "label": "30 Dark Porcelain"
+     "label": "30 Dark Porcelain",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0C78G31F9_4ac6324a-4769-421a-a463-88d0db7e6310.jpg?v=1794739741"
     }
    ]
   },
@@ -281,15 +300,18 @@
    "variants": [
     {
      "sku": "B09FY7P2PY",
-     "label": "020 Light"
+     "label": "020 Light",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/rimmel-kind-free-hydrating-concealer-7-ml-020-light.jpg?v=1792130635"
     },
     {
      "sku": "B09FY8178C",
-     "label": "030 Medium"
+     "label": "030 Medium",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/rimmel-kind-free-hydrating-concealer-7-ml-beige.jpg?v=1792130635"
     },
     {
      "sku": "B09FY8JHYQ",
-     "label": "050 Rich"
+     "label": "050 Rich",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/rimmel-kind-free-hydrating-concealer-7-ml-050-rich.jpg?v=1792130636"
     }
    ]
   },
@@ -298,19 +320,23 @@
    "variants": [
     {
      "sku": "B07192TMMV",
-     "label": "Soft Ivory"
+     "label": "Soft Ivory",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/wet-n-wild-photo-focus-foundation-30-ml-soft-ivory.jpg?v=1792130808"
     },
     {
      "sku": "B0713WZH8K",
-     "label": "Classic Beige"
+     "label": "Classic Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/wet-n-wild-photo-focus-foundation-30-ml-classic-beige.jpg?v=1792131706"
     },
     {
      "sku": "B0797JRFRC",
-     "label": "Desert Beige"
+     "label": "Desert Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/wet-n-wild-photo-focus-foundation-30-ml-desert-beige.jpg?v=1792131707"
     },
     {
      "sku": "B071NLR7PN",
-     "label": "Golden Beige"
+     "label": "Golden Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/wet-n-wild-photo-focus-foundation-30-ml-golden-beige.jpg?v=1792131706"
     }
    ]
   },
@@ -319,28 +345,34 @@
    "variants": [
     {
      "sku": "B07ZR1CQHS",
-     "label": "Light Ivory"
+     "label": "Light Ivory",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07ZR1CQHS_30c33ff1-f7ba-4fd2-b9ce-1fc7f1af3bd9.jpg?v=1794739234"
     },
     {
      "sku": "B07V78WB6B",
-     "label": "Light Sand"
+     "label": "Light Sand",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07V78WB6B_f2f19d5d-8444-4948-81c9-2f017e9d319f.jpg?v=1794739234"
     },
     {
      "sku": "B07MWSRNQB",
-     "label": "Light Peach"
+     "label": "Light Peach",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07MWSRNQB_60c1edb7-526e-4e5d-8f31-a088b70a403c.jpg?v=1794739234"
     },
     {
      "sku": "B08LHGJW76",
-     "label": "Tan Neutral"
+     "label": "Tan Neutral",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B08LHGJW76_08f6df9c-d424-46be-b90b-e9688277b692.jpg?v=1794739234"
     },
     {
      "sku": "B07ZVWYPG6",
-     "label": "Tan Sand"
+     "label": "Tan Sand",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07ZVWYPG6_c34646f4-6179-4e82-bdf7-41243e1f1b30.jpg?v=1794739234"
     },
     {
      "sku": "B07MWTLT64",
      "label": "Medium Beige",
-     "rename": "Medium Beige"
+     "rename": "Medium Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07MWTLT64.jpg?v=1797875038"
     }
    ]
   },
@@ -349,75 +381,93 @@
    "variants": [
     {
      "sku": "B0DSBX9Y8K",
-     "label": "06 Honey Nut (mini 1,77 ml)"
+     "label": "06 Honey Nut (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51X-zu5gFBL._AC_SL1080.jpg?v=1792824488"
     },
     {
      "sku": "B0DSBVZVH7",
-     "label": "08 Summer Pumpkin (mini 1,77 ml)"
+     "label": "08 Summer Pumpkin (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/510No-AoqdL._AC_SL1080.jpg?v=1792824488"
     },
     {
      "sku": "B0DSBWFP5S",
-     "label": "05 Scotch Shot (mini 1,77 ml)"
+     "label": "05 Scotch Shot (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51FrC4F5VvL._AC_SL1080.jpg?v=1792824489"
     },
     {
      "sku": "B0DSBWV59L",
-     "label": "03 Sand Mond (mini 1,77 ml)"
+     "label": "03 Sand Mond (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51o89xQitRL._AC_SL1080.jpg?v=1792824488"
     },
     {
      "sku": "B0DSBTBZQ9",
-     "label": "02 Merry Coral (mini 1,77 ml)"
+     "label": "02 Merry Coral (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51xdS9rjMEL._AC_SL1080.jpg?v=1792824488"
     },
     {
      "sku": "B0DSBWW7Z1",
-     "label": "01 Mauve Rose (mini 1,77 ml)"
+     "label": "01 Mauve Rose (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51f3Dcq7eTL._AC_SL1080.jpg?v=1792824488"
     },
     {
      "sku": "B0DSBTRD2P",
-     "label": "07 Cassis Plum (mini 1,77 ml)"
+     "label": "07 Cassis Plum (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DSBTRD2P.jpg?v=1797875013"
     },
     {
      "sku": "B0DSBVQR8T",
-     "label": "04 Fig Peach (mini 1,77 ml)"
+     "label": "04 Fig Peach (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DSBVQR8T.jpg?v=1797875013"
     },
     {
      "sku": "B0D4TSYF8G",
-     "label": "01 Mauve Rose (4 g)"
+     "label": "01 Mauve Rose (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D4TSYF8G.jpg?v=1798140749"
     },
     {
      "sku": "B0D798SFDS",
-     "label": "02 Merry Coral (4 g)"
+     "label": "02 Merry Coral (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D798SFDS.jpg?v=1798140749"
     },
     {
      "sku": "B0D799Y4QC",
-     "label": "03 Sand Mond (4 g)"
+     "label": "03 Sand Mond (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D799Y4QC.jpg?v=1798140749"
     },
     {
      "sku": "B0D79BV8N6",
-     "label": "04 Fig Peach (4 g)"
+     "label": "04 Fig Peach (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D79BV8N6.jpg?v=1798140749"
     },
     {
      "sku": "B0D79BNKDN",
-     "label": "05 Scotch Shot (4 g)"
+     "label": "05 Scotch Shot (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D79BNKDN.jpg?v=1798140749"
     },
     {
      "sku": "B0D799SG7B",
-     "label": "06 Honey Nut (4 g)"
+     "label": "06 Honey Nut (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D799SG7B.jpg?v=1798140749"
     },
     {
      "sku": "B0D79CJD2R",
-     "label": "07 Cassis Plum (4 g)"
+     "label": "07 Cassis Plum (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D79CJD2R.jpg?v=1798140749"
     },
     {
      "sku": "B0D4V94N23",
-     "label": "08 Summer Pumpkin (4 g)"
+     "label": "08 Summer Pumpkin (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D4V94N23.jpg?v=1798140749"
     },
     {
      "sku": "B0D799XWBS",
-     "label": "09 Salmon Syrup (4 g)"
+     "label": "09 Salmon Syrup (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D799XWBS.jpg?v=1798140749"
     },
     {
      "sku": "B0DSBVZVH5",
-     "label": "27 Muty Rose (mini 1,77 ml)"
+     "label": "27 Muty Rose (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DSBVZVH5.jpg?v=1798140749"
     }
    ]
   },
@@ -426,43 +476,53 @@
    "variants": [
     {
      "sku": "B0F7XGH7TZ",
-     "label": "Mocha Fog"
+     "label": "Mocha Fog",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-cloudline-crayon-a-levres-floute-mocha-fog_131f20e0-c47d-41be-b7c6-b87fb6cb3cba.jpg?v=1792130270"
     },
     {
      "sku": "B0F7XJ73MD",
-     "label": "Forest Fairy"
+     "label": "Forest Fairy",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-cloudline-crayon-a-levres-floute-forest-fairy.jpg?v=1792130812"
     },
     {
      "sku": "B0F7XHX1R7",
-     "label": "Storm Bloom"
+     "label": "Storm Bloom",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-cloudline-crayon-a-levres-floute-storm-bloom.jpg?v=1792130812"
     },
     {
      "sku": "B0F7XGS2K4",
-     "label": "Ember Cloud"
+     "label": "Ember Cloud",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-cloudline-crayon-a-levres-floute-ember-cloud_c0fffb29-c05c-4eb6-b5b3-6cf5b10b22cc.jpg?v=1792130812"
     },
     {
      "sku": "B0F7XGJ95T",
-     "label": "Ash Canvas"
+     "label": "Ash Canvas",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-cloudline-crayon-a-levres-floute-ash-canvas.jpg?v=1792130812"
     },
     {
      "sku": "B0F7XJ7B5J",
-     "label": "Rose Haze"
+     "label": "Rose Haze",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-cloudline-crayon-a-levres-floute-rose-haze_632405e7-e993-422c-84c0-95a80619b031.jpg?v=1792130812"
     },
     {
      "sku": "B0F7XL5LLJ",
-     "label": "Blush Horizon"
+     "label": "Blush Horizon",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-cloudline-crayon-a-levres-floute-blush-horizon.jpg?v=1792130812"
     },
     {
      "sku": "B0F7XFXQ2S",
-     "label": "Petal Flush"
+     "label": "Petal Flush",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-cloudline-crayon-a-levres-floute-petal-flush.jpg?v=1792130812"
     },
     {
      "sku": "B0F7XG6M2F",
-     "label": "Mist"
+     "label": "Mist",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-cloudline-crayon-a-levres-floute-mist.jpg?v=1792130813"
     },
     {
      "sku": "B0F7XFVYHZ",
-     "label": "Morning Mist"
+     "label": "Morning Mist",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-cloudline-crayon-a-levres-floute-morning-mist.jpg?v=1792130812"
     }
    ]
   },
@@ -471,19 +531,23 @@
    "variants": [
     {
      "sku": "B0CGJV4PGZ",
-     "label": "Night Drive"
+     "label": "Night Drive",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-color-bloom-blush-liquide-night-drive.jpg?v=1792130270"
     },
     {
      "sku": "B0BHFBBH25",
-     "label": "Love Cake"
+     "label": "Love Cake",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-color-bloom-blush-liquide-love-cake_212dc4b0-7905-49fc-9b39-c38ad7dfc7d9.jpg?v=1792130813"
     },
     {
      "sku": "B0D3CJKVMN",
-     "label": "Real Deal"
+     "label": "Real Deal",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-color-bloom-blush-liquide-real-deal.jpg?v=1792130813"
     },
     {
      "sku": "B0D3CKYYX1",
-     "label": "Cutie Pie"
+     "label": "Cutie Pie",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-color-bloom-blush-liquide-cutie-pie.jpg?v=1792130813"
     }
    ]
   },
@@ -492,7 +556,8 @@
    "variants": [
     {
      "sku": "B0CZ5VPJ81",
-     "label": "Feeling Butta"
+     "label": "Feeling Butta",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51gl6fEig5L._SR1312_1312_BO144_255_255_255.jpg?v=1792824956"
     }
    ]
   },
@@ -501,11 +566,13 @@
    "variants": [
     {
      "sku": "B0DK7S132D",
-     "label": "Mocha Me Wet"
+     "label": "Mocha Me Wet",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-mocha-me-wet_4c79e24d-2c48-4af2-8ad4-ac159748288a.jpg?v=1792131777"
     },
     {
      "sku": "B0DK7VKTY1",
-     "label": "Espresso Soak"
+     "label": "Espresso Soak",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-espresso-soak.jpg?v=1792131776"
     }
    ]
   },
@@ -514,23 +581,28 @@
    "variants": [
     {
      "sku": "B0BL9Y85VG",
-     "label": "01 My Main"
+     "label": "01 My Main",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-my-primary.jpg?v=1792131176"
     },
     {
      "sku": "B0D686D836",
-     "label": "Chillin Like A Villain"
+     "label": "Chillin Like A Villain",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-chillin-like-a-villain.jpg?v=1792131597"
     },
     {
      "sku": "B0D6871LGP",
-     "label": "Livin The Cream"
+     "label": "Livin The Cream",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-livin-the-cream.jpg?v=1792131597"
     },
     {
      "sku": "B0D68GVTZN",
-     "label": "Inside Scoop"
+     "label": "Inside Scoop",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-inside-scoop.jpg?v=1792131597"
     },
     {
      "sku": "B0BL8CPW6R",
-     "label": "Status Update"
+     "label": "Status Update",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BL8CPW6R.jpg?v=1797874869"
     }
    ]
   },
@@ -539,15 +611,18 @@
    "variants": [
     {
      "sku": "B00DNK7GO2",
-     "label": "True Red"
+     "label": "True Red",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/milani-color-statement-lip-liner-1-13-g-true-red.jpg?v=1792130816"
     },
     {
      "sku": "B00NBXW03S",
-     "label": "Nude"
+     "label": "Nude",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/milani-color-statement-lip-liner-1-13-g-nude.jpg?v=1792130816"
     },
     {
      "sku": "B00TBXWJA6",
-     "label": "Bordeaux"
+     "label": "Bordeaux",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/milani-color-statement-lip-liner-1-13-g-bordeaux.jpg?v=1792130816"
     }
    ]
   },
@@ -556,12 +631,14 @@
    "variants": [
     {
      "sku": "B08D377LTB",
-     "label": "16 Corni Soda"
+     "label": "16 Corni Soda",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/61n5aFp9VNL._SR1312_1312_BO144_255_255_255.jpg?v=1792314524"
     },
     {
      "sku": "B0B2RK3R85",
      "label": "29 Papaya Jam",
-     "rename": "29 Papaya Jam"
+     "rename": "29 Papaya Jam",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0B2RK3R85.jpg?v=1797874980"
     }
    ]
   },
@@ -570,15 +647,18 @@
    "variants": [
     {
      "sku": "B0BGSW6XBP",
-     "label": "Lovely (brun châtaigne)"
+     "label": "Lovely (brun châtaigne)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BGSW6XBP.jpg?v=1798509347"
     },
     {
      "sku": "B0BD94Y2S9",
-     "label": "Hayley (rouge neutre)"
+     "label": "Hayley (rouge neutre)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BD94Y2S9.jpg?v=1798509347"
     },
     {
      "sku": "B0C28VSTM7",
-     "label": "Playful (rouge baie)"
+     "label": "Playful (rouge baie)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0C28VSTM7.jpg?v=1798509347"
     }
    ]
   },
@@ -587,15 +667,18 @@
    "variants": [
     {
      "sku": "B0CWS16Y87",
-     "label": "Transparent"
+     "label": "Transparent",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CWS16Y87.jpg?v=1798509291"
     },
     {
      "sku": "B0F4D79MNH",
-     "label": "Brun moyen"
+     "label": "Brun moyen",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F4D79MNH.jpg?v=1798509291"
     },
     {
      "sku": "B0F4D9B673",
-     "label": "Brun foncé"
+     "label": "Brun foncé",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F4D9B673.jpg?v=1798509291"
     }
    ]
   },
@@ -604,51 +687,63 @@
    "variants": [
     {
      "sku": "B09NQG6J5V",
-     "label": "Peachy"
+     "label": "Peachy",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B09NQG6J5V.jpg?v=1798509249"
     },
     {
      "sku": "B09NQG78ND",
-     "label": "Cheeky"
+     "label": "Cheeky",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B09NQG78ND.jpg?v=1798509249"
     },
     {
      "sku": "B09NQFQSJ1",
-     "label": "Lippy"
+     "label": "Lippy",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B09NQFQSJ1.jpg?v=1798509249"
     },
     {
      "sku": "B09NQFDP43",
-     "label": "Witty"
+     "label": "Witty",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B09NQFDP43.jpg?v=1798509249"
     },
     {
      "sku": "B09NQFK2S9",
-     "label": "Wicked"
+     "label": "Wicked",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B09NQFK2S9.jpg?v=1798509249"
     },
     {
      "sku": "B09NQH1P4S",
-     "label": "Coy"
+     "label": "Coy",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B09NQH1P4S.jpg?v=1798509249"
     },
     {
      "sku": "B007P4ZHA2",
-     "label": "Unrivaled"
+     "label": "Unrivaled",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B007P4ZHA2.jpg?v=1798509249"
     },
     {
      "sku": "B00DJAOUX6",
-     "label": "Charmed"
+     "label": "Charmed",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00DJAOUX6.jpg?v=1798509249"
     },
     {
      "sku": "B0BM9KGX3G",
-     "label": "Punchy"
+     "label": "Punchy",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BM9KGX3G.jpg?v=1798509249"
     },
     {
      "sku": "B0BM9NGP48",
-     "label": "Awestruck"
+     "label": "Awestruck",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BM9NGP48.jpg?v=1798509249"
     },
     {
      "sku": "B0BMGR14DT",
-     "label": "Captivated"
+     "label": "Captivated",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BMGR14DT.jpg?v=1798509249"
     },
     {
      "sku": "B0BMGNRSY9",
-     "label": "Keen"
+     "label": "Keen",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BMGNRSY9.jpg?v=1798509249"
     }
    ]
   },
@@ -657,11 +752,13 @@
    "variants": [
     {
      "sku": "B09NQGDDGF",
-     "label": "Noir intense"
+     "label": "Noir intense",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B09NQGDDGF.jpg?v=1797239376"
     },
     {
      "sku": "B09NQGNVMB",
-     "label": "Brown Denim"
+     "label": "Brown Denim",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B09NQGNVMB.jpg?v=1797874931"
     }
    ]
   },
@@ -670,11 +767,13 @@
    "variants": [
     {
      "sku": "B01N9P00J4",
-     "label": "Nude For Thought"
+     "label": "Nude For Thought",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/wet-n-wild-megaglo-makeup-stick-6-g-nude.jpg?v=1792131621"
     },
     {
      "sku": "B01MZ7A0OF",
-     "label": "Where's Walnut?"
+     "label": "Where's Walnut?",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/wet-n-wild-megaglo-makeup-stick-6-g-where-s-walnut.jpg?v=1792131706"
     }
    ]
   },
@@ -683,11 +782,13 @@
    "variants": [
     {
      "sku": "B0CY5J2NHB",
-     "label": "Garnet"
+     "label": "Garnet",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CY5J2NHB.jpg?v=1798107705"
     },
     {
      "sku": "B0CY5HZ9KB",
-     "label": "Ruby"
+     "label": "Ruby",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CY5HZ9KB.jpg?v=1798107705"
     }
    ]
   },
@@ -696,7 +797,8 @@
    "variants": [
     {
      "sku": "B0CM9T276B",
-     "label": "Hot Cocoa"
+     "label": "Hot Cocoa",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CM9T276B.jpg?v=1798107674"
     }
    ]
   },
@@ -705,27 +807,33 @@
    "variants": [
     {
      "sku": "B0H6PL1PRC",
-     "label": "034 Bare Nebula"
+     "label": "034 Bare Nebula",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0H6PL1PRC.jpg?v=1798107654"
     },
     {
      "sku": "B0H6PPX7ZN",
-     "label": "033 Champagne Orbit"
+     "label": "033 Champagne Orbit",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0H6PPX7ZN.jpg?v=1798107654"
     },
     {
      "sku": "B0H6PMBB3W",
-     "label": "525 Orbital Glow"
+     "label": "525 Orbital Glow",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0H6PMBB3W.jpg?v=1798107654"
     },
     {
      "sku": "B0H6PJB2GF",
-     "label": "111 High Key"
+     "label": "111 High Key",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0H6PJB2GF.jpg?v=1798107654"
     },
     {
      "sku": "B0H6PGN5S8",
-     "label": "328 Red Giant"
+     "label": "328 Red Giant",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0H6PGN5S8.jpg?v=1798107654"
     },
     {
      "sku": "B0H6P967M3",
-     "label": "417 Twinkle Rush"
+     "label": "417 Twinkle Rush",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0H6P967M3.jpg?v=1798107654"
     }
    ]
   },
@@ -734,7 +842,8 @@
    "variants": [
     {
      "sku": "B0FKMRKYBW",
-     "label": "Berry Bliss"
+     "label": "Berry Bliss",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FKMRKYBW.jpg?v=1798107589"
     }
    ]
   },
@@ -743,11 +852,13 @@
    "variants": [
     {
      "sku": "B0CLHLC4HX",
-     "label": "Short Cake"
+     "label": "Short Cake",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CLHLC4HX.jpg?v=1798107574"
     },
     {
      "sku": "B0CNF9PCD1",
-     "label": "Red Velvet"
+     "label": "Red Velvet",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CNF9PCD1.jpg?v=1798107574"
     }
    ]
   },
@@ -756,31 +867,38 @@
    "variants": [
     {
      "sku": "B0GY89MFN6",
-     "label": "002 Gotcha"
+     "label": "002 Gotcha",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GY89MFN6.jpg?v=1798107566"
     },
     {
      "sku": "B0GY86WYYQ",
-     "label": "031 Milk Fluff"
+     "label": "031 Milk Fluff",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GY86WYYQ.jpg?v=1798107566"
     },
     {
      "sku": "B0GY89YJ4W",
-     "label": "111 High Key"
+     "label": "111 High Key",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GY89YJ4W.jpg?v=1798107566"
     },
     {
      "sku": "B0GY89GBSW",
-     "label": "136 Blush Whip"
+     "label": "136 Blush Whip",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GY89GBSW.jpg?v=1798107566"
     },
     {
      "sku": "B0GY873QFY",
-     "label": "331 Berry Mousse"
+     "label": "331 Berry Mousse",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GY873QFY.jpg?v=1798107566"
     },
     {
      "sku": "B0GY84ZGYM",
-     "label": "522 Sunset Melt"
+     "label": "522 Sunset Melt",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GY84ZGYM.jpg?v=1798107566"
     },
     {
      "sku": "B0GY89B1ZK",
-     "label": "523 Brûlée"
+     "label": "523 Brûlée",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GY89B1ZK.jpg?v=1798107566"
     }
    ]
   },
@@ -789,11 +907,13 @@
    "variants": [
     {
      "sku": "B0BDVMLJL2",
-     "label": "Soft Chai"
+     "label": "Soft Chai",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BDVMLJL2.jpg?v=1798107506"
     },
     {
      "sku": "B0BDVKYRSX",
-     "label": "Deep Caramel"
+     "label": "Deep Caramel",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BDVKYRSX.jpg?v=1798107506"
     }
    ]
   },
@@ -802,11 +922,13 @@
    "variants": [
     {
      "sku": "B0CCGL9NYP",
-     "label": "Pure Love"
+     "label": "Pure Love",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CCGL9NYP.jpg?v=1798107490"
     },
     {
      "sku": "B0CCG8V1RS",
-     "label": "It Girl"
+     "label": "It Girl",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CCG8V1RS.jpg?v=1798107490"
     }
    ]
   },
@@ -815,7 +937,8 @@
    "variants": [
     {
      "sku": "B0C7PTQ4RD",
-     "label": "Mahogany Magic"
+     "label": "Mahogany Magic",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0C7PTQ4RD.jpg?v=1798107776"
     }
    ]
   },
@@ -824,15 +947,18 @@
    "variants": [
     {
      "sku": "B0CG3V9F8H",
-     "label": "Golden Sun"
+     "label": "Golden Sun",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CG3V9F8H.jpg?v=1798107785"
     },
     {
      "sku": "B0CG3SQMCL",
-     "label": "Terracotta"
+     "label": "Terracotta",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CG3SQMCL.jpg?v=1798107785"
     },
     {
      "sku": "B0CPQMDF4G",
-     "label": "Warm Honey"
+     "label": "Warm Honey",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CPQMDF4G.jpg?v=1798107785"
     }
    ]
   },
@@ -841,15 +967,18 @@
    "variants": [
     {
      "sku": "B0F9TQ6K8C",
-     "label": "Auburn"
+     "label": "Auburn",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F9TQ6K8C.jpg?v=1798107421"
     },
     {
      "sku": "B0F8WV96QK",
-     "label": "Chocolate"
+     "label": "Chocolate",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F8WV96QK.jpg?v=1798107421"
     },
     {
      "sku": "B0F9TNCZPN",
-     "label": "Espresso"
+     "label": "Espresso",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F9TNCZPN.jpg?v=1798107421"
     }
    ]
   },
@@ -858,11 +987,13 @@
    "variants": [
     {
      "sku": "B0F1S7NSG5",
-     "label": "Rock Star"
+     "label": "Rock Star",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F1S7NSG5.jpg?v=1798107246"
     },
     {
      "sku": "B0F1SR6TC3",
-     "label": "Violet Crush"
+     "label": "Violet Crush",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F1SR6TC3.jpg?v=1798107246"
     }
    ]
   },
@@ -871,7 +1002,8 @@
    "variants": [
     {
      "sku": "B0FDWC87PB",
-     "label": "Starry Night"
+     "label": "Starry Night",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FDWC87PB.jpg?v=1798107237"
     }
    ]
   },
@@ -880,11 +1012,13 @@
    "variants": [
     {
      "sku": "B0FVXL3XPV",
-     "label": "Pink Satin"
+     "label": "Pink Satin",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FVXL3XPV.jpg?v=1798107205"
     },
     {
      "sku": "B0FVXJYPPG",
-     "label": "Rose Rush"
+     "label": "Rose Rush",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FVXJYPPG.jpg?v=1798107205"
     }
    ]
   },
@@ -893,7 +1027,8 @@
    "variants": [
     {
      "sku": "B0F5PPM9HV",
-     "label": "Tawny Amber"
+     "label": "Tawny Amber",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F5PPM9HV.jpg?v=1798107178"
     }
    ]
   },
@@ -902,19 +1037,23 @@
    "variants": [
     {
      "sku": "B0FVXD33VH",
-     "label": "Soft Tan"
+     "label": "Soft Tan",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FVXD33VH.jpg?v=1798107170"
     },
     {
      "sku": "B0FVXD7H74",
-     "label": "Golden Sun"
+     "label": "Golden Sun",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FVXD7H74.jpg?v=1798107170"
     },
     {
      "sku": "B0FVX9WPZK",
-     "label": "Terracotta"
+     "label": "Terracotta",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FVX9WPZK.jpg?v=1798107170"
     },
     {
      "sku": "B0FVX9QQ5H",
-     "label": "Tawny Amber"
+     "label": "Tawny Amber",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FVX9QQ5H.jpg?v=1798107170"
     }
    ]
   },
@@ -923,15 +1062,18 @@
    "variants": [
     {
      "sku": "B0GDWK6HC5",
-     "label": "017 Wannabe"
+     "label": "017 Wannabe",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GDWK6HC5.jpg?v=1798107117"
     },
     {
      "sku": "B0GDWQY775",
-     "label": "018 Whipped Fig"
+     "label": "018 Whipped Fig",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GDWQY775.jpg?v=1798107117"
     },
     {
      "sku": "B0GDWR3H8Z",
-     "label": "021 Don’t Pink Twice"
+     "label": "021 Don’t Pink Twice",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GDWR3H8Z.jpg?v=1798107117"
     }
    ]
   },
@@ -940,27 +1082,33 @@
    "variants": [
     {
      "sku": "B0CWS1D5VZ",
-     "label": "01 Downtown Rush"
+     "label": "01 Downtown Rush",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CWS1D5VZ.jpg?v=1797136439"
     },
     {
      "sku": "B0CWS1ZM88",
-     "label": "03 Sol Search"
+     "label": "03 Sol Search",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CWS1ZM88.jpg?v=1797136439"
     },
     {
      "sku": "B0CWRZ7TFJ",
-     "label": "05 Blazing Blush"
+     "label": "05 Blazing Blush",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CWRZ7TFJ.jpg?v=1797136439"
     },
     {
      "sku": "B0CWRZK4XW",
-     "label": "08 Shades On"
+     "label": "08 Shades On",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CWRZK4XW.jpg?v=1797136439"
     },
     {
      "sku": "B0CWRZ74S7",
-     "label": "11 Electric Bronze"
+     "label": "11 Electric Bronze",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CWRZ74S7.jpg?v=1797136439"
     },
     {
      "sku": "B0CWRYP5DR",
-     "label": "12 Summer in the City"
+     "label": "12 Summer in the City",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CWRYP5DR.jpg?v=1797136439"
     }
    ]
   },
@@ -969,7 +1117,8 @@
    "variants": [
     {
      "sku": "B0DGQSQB7N",
-     "label": "21 All Star"
+     "label": "21 All Star",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DGQSQB7N.jpg?v=1797136455"
     }
    ]
   },
@@ -978,7 +1127,8 @@
    "variants": [
     {
      "sku": "B0F2TS79HS",
-     "label": "8 Smudge Fudge"
+     "label": "8 Smudge Fudge",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F2TS79HS.jpg?v=1793627724"
     }
    ]
   },
@@ -987,7 +1137,8 @@
    "variants": [
     {
      "sku": "B071DTM5L8",
-     "label": "Precious Petals"
+     "label": "Precious Petals",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B071DTM5L8.jpg?v=1797874959"
     }
    ]
   },
@@ -996,19 +1147,23 @@
    "variants": [
     {
      "sku": "B0F38M6GY6",
-     "label": "15 Translucent Medium Deep"
+     "label": "15 Translucent Medium Deep",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F38M6GY6.jpg?v=1797239369"
     },
     {
      "sku": "B0F38PVPJD",
-     "label": "05 Brightening Deep Pink"
+     "label": "05 Brightening Deep Pink",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F38PVPJD.jpg?v=1797239369"
     },
     {
      "sku": "B0F38MQ6XZ",
-     "label": "20 Translucent Light"
+     "label": "20 Translucent Light",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F38MQ6XZ.jpg?v=1797239369"
     },
     {
      "sku": "B0F38QBPTN",
-     "label": "10 Brightening Light Pink"
+     "label": "10 Brightening Light Pink",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F38QBPTN.jpg?v=1797239369"
     }
    ]
   },
@@ -1017,11 +1172,13 @@
    "variants": [
     {
      "sku": "B001TJXI5U",
-     "label": "601 Black Bean"
+     "label": "601 Black Bean",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-jumbo-eye-pencil-601-black-bean.jpg?v=1792131177"
     },
     {
      "sku": "B002QI2V3S",
-     "label": "639 Cupcake"
+     "label": "639 Cupcake",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B002QI2V3S.jpg?v=1797875019"
     }
    ]
   },
@@ -1030,26 +1187,31 @@
    "variants": [
     {
      "sku": "B0CPT5TB7K",
-     "label": "903 Medium Glow"
+     "label": "903 Medium Glow",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/loreal-true-match-lumi-glotion-40-ml-903-medium-glow.jpg?v=1792130463"
     },
     {
      "sku": "B0CPT6RV61",
-     "label": "904 Deep Glow"
+     "label": "904 Deep Glow",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/loreal-true-match-lumi-glotion-40-ml-904-deep-glow.jpg?v=1792130463"
     },
     {
      "sku": "B074PTZL9L",
      "label": "904 Deep Glow (ancien tube)",
-     "rename": "904 Deep Glow (ancien tube)"
+     "rename": "904 Deep Glow (ancien tube)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B074PTZL9L.jpg?v=1797874952"
     },
     {
      "sku": "B074PTZCNW",
      "label": "902 Light Glow",
-     "rename": "902 Light Glow (ancien tube)"
+     "rename": "902 Light Glow (ancien tube)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B074PTZCNW.jpg?v=1797874952"
     },
     {
      "sku": "B074PQ14XV",
      "label": "901 Fair Glow",
-     "rename": "901 Fair Glow (ancien tube)"
+     "rename": "901 Fair Glow (ancien tube)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B074PQ14XV.jpg?v=1797874952"
     }
    ]
   },
@@ -1058,31 +1220,38 @@
    "variants": [
     {
      "sku": "B0BWK8VWSX",
-     "label": "210 Tropical Vacay"
+     "label": "210 Tropical Vacay",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/l-oreal-paris-infaillible-matte-resistance-rouge-a-levres-liquide-210-tropical-vacay_f74c98c7-b00e-445a-a111-dff40ced0242.jpg?v=1792131840"
     },
     {
      "sku": "B0BWK9CK81",
-     "label": "245 French Kiss"
+     "label": "245 French Kiss",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/l-oreal-paris-infaillible-matte-resistance-rouge-a-levres-liquide-245-french-kiss.jpg?v=1792130285"
     },
     {
      "sku": "B0CXF8R4FL",
-     "label": "660 First Love"
+     "label": "660 First Love",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/l-oreal-paris-infaillible-matte-resistance-rouge-a-levres-liquide-660-first-love.jpg?v=1792130285"
     },
     {
      "sku": "B01MZDK67I",
-     "label": "120 Major Crush"
+     "label": "120 Major Crush",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B01MZDK67I.jpg?v=1797239350"
     },
     {
      "sku": "B07BBJP8L3",
-     "label": "240 Road Tripping"
+     "label": "240 Road Tripping",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07BBJP8L3.jpg?v=1797239350"
     },
     {
      "sku": "B0BXSZPYD9",
-     "label": "420 Le Rouge Paris"
+     "label": "420 Le Rouge Paris",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BXSZPYD9.jpg?v=1797239350"
     },
     {
      "sku": "B0CXF9T5Z3",
-     "label": "650 Wedding Night"
+     "label": "650 Wedding Night",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CXF9T5Z3.jpg?v=1797239350"
     }
    ]
   },
@@ -1091,15 +1260,18 @@
    "variants": [
     {
      "sku": "B0GJPYJMS5",
-     "label": "01"
+     "label": "01",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GJPYJMS5_d14d274f-4ab0-48a0-af74-1a97868e4df0.jpg?v=1794739996"
     },
     {
      "sku": "B0GX23VWMM",
-     "label": "04"
+     "label": "04",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GX23VWMM_7920c2ee-49fb-449f-9730-4ca9d9022293.jpg?v=1794739996"
     },
     {
      "sku": "B0GJPY98LN",
-     "label": "08"
+     "label": "08",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GJPY98LN_5a6106d8-07cf-47c1-b7f5-95fbbeb8ea9a.jpg?v=1794739996"
     }
    ]
   },
@@ -1108,7 +1280,8 @@
    "variants": [
     {
      "sku": "B0CQKGYCNJ",
-     "label": "20 Rose and Shine"
+     "label": "20 Rose and Shine",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CQKGYCNJ_5502d0fe-ad60-4d72-998c-5054738add6c.jpg?v=1794740681"
     }
    ]
   },
@@ -1117,34 +1290,41 @@
    "variants": [
     {
      "sku": "B077NDLXH4",
-     "label": "80 Ruler"
+     "label": "80 Ruler",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51_8k2_h-cL._SR1600_1600.jpg?v=1792824488"
     },
     {
      "sku": "B07VJTBS25",
-     "label": "155 Savant"
+     "label": "155 Savant",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51Y8shNRkwL._SR1600_1600.jpg?v=1792824957"
     },
     {
      "sku": "B077NCF92M",
      "label": "75 Fighter",
-     "rename": "75 Fighter"
+     "rename": "75 Fighter",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/515-y7CPq5L._SR1600_1600.jpg?v=1792824957"
     },
     {
      "sku": "B0816P5X1R",
-     "label": "165 Successful"
+     "label": "165 Successful",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51I7KmGwzFL._SR1600_1600.jpg?v=1792824958"
     },
     {
      "sku": "B077N513Z1",
-     "label": "65 Seductress"
+     "label": "65 Seductress",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51X8cvkamAL._SR1600_1600.jpg?v=1792824957"
     },
     {
      "sku": "B073HBZRX3",
      "label": "50 Voyager",
-     "rename": "50 Voyager"
+     "rename": "50 Voyager",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/61QUPJFJXbL._SR1600_1600.jpg?v=1792825085"
     },
     {
      "sku": "B073HGNMH2",
      "label": "05 Loyalist",
-     "rename": "05 Loyalist"
+     "rename": "05 Loyalist",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51vl_MZHtVL._SR1600_1600.jpg?v=1792825085"
     }
    ]
   },
@@ -1153,15 +1333,18 @@
    "variants": [
     {
      "sku": "B0FKC21751",
-     "label": "01 Frosted Twinkle"
+     "label": "01 Frosted Twinkle",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FKC21751_a936b416-9b28-4727-9e2c-e40d55f83c15.jpg?v=1794739651"
     },
     {
      "sku": "B0FKC37D4W",
-     "label": "02 Diamond Dust"
+     "label": "02 Diamond Dust",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FKC37D4W_c8538c0e-65b7-45c6-beb3-04b58c129cc1.jpg?v=1794739651"
     },
     {
      "sku": "B0FKC1S2KT",
-     "label": "03 Golden Hour"
+     "label": "03 Golden Hour",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FKC1S2KT_94fd082a-4c16-4bf9-838b-fa14217c5ffb.jpg?v=1794739651"
     }
    ]
   },
@@ -1170,15 +1353,18 @@
    "variants": [
     {
      "sku": "B0B8ZFMWRM",
-     "label": "102 Witty Watermelon"
+     "label": "102 Witty Watermelon",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0B8ZFMWRM_ca1d1a86-e3ea-47d3-a9fe-e26b5ffbdf4e.jpg?v=1794739706"
     },
     {
      "sku": "B0B8ZD59SG",
-     "label": "103 Proud Papaya"
+     "label": "103 Proud Papaya",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0B8ZD59SG_5b229e0c-b492-443e-8432-4d8d80eeb345.jpg?v=1794739706"
     },
     {
      "sku": "B0GJPDHYY5",
-     "label": "109 Bee Mine"
+     "label": "109 Bee Mine",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GJPDHYY5_1414bf51-d419-486a-bd8b-c6c3507374e4.jpg?v=1794739706"
     }
    ]
   },
@@ -1187,7 +1373,8 @@
    "variants": [
     {
      "sku": "B0D1B4Z3W3",
-     "label": "Lil Toasty"
+     "label": "Lil Toasty",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D1B4Z3W3.jpg?v=1793628352"
     }
    ]
   },
@@ -1196,15 +1383,18 @@
    "variants": [
     {
      "sku": "B00JQ4FKH4",
-     "label": "Brandy Wine"
+     "label": "Brandy Wine",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/wet-n-wild-color-icon-lip-liner-pencil-1-4-g-brandy-wine.jpg?v=1792130629"
     },
     {
      "sku": "B00JQ4FUW4",
-     "label": "Plumberry"
+     "label": "Plumberry",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/wet-n-wild-color-icon-lip-liner-pencil-1-4-g-plumberry.jpg?v=1792131621"
     },
     {
      "sku": "B00JQ4FV8C",
-     "label": "Willow"
+     "label": "Willow",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/wet-n-wild-color-icon-lip-liner-pencil-1-4-g-willow.jpg?v=1792131621"
     }
    ]
   },
@@ -1213,7 +1403,8 @@
    "variants": [
     {
      "sku": "B0B5RCXCT6",
-     "label": "10"
+     "label": "10",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0B5RCXCT6_403688a0-e4ae-473c-8887-5f55d440c0a8.jpg?v=1794740665"
     }
    ]
   },
@@ -1222,15 +1413,18 @@
    "variants": [
     {
      "sku": "B0GJPSSQ5B",
-     "label": "101"
+     "label": "101",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GJPSSQ5B_bd14af4d-6365-42a5-a6c0-636491df89ca.jpg?v=1794740624"
     },
     {
      "sku": "B0GJPL5JQH",
-     "label": "102"
+     "label": "102",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GJPL5JQH_cdb4602f-4a7f-4f48-9840-78fa889dbc25.jpg?v=1794740624"
     },
     {
      "sku": "B0GJPKZN14",
-     "label": "103"
+     "label": "103",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GJPKZN14_d2186a95-739c-4919-8402-4002775c19b0.jpg?v=1794740624"
     }
    ]
   },
@@ -1239,7 +1433,8 @@
    "variants": [
     {
      "sku": "B0GJPSYLVQ",
-     "label": "05"
+     "label": "05",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GJPSYLVQ_40b7dd63-a55b-43d1-8823-945af1fc26f6.jpg?v=1794740107"
     }
    ]
   },
@@ -1248,19 +1443,23 @@
    "variants": [
     {
      "sku": "B0GJPZ8HQ2",
-     "label": "02"
+     "label": "02",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GJPZ8HQ2_8676af19-aec8-429a-bf5f-2158060f9a7a.jpg?v=1794740090"
     },
     {
      "sku": "B0GJPXN55P",
-     "label": "03"
+     "label": "03",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GJPXN55P_a5f9e60b-5ae5-4ddb-80d0-ce38bfd783e4.jpg?v=1794740090"
     },
     {
      "sku": "B0GP71KXX2",
-     "label": "04 Neutral Brown"
+     "label": "04 Neutral Brown",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GP71KXX2_82cbdcda-70cc-46ea-8c08-6ffb3de4905b.jpg?v=1794740090"
     },
     {
      "sku": "B0GJQ7D2RR",
-     "label": "06 Dark Brown"
+     "label": "06 Dark Brown",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GJQ7D2RR_27b13e4a-94a6-4905-ab4f-a3ad30bb406e.jpg?v=1794740090"
     }
    ]
   },
@@ -1269,15 +1468,18 @@
    "variants": [
     {
      "sku": "B0D6NCNVCD",
-     "label": "01 One In A Melon"
+     "label": "01 One In A Melon",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D6NCNVCD_a8fb580f-0588-40bd-83ca-c95a185000b5.jpg?v=1794739750"
     },
     {
      "sku": "B0D6NDQCRB",
-     "label": "02 So Berry Cute"
+     "label": "02 So Berry Cute",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D6NDQCRB_f86ee4b2-66dd-458d-9060-484b1fb720d5.jpg?v=1794739750"
     },
     {
      "sku": "B0D6NFGQHG",
-     "label": "03 Time To Pitaya"
+     "label": "03 Time To Pitaya",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D6NFGQHG_90d0299c-d112-4eb8-8e0d-50ce2b5dff66.jpg?v=1794739750"
     }
    ]
   },
@@ -1286,32 +1488,39 @@
    "variants": [
     {
      "sku": "B07TY8CTW4",
-     "label": "002 Celeb Deep Rose"
+     "label": "002 Celeb Deep Rose",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/61DH_w2UB-L._SR1312_1312_BO144_255_255_255.jpg?v=1792825085"
     },
     {
      "sku": "B0B2QRHZFX",
-     "label": "Airy 021 Fluffy Peach"
+     "label": "Airy 021 Fluffy Peach",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51I3TEYJfYL._SR1312_1312_BO144_255_255_255.jpg?v=1792825085"
     },
     {
      "sku": "B09TZNT6SK",
-     "label": "030 Classic Nude"
+     "label": "030 Classic Nude",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/6172rCaQQML._SR1312_1312_BO144_255_255_255.jpg?v=1792825085"
     },
     {
      "sku": "B09PYMSK7Q",
-     "label": "026 Well-Made Nude"
+     "label": "026 Well-Made Nude",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B09PYMSK7Q.jpg?v=1797874879"
     },
     {
      "sku": "B07V2YGJV6",
-     "label": "001 Good Brick"
+     "label": "001 Good Brick",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07V2YGJV6.jpg?v=1797874879"
     },
     {
      "sku": "B0B2QWRQVL",
-     "label": "Airy 023 In The Peachlight"
+     "label": "Airy 023 In The Peachlight",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0B2QWRQVL.jpg?v=1797874879"
     },
     {
      "sku": "B0DLNMB8GH",
      "label": "022 Bouquet Nude",
-     "rename": "022 Bouquet Nude"
+     "rename": "022 Bouquet Nude",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DLNMB8GH.jpg?v=1797874879"
     }
    ]
   },
@@ -1320,31 +1529,38 @@
    "variants": [
     {
      "sku": "B0BDL9WHP9",
-     "label": "011 Flush Cherry (brillant)"
+     "label": "011 Flush Cherry (brillant)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/b_cherry.jpg?v=1793631101"
     },
     {
      "sku": "B0BF8QXQ4F",
-     "label": "012 Better Pink (brillant)"
+     "label": "012 Better Pink (brillant)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/b_betterpink.jpg?v=1793631101"
     },
     {
      "sku": "B0BF96LBLW",
-     "label": "013 Tangerine Red (brillant)"
+     "label": "013 Tangerine Red (brillant)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/b_tangerine.jpg?v=1793631101"
     },
     {
      "sku": "B0BDLBQT1Z",
-     "label": "001 Coral Water (brillant)"
+     "label": "001 Coral Water (brillant)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/b_coral.jpg?v=1793631101"
     },
     {
      "sku": "B0BF8KW1K3",
-     "label": "031 Rose Burn (mat velours)"
+     "label": "031 Rose Burn (mat velours)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/b_roseburn.jpg?v=1793631101"
     },
     {
      "sku": "B0BF8XGSL8",
-     "label": "032 Rose Petal (mat velours)"
+     "label": "032 Rose Petal (mat velours)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/b_rosepetal.jpg?v=1793631101"
     },
     {
      "sku": "B0BF9PHD8P",
-     "label": "033 Carrot Cake (mat velours)"
+     "label": "033 Carrot Cake (mat velours)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/b_carrot.jpg?v=1793631101"
     }
    ]
   }

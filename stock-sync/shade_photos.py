@@ -13,7 +13,7 @@ PLAN.json: {"products": [{"handle": "...", "variants": [
      "crop": [0, 0, 0.6, 1]}    optional, fractions of the source picture to keep
 ]}]}
 
-The new picture is a 1600 px pure-white square: the real packshot, and under it the shade name in large letters. Nothing is
+The new picture is a 1600 px pure-white square: the real packshot, and under it the shade name in small letters. Nothing is
 generated or recoloured. The old photo is detached from the variant and removed from the product page, never deleted: it
 stays in Shopify Files, and outdir/rollback.jsonl keeps the old and new media ids. Running twice changes nothing.
 """
@@ -29,7 +29,8 @@ import amz_create as c  # noqa: E402
 
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 SIZE = 1600
-PREFIX = "teinte-"  # file name of the pictures made here: how a second run knows the variant is done
+PREFIX = "teinte2-"  # file name of the pictures made here: how a second run knows the variant is done
+LABEL_SIZE = 62  # Hoodo, 29 Dec: smaller than the first batch (120)
 
 PRODUCT_Q = """query($q:String!){ products(first:2, query:$q){ nodes{ id handle title
   options{ id name optionValues{ id name } }
@@ -65,17 +66,17 @@ def compose(raw, label, crop=None):
     box = diff.point(lambda v: 255 if v > 8 else 0).getbbox()
     if box:
         flat = flat.crop((max(box[0] - 8, 0), max(box[1] - 8, 0), min(box[2] + 8, flat.width), min(box[3] + 8, flat.height)))
-    area_h = 1290 if label else 1480
+    area_h = 1360 if label else 1480
     k = min(1480 / flat.width, area_h / flat.height, 3.0)
     flat = flat.resize((max(round(flat.width * k), 1), max(round(flat.height * k), 1)), Image.LANCZOS)
     canvas = Image.new("RGB", (SIZE, SIZE), (255, 255, 255))
     canvas.paste(flat, ((SIZE - flat.width) // 2, 60 + (area_h - flat.height) // 2))
     if label:
         d = ImageDraw.Draw(canvas)
-        size = 120
-        while size > 40 and d.textlength(label, font=font(size)) > 1480:
+        size = LABEL_SIZE
+        while size > 30 and d.textlength(label, font=font(size)) > 1480:
             size -= 4
-        d.text((SIZE // 2, 1470), label, font=font(size), fill=(20, 20, 20), anchor="mm")
+        d.text((SIZE // 2, 1490), label, font=font(size), fill=(20, 20, 20), anchor="mm")
     out = io.BytesIO()
     canvas.save(out, "JPEG", quality=92)
     return out.getvalue()
@@ -214,7 +215,7 @@ def product(entry, outdir, dry, log):
         print(f"  DRY RUN: {len(todo)} pictures, {len(renames)} names")
         return errors
     used = {m["id"] for n in prod["variants"]["nodes"] for m in n["media"]["nodes"]}
-    orphans = [m["id"] for m in prod["media"]["nodes"] if "/" + PREFIX in url_of(m) and m["id"] not in used]
+    orphans = [m["id"] for m in prod["media"]["nodes"] if "/teinte" in url_of(m) and m["id"] not in used]
     if orphans:  # pictures uploaded by a run that stopped before linking them: off the page, kept in Files
         errs = s.gql(UNLINK_M, {"f": [{"id": i, "referencesToRemove": [prod["id"]]} for i in orphans]})["fileUpdate"]["userErrors"]
         if errs:
