@@ -15,7 +15,7 @@ import urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import amazon_sync as a  # noqa: E402
 
-ALL = {"huda": "huda beauty", "nyx": "nyx professional makeup", "elf": "e.l.f. cosmetics", "essence": "essence cosmetics", "rt": "real techniques"}
+ALL = {"huda": "huda beauty", "nyx": "nyx professional makeup", "elf": "e.l.f. cosmetics", "essence": "essence cosmetics", "rt": "real techniques", "bio": "bioderma"}
 BRANDS = {k: v for k, v in ALL.items() if k in os.environ.get("BRAND_KEYS", "huda,nyx,elf,essence").split(",")}
 TERMS = ["", "foundation", "concealer", "setting powder", "powder", "blush", "bronzer", "highlighter", "contour",
          "lipstick", "lip gloss", "lip liner", "lip oil", "lip balm", "eyeliner", "mascara", "eyeshadow palette",
@@ -25,7 +25,8 @@ TERMS = [x.strip() for x in os.environ["TERMS"].split(",")] if os.environ.get("T
 PAGES = (1, 2, 3)
 JS = """() => [...document.querySelectorAll('div[data-component-type="s-search-result"]')].map(d => ({
   asin: d.getAttribute('data-asin'),
-  title: (d.querySelector('h2') || {}).innerText || '',
+  title: ((t, alt) => alt.length > t.length ? alt : t)((d.querySelector('h2') || {}).innerText || '',
+    ((d.querySelector('img.s-image') || {}).alt || '').replace(/^Sponsored Ad - /, '')),
   price: ((d.querySelector('.a-price .a-offscreen') || {}).textContent || ''),
   sponsored: /Sponsored/i.test(d.innerText.slice(0, 200)),
   more: (d.innerText.match(/\\+\\s*\\d+\\s*(colou?rs?|sizes?|options?)/i) || [''])[0]
