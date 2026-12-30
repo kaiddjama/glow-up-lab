@@ -1,0 +1,34 @@
+{
+ "products": [
+  {
+   "handle": "la-roche-posay-anthelios-uvair-serum-solaire-teinte-spf50",
+   "variants": [
+    {
+     "sku": "B0GJD339GC",
+     "label": "Clair"
+    },
+    {
+     "sku": "B0GJD3F7QY",
+     "label": "Médium"
+    },
+    {
+     "sku": "B0GJD3JXM7",
+     "label": "Foncé"
+    }
+   ]
+  },
+  {
+   "handle": "isdin-fusion-water-magic-color-fluide-solaire-teinte-spf50-50-ml",
+   "variants": [
+    {
+     "sku": "B07B9KD2JF",
+     "label": "Médium"
+    },
+    {
+     "sku": "B09SQF86SB",
+     "label": "Bronze"
+    }
+   ]
+  }
+ ]
+}
