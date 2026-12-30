@@ -438,6 +438,17 @@ def test_list_of_offers():
     # a single good offer is not enough: if it goes, nothing is left to buy
     pg, ok = with_offers(listed("36.00"), listed("36.90", "Saturday, 14 November"))
     assert not ok and not pg["inStock"] and not pg.get("fromList") and s.why_out(pg) == "rupture", pg
+    # a second offer far dearer than the first (25 Dec): the first counts alone if it has stock, else the item is not sold
+    pg, ok = with_offers(listed("40.00"), listed("126.00"))
+    assert ok and pg["aed"] == 40.0 and pg["fromList"] == 2, pg
+    pg, ok = with_offers(listed("40.00", qty=9), listed("126.00"))
+    assert not ok and not pg["inStock"] and not pg.get("fromList") and s.why_out(pg) == "rupture", pg
+    assert with_offers(listed("40.00"), listed("60.00"))[0]["aed"] == 60.0  # 1.5 times exactly: the dearer still counts
+    keep, s.LIST_SPREAD_MAX = s.LIST_SPREAD_MAX, 0  # the rule switched off
+    try:
+        assert with_offers(listed("40.00"), listed("126.00"))[0]["aed"] == 126.0
+    finally:
+        s.LIST_SPREAD_MAX = keep
     # only offers shipped by Amazon count, only new ones, only those in time and with enough stock
     assert not with_offers(listed("36.00"), listed("36.90", how="Delivered by"))[1]
     assert not with_offers(listed("36.00"), listed("36.90", how="Ships from", who="Shop X", seller="Shop X"))[1]
@@ -660,6 +671,19 @@ def test_token_tries_again():
             raise AssertionError("a product busy for good gave no error")
         except RuntimeError as e:
             assert s.BUSY_CODE in str(e) and len(waits) == 2 + s.BUSY_TRIES, waits
+        # Shopify failing for a moment inside a normal answer (alerts #151 to #153, 27 Dec: two syncs and a reader stopped
+        # at their first call): tried again like a cut connection, and a Shopify that stays down still ends in an error.
+        down = {"errors": [{"message": "Internal error. Looks like something went wrong on our end.",
+                            "extensions": {"code": "INTERNAL_SERVER_ERROR"}, "path": ["products"]}]}
+        del waits[:]
+        s.urllib.request.urlopen = opener([down, down, {"data": {"ok": 2}}])
+        assert s.gql("query{x}", {}) == {"ok": 2} and len(waits) == 2 and waits[0] >= 10, waits
+        s.urllib.request.urlopen = opener([down] * 6 + [{"data": {"never": 1}}])
+        try:
+            s.gql("query{x}", {})
+            raise AssertionError("a Shopify that stays down gave no error")
+        except RuntimeError as e:
+            assert s.DOWN_CODE in str(e) and len(waits) == 2 + 5, waits  # 6 tries, then the real alert
     finally:
         s.urllib.request.urlopen, s.time.sleep = real_open, real_sleep
         for k, v in keep.items():
@@ -794,6 +818,38 @@ def test_audit_sources():
     assert "| Motif pas encore noté (variante pas relue depuis l'ajout du motif) | 1 | 0 |" in held_table, held_table
 
 
+def test_price_gaps():
+    """25 Dec: a price far above what the formula gives on the last cost read is listed by the audit, with the date of the
+    drop still waiting; a price near the formula, a variant Épuisé or without a cost is not."""
+    import inventory_audit as audit
+    def var(price, cost="50.0", policy="CONTINUE", low=None):
+        return {"sku": "B0AAAAAAAA", "title": "50 ml", "price": str(price), "inventoryPolicy": policy,
+                "cost": {"value": cost} if cost else None, "inventoryItem": {},
+                "st": {"value": '{"low":{"t":"%s","fdj":5050,"n":9}}' % low} if low else None}
+    computed = s.formula(50.0, 200)
+    gaps = audit.price_gaps([{"status": "ACTIVE", "handle": "creme", "weight": {"value": "200"}, "variants": {"nodes": [
+        var(computed * 2, low="2026-12-23T10:19:50Z"), var(computed), var(computed * 2, policy="DENY"),
+        var(computed * 2, cost=None)]}}], ratio=1.25)
+    assert gaps == [(2.0, "creme", "50 ml", computed * 2, computed, "2026-12-23T10:19:50Z")], gaps
+
+
+def test_wide_gap_drop():
+    """25 Dec: a price more than PRICE_GAP_FAST times the highest price seen during the wait drops after two readings three
+    hours apart; a narrower gap still waits PRICE_DROP_HOURS."""
+    since = lambda h: s.iso(NOW - dt.timedelta(hours=h))  # noqa: E731
+    low = lambda h, n=1, fdj=4850: {"low": {"t": since(h), "fdj": fdj, "n": n}}  # noqa: E731
+    assert s.guard_price(9950, 4850, 59.0, low(5), NOW)[:2] == (4850, None)
+    assert s.guard_price(9950, 4850, 59.0, {}, NOW)[:2] == (None, "wait")  # first reading
+    assert s.guard_price(9950, 4850, 59.0, low(1), NOW)[:2] == (None, "wait")  # too close to the first one
+    assert s.guard_price(9950, 4000, 48.0, low(5, fdj=7000), NOW)[:2] == (None, "wait")  # a higher reading was seen
+    assert s.guard_price(7200, 4850, 59.0, low(5), NOW)[:2] == (None, "wait")  # under 1.5 times
+    keep, s.PRICE_GAP_FAST = s.PRICE_GAP_FAST, 0
+    try:
+        assert s.guard_price(9950, 4850, 59.0, low(5), NOW)[:2] == (None, "wait")
+    finally:
+        s.PRICE_GAP_FAST = keep
+
+
 def test_extended_days():
     """A product tagged delai-etendu (makeup best-sellers, 15 Nov) is sold up to EXT_MAX_DAYS days to Dubai and shows the
     long delay; the other products keep the strict MAX_DAYS."""
@@ -821,6 +877,22 @@ def test_price_uplift():
         assert s.formula(54.0, 200) == int(math.ceil(old / 50) * 50)
     finally:
         s.PRICE_UPLIFT = 1.05
+
+
+def test_header_location():
+    """28 Dec: a visitor without an address reads "Delivering to Dubai" on the first header line, "Update location" below."""
+    head = lambda a, b: f'<span id="glow-ingress-line1">{a}</span><span id="glow-ingress-line2"> {b} </span>'
+    assert "Dubai" in s.amazon_page.location_of(head("Delivering to Dubai", "Update location"))
+    assert "Dubai" not in s.amazon_page.location_of(head("Delivering to Abu Dhabi", "Update location"))
+    assert s.amazon_page.location_of(head("Deliver to", "Dubai, Ras ...")) == "Deliver to Dubai, Ras ..."
+
+
+def test_stamps_before_back_online():
+    """29 Dec: products put back online before their "verified" stamp was written were hidden again by park_soldout.py,
+    which runs every 10 min and hides an ACTIVE product without supplier.checked_at."""
+    import inspect
+    src = inspect.getsource(s.main)
+    assert src.index('gql(META_M, {"m": fields[i:i + 25]})') < src.index("for pid in revive - failed")
 
 
 def test_manual_source():

@@ -27,6 +27,9 @@ import amazon_sync as s  # noqa: E402
 import suppliers  # noqa: E402
 
 STALE_HOURS = float(os.environ.get("STALE_HOURS", "8"))  # five checks a day = one every ~5 h; coverage.py uses 6 h
+# Since 25 Dec (a cream shown 9 950 Fdj while its cost gave 4 850, seen by the owner and by no check): the report lists
+# every variant on sale priced more than PRICE_GAP_REPORT times what the formula gives on the last cost read.
+PRICE_GAP_REPORT = float(os.environ.get("PRICE_GAP_REPORT", "1.25"))
 PUBLICATION = os.environ.get("ONLINE_STORE_PUBLICATION", "gid://shopify/Publication/338148819125")
 Q = """query($after:String,$pub:ID!){ products(first:40, after:$after, query:"-status:archived"){
   pageInfo{hasNextPage endCursor}
@@ -34,8 +37,10 @@ Q = """query($after:String,$pub:ID!){ products(first:40, after:$after, query:"-s
     pub: publishedOnPublication(publicationId:$pub)
     chk: metafield(namespace:"supplier", key:"checked_at"){value}
     ref: metafield(namespace:"internal", key:"supplier_ref"){value}
+    weight: metafield(namespace:"internal", key:"weight_g"){value}
     variants(first:100){ nodes{ id title sku price inventoryPolicy availableForSale
-      inventoryItem{ id tracked }
+      cost: metafield(namespace:"internal", key:"cost_aed"){value}
+      inventoryItem{ id tracked measurement{ weight{ value unit } } }
       st: metafield(namespace:"supplier", key:"sync_state"){value}
       vchk: metafield(namespace:"supplier", key:"variant_checked_at"){value} } } } } }"""
 TRACK_M = """mutation($id:ID!){ inventoryItemUpdate(id:$id, input:{tracked:true}){ userErrors{field message} } }"""
@@ -134,6 +139,29 @@ def reasons_table(products, held=()):
     return lines
 
 
+def price_gaps(products, ratio=None):
+    """Pure: the Amazon.ae variants on sale priced more than `ratio` times what the formula gives on their last cost
+    (internal.cost_aed, written at every full check): [(shop price / computed price, handle, variant, price, computed,
+    since)], the widest first. since = when a lower price was first seen, when the drop is still waiting (guard_price)."""
+    ratio = PRICE_GAP_REPORT if ratio is None else ratio
+    out = []
+    for p in products:
+        if p["status"] != "ACTIVE" or p.get("isGiftCard"):
+            continue
+        for v in p["variants"]["nodes"]:
+            if v["inventoryPolicy"] != "CONTINUE" or source_of(p, v) != "amazon":
+                continue
+            try:
+                cost, price = float(v["cost"]["value"]), float(v["price"])
+            except (TypeError, KeyError, ValueError):
+                continue
+            computed = s.formula(cost, s.grams_of(p, v))
+            if cost > 0 and computed > 0 and price > ratio * computed:
+                low = s.read_state(v.get("st")).get("low") or {}
+                out.append((price / computed, p["handle"], v["title"], int(price), computed, low.get("t")))
+    return sorted(out, key=lambda g: -g[0])
+
+
 def stale_limit(p, v):
     """Pure: hours after which a variant on sale counts as not read again (each other source has its own limit)."""
     mod = suppliers.module_of(v.get("sku"))[0]
@@ -198,6 +226,14 @@ def main():
             if len(handles) > limit:
                 L.append(f"- … et {len(handles) - limit} autres")
             L.append("")
+
+    if s.MARGIN_CUSTOMS and s.SHIPPING_AED_PER_KG and s.AED_TO_FDJ:
+        gaps = price_gaps(products)
+        L.extend([f"## Prix au-dessus de {PRICE_GAP_REPORT:g} fois le prix calculé sur le dernier coût : {len(gaps)}", ""])
+        L.extend(f"- {r:.2f} × | {handle} | {title} | affiché {price} Fdj | calculé {computed} Fdj"
+                 + (f" | baisse en attente depuis le {since}" if since else " | pas de baisse en attente")
+                 for r, handle, title, price, computed, since in gaps)
+        L.append("")
 
     L.extend(reasons_table(products, s.load_hold_list()))
     section("Suivi du stock désactivé (produits)", untracked_products)
