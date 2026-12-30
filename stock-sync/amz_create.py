@@ -47,16 +47,22 @@ def html(p):
 
 
 def white_square(raw):
-    """Main photo -> 1600 px square, pure white (#FFFFFF) background, product centred with a margin."""
-    from PIL import Image  # installed by the workflow
+    """Main photo -> 1600 px square, pure white (#FFFFFF) background, product centred with a margin.
+    Only an off-white background touching the edges is whitened: whitening every near-white pixel erased parts of
+    white and clear products."""
+    from PIL import Image, ImageChops, ImageDraw  # installed by the workflow
     im = Image.open(io.BytesIO(raw)).convert("RGB")
     im.thumbnail((1480, 1480), Image.LANCZOS)
-    px = im.load()
-    for y in range(im.height):  # near-white pixels (Amazon backgrounds are 250-255) become exactly 255
-        for x in range(im.width):
-            r, g, b = px[x, y]
-            if r >= 247 and g >= 247 and b >= 247:
-                px[x, y] = (255, 255, 255)
+    r, g, b = im.split()
+    darkest = ImageChops.darker(ImageChops.darker(r, g), b)
+    w, h = im.size
+    corners = [darkest.getpixel(p) for p in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1))]
+    backdrop = min((c for c in corners if c >= 245), default=255)
+    if backdrop < 255:  # a pure white background is left exactly as it is
+        framed = Image.new("L", (w + 2, h + 2), 255)
+        framed.paste(darkest.point(lambda v: 255 if v >= backdrop - 1 else 0), (1, 1))
+        ImageDraw.floodfill(framed, (0, 0), 128)
+        im.paste((255, 255, 255), mask=framed.crop((1, 1, w + 1, h + 1)).point(lambda v: 255 if v == 128 else 0))
     canvas = Image.new("RGB", (1600, 1600), (255, 255, 255))
     canvas.paste(im, ((1600 - im.width) // 2, (1600 - im.height) // 2))
     out = io.BytesIO()
@@ -95,9 +101,16 @@ def upload(data, name):
 
 
 def photo_file(p, v):
+    """A shade or colour gets its name written under the product (29 Dec 2026: a customer ordered the wrong shade).
+    The label must be the shade named in the Amazon.ae product TITLE, and the photo must be that shade: check both before
+    the run. "label_in_photo": true when the source picture already names it (brand picture)."""
     raw = download(v["img"])
-    return {"originalSource": upload(white_square(raw), f"{v['asin']}.jpg"), "alt": f"{p['title']} - {v['label']}",
-            "contentType": "IMAGE"}
+    if p.get("option", "Teinte") in ("Teinte", "Couleur") and v["label"] != "Default Title" and not v.get("label_in_photo"):
+        import shade_photos  # here: shade_photos imports this module
+        data, name = shade_photos.compose(raw, v["label"]), f"{shade_photos.PREFIX}{v['asin']}.jpg"
+    else:
+        data, name = white_square(raw), f"{v['asin']}.jpg"
+    return {"originalSource": upload(data, name), "alt": f"{p['title']} - {v['label']}", "contentType": "IMAGE"}
 
 
 def variant_input(p, v, now, bulk=False):
