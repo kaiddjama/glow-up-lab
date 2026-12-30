@@ -1,0 +1,636 @@
+[
+ {
+  "handle": "oladole-huile-de-pepins-de-courge-2000-mg-100-capsules",
+  "title": "Oladole huile de pépins de courge 2000 mg, 100 capsules",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-bienetre"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-bienetre",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "De l'huile de pépins de courge en capsules molles, pour les adultes qui veulent prendre soin de leur confort urinaire et de leur prostate. Elle apporte des acides gras essentiels, sans goût ni cuillère à mesurer.",
+  "points": [
+   "2 capsules par jour pendant un repas (2 000 mg)",
+   "100 capsules, soit 50 jours",
+   "Capsule en gélatine de bœuf, marque annoncée certifiée halal"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "De l'huile de pépins de courge en capsules molles, pour les adultes qui veulent prendre soin de leur confort urinaire et de leur prostate. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0C3DD1CZS",
+    "label": "Default Title",
+    "aed": 55.0,
+    "img": "https://m.media-amazon.com/images/I/71eZfCVzwRL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-omega-3-huile-de-poisson-1000-mg-100-capsules",
+  "title": "Oladole oméga-3 huile de poisson 1000 mg, 100 capsules",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-bienetre",
+   "concern:omega-3",
+   "omega-3",
+   "rayon:complements-omega3",
+   "sub:cp-omega3"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-bienetre",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Des oméga-3 d'huile de poisson pour accompagner le cœur, le cerveau et les yeux au quotidien. Une seule capsule par jour, pendant un repas.",
+  "points": [
+   "360 mg d'EPA et 240 mg de DHA par capsule",
+   "100 capsules, soit plus de 3 mois",
+   "Contient du poisson",
+   "Capsule en gélatine, marque annoncée certifiée halal"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "Des oméga-3 d'huile de poisson pour accompagner le cœur, le cerveau et les yeux au quotidien. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09254P66L",
+    "label": "Default Title",
+    "aed": 38.0,
+    "img": "https://m.media-amazon.com/images/I/51G781yJTeL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-omega-3-double-concentration-2000-mg-200-capsules",
+  "title": "Oladole oméga-3 double concentration 2000 mg, 200 capsules",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-bienetre",
+   "concern:omega-3",
+   "omega-3",
+   "rayon:complements-omega3",
+   "sub:cp-omega3"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-bienetre",
+  "weight_g": 380,
+  "option": "Title",
+  "intro": "Une huile de poisson plus concentrée, dans un grand flacon, pour le cœur, le cerveau et les articulations. Prenez 2 capsules par jour avec un repas.",
+  "points": [
+   "720 mg d'EPA et 480 mg de DHA pour 2 capsules",
+   "200 capsules, soit 100 jours",
+   "Contient du poisson",
+   "Capsule en gélatine, marque annoncée certifiée halal"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "Une huile de poisson plus concentrée, dans un grand flacon, pour le cœur, le cerveau et les articulations. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B08JNWG2PQ",
+    "label": "Default Title",
+    "aed": 66.8,
+    "img": "https://m.media-amazon.com/images/I/71Rh3AmkYTL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-omega-3-6-9-120-capsules",
+  "title": "Oladole oméga 3-6-9 poisson, lin et bourrache, 120 capsules",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-bienetre",
+   "concern:omega-3",
+   "omega-3",
+   "rayon:complements-omega3",
+   "sub:cp-omega3"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-bienetre",
+  "weight_g": 240,
+  "option": "Title",
+  "intro": "Trois huiles réunies (poisson, lin et bourrache) pour apporter les oméga 3, 6 et 9 au quotidien. Prenez 2 capsules par jour avec un repas.",
+  "points": [
+   "2 400 mg d'huiles pour 2 capsules",
+   "120 capsules, soit 60 jours",
+   "Contient du poisson",
+   "Capsule en gélatine, marque annoncée certifiée halal"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "Trois huiles réunies (poisson, lin et bourrache) pour apporter les oméga 3, 6 et 9 au quotidien. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09MCY1NJX",
+    "label": "Default Title",
+    "aed": 62.91,
+    "img": "https://m.media-amazon.com/images/I/61jZ6fXGunL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-huile-de-nigelle-1000-mg-120-capsules",
+  "title": "Oladole huile de nigelle 1000 mg, 120 capsules",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-bienetre"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-bienetre",
+  "weight_g": 150,
+  "option": "Title",
+  "intro": "L'huile de nigelle (habbat sawda) pressée à froid, en capsules faciles à avaler, sans son goût fort. Une habitude bien-être pour soutenir les défenses naturelles.",
+  "points": [
+   "2 capsules par jour pendant un repas (1 000 mg)",
+   "120 capsules, soit 60 jours",
+   "Capsule en gélatine, marque annoncée certifiée halal"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "L'huile de nigelle (habbat sawda) pressée à froid, en capsules faciles à avaler, sans son goût fort. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B086HWLW3L",
+    "label": "Default Title",
+    "aed": 55.74,
+    "img": "https://m.media-amazon.com/images/I/71ku6OdDO9L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-vitamine-e-400-ui-100-capsules",
+  "title": "Oladole vitamine E 400 UI, 100 capsules",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-vitamines"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-vitamines",
+  "weight_g": 130,
+  "option": "Title",
+  "intro": "La vitamine E protège les cellules contre le stress oxydant et accompagne la beauté de la peau. Une capsule par jour, pendant un repas.",
+  "points": [
+   "400 UI par capsule, à ne pas dépasser",
+   "100 capsules",
+   "Demandez l'avis d'un médecin si vous prenez un anticoagulant",
+   "Capsule en gélatine, marque annoncée certifiée halal"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "La vitamine E protège les cellules contre le stress oxydant et accompagne la beauté de la peau. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09MCX1L5S",
+    "label": "Default Title",
+    "aed": 49.0,
+    "img": "https://m.media-amazon.com/images/I/61452mrZurL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-lecithine-de-tournesol-2400-mg-200-capsules",
+  "title": "Oladole lécithine de tournesol 2400 mg, 200 capsules",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-bienetre"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-bienetre",
+  "weight_g": 350,
+  "option": "Title",
+  "intro": "La lécithine de tournesol apporte de la phosphatidylcholine, utile aux cellules et au système nerveux. Sans soja, à prendre avec les repas.",
+  "points": [
+   "2 capsules par jour (2 400 mg, dont 360 mg de phosphatidylcholine)",
+   "200 capsules, soit 100 jours",
+   "Capsule en gélatine de bœuf, marque annoncée certifiée halal"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "La lécithine de tournesol apporte de la phosphatidylcholine, utile aux cellules et au système nerveux. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0C3D7FSKB",
+    "label": "Default Title",
+    "aed": 65.79,
+    "img": "https://m.media-amazon.com/images/I/71m4doYx72L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-vitamine-d3-1000-ui-120-capsules",
+  "title": "Oladole vitamine D3 1000 UI, 120 capsules",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-vitamines"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-vitamines",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "La vitamine D3 contribue au maintien des os, des dents et des défenses naturelles. Une petite capsule par jour, pendant un repas.",
+  "points": [
+   "1 000 UI par capsule",
+   "120 capsules, soit 4 mois",
+   "Capsule en gélatine, marque annoncée certifiée halal"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "La vitamine D3 contribue au maintien des os, des dents et des défenses naturelles. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B08ZNXTB7F",
+    "label": "Default Title",
+    "aed": 25.43,
+    "img": "https://m.media-amazon.com/images/I/71Ny3K8rH3L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-vitamine-d3-2000-ui-120-capsules",
+  "title": "Oladole vitamine D3 2000 UI, 120 capsules",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-vitamines"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-vitamines",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "La vitamine D3 en dosage renforcé, pour les os, les muscles et les défenses naturelles. Une petite capsule par jour, pendant un repas.",
+  "points": [
+   "2 000 UI par capsule",
+   "120 capsules, soit 4 mois",
+   "Capsule en gélatine, marque annoncée certifiée halal"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "La vitamine D3 en dosage renforcé, pour les os, les muscles et les défenses naturelles. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B08ZQHB4VY",
+    "label": "Default Title",
+    "aed": 29.23,
+    "img": "https://m.media-amazon.com/images/I/71CkLWIlMXL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-calcium-magnesium-zinc-vitamine-d3-150-capsules",
+  "title": "Oladole calcium, magnésium, zinc et vitamine D3, 150 capsules",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-mineraux"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-mineraux",
+  "weight_g": 320,
+  "option": "Title",
+  "intro": "Quatre nutriments réunis pour les os, les dents et les muscles. Prenez 3 capsules par jour avec les repas.",
+  "points": [
+   "Pour 3 capsules : calcium 1 000 mg, magnésium 400 mg, zinc 25 mg, vitamine D3 600 UI",
+   "150 capsules, soit 50 jours",
+   "Capsule en gélatine de bœuf, marque annoncée certifiée halal"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "Quatre nutriments réunis pour les os, les dents et les muscles. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0B29467CJ",
+    "label": "Default Title",
+    "aed": 48.0,
+    "img": "https://m.media-amazon.com/images/I/71nTorgZNGL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-biotine-2500-cheveux-peau-ongles-60-gelules",
+  "title": "Oladole biotine 2500 µg cheveux, peau et ongles, 60 gélules",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-beaute",
+   "cheveux",
+   "concern:cheveux"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-beaute",
+  "weight_g": 90,
+  "option": "Title",
+  "intro": "La biotine (vitamine B7) contribue au maintien de cheveux et d'une peau en bonne santé. Une gélule végétale par jour, après un repas.",
+  "points": [
+   "2 500 µg de biotine par gélule",
+   "60 gélules, soit 2 mois",
+   "Gélule végétale, sans gélatine",
+   "Signalez-le avant une prise de sang : la biotine peut fausser certains résultats"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "La biotine (vitamine B7) contribue au maintien de cheveux et d'une peau en bonne santé. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07RND838T",
+    "label": "Default Title",
+    "aed": 29.0,
+    "img": "https://m.media-amazon.com/images/I/71VR4xTUlmL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-gummies-biotine-cheveux-peau-ongles-60",
+  "title": "Oladole gummies biotine cheveux, peau et ongles, 60 gommes",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-beaute",
+   "cheveux",
+   "concern:cheveux"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-beaute",
+  "weight_g": 300,
+  "option": "Title",
+  "intro": "Des gommes fruitées framboise et myrtille avec de la biotine, des vitamines et du zinc, pour la routine beauté des adultes. Prenez 2 gommes par jour.",
+  "points": [
+   "10 000 µg de biotine, vitamines A, C, D3, E, B et zinc pour 2 gommes",
+   "60 gommes, soit 30 jours",
+   "À la pectine, sans gélatine",
+   "Signalez-le avant une prise de sang : la biotine peut fausser certains résultats"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "Des gommes fruitées framboise et myrtille avec de la biotine, des vitamines et du zinc, pour la routine beauté des adultes. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0H7B8JMMQ",
+    "label": "Default Title",
+    "aed": 44.0,
+    "img": "https://m.media-amazon.com/images/I/71CT+ziRC+L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-collagene-marin-vitamine-c-120-comprimes",
+  "title": "Oladole collagène marin et vitamine C, 120 comprimés",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-beaute"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-beaute",
+  "weight_g": 220,
+  "option": "Title",
+  "intro": "Du collagène marin et de la vitamine C pour accompagner la peau, les cheveux, les ongles et les articulations. La portion est de 6 comprimés par jour.",
+  "points": [
+   "6 000 mg de collagène marin et 60 mg de vitamine C pour 6 comprimés",
+   "120 comprimés, soit 20 jours",
+   "Contient du poisson"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "Du collagène marin et de la vitamine C pour accompagner la peau, les cheveux, les ongles et les articulations. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B08JNSGFK1",
+    "label": "Default Title",
+    "aed": 42.99,
+    "img": "https://m.media-amazon.com/images/I/71Biji7oExL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-collagene-marin-poudre-acide-hyaluronique-206-g",
+  "title": "Oladole collagène marin en poudre et acide hyaluronique, 206 g",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-beaute"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-beaute",
+  "weight_g": 320,
+  "option": "Title",
+  "intro": "Une poudre de collagène marin sans arôme, avec acide hyaluronique, vitamine C et biotine, pour la peau, les cheveux et les ongles. Mélangez une mesure par jour à votre boisson.",
+  "points": [
+   "Environ 5 g de collagène par mesure",
+   "206 g, soit environ 39 jours",
+   "Contient du poisson"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "Une poudre de collagène marin sans arôme, avec acide hyaluronique, vitamine C et biotine, pour la peau, les cheveux et les ongles. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09PL1MW8F",
+    "label": "Default Title",
+    "aed": 63.91,
+    "img": "https://m.media-amazon.com/images/I/81n+sYfLUNL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-fer-45-mg-100-comprimes",
+  "title": "Oladole fer 45 mg, 100 comprimés",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-mineraux"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-mineraux",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Le fer contribue à la formation des globules rouges et aide à réduire la fatigue en cas de manque. À prendre sur conseil d'un médecin ou après une analyse de sang.",
+  "points": [
+   "45 mg de fer par comprimé, 1 par jour",
+   "100 comprimés",
+   "Gardez hors de portée des enfants : un surdosage est dangereux"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "Le fer contribue à la formation des globules rouges et aide à réduire la fatigue en cas de manque. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B092552KL2",
+    "label": "Default Title",
+    "aed": 32.2,
+    "img": "https://m.media-amazon.com/images/I/7190LP0fmqL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-zinc-50-mg-100-comprimes",
+  "title": "Oladole zinc 50 mg, 100 comprimés",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-mineraux"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-mineraux",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Le zinc contribue aux défenses naturelles et au maintien d'une peau, de cheveux et d'ongles en bonne santé. Un comprimé par jour, pendant un repas.",
+  "points": [
+   "50 mg de zinc par comprimé, un dosage élevé",
+   "100 comprimés",
+   "Pas en continu sur plusieurs mois sans avis médical"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "Le zinc contribue aux défenses naturelles et au maintien d'une peau, de cheveux et d'ongles en bonne santé. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B08ZVHY2BP",
+    "label": "Default Title",
+    "aed": 39.0,
+    "img": "https://m.media-amazon.com/images/I/71TO4m23YqL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-vitamine-c-1000-mg-eglantier-100-comprimes",
+  "title": "Oladole vitamine C 1000 mg et églantier, 100 comprimés",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-vitamines"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-vitamines",
+  "weight_g": 190,
+  "option": "Title",
+  "intro": "La vitamine C soutient les défenses naturelles et la fabrication du collagène de la peau. Un comprimé par jour, pendant un repas.",
+  "points": [
+   "1 000 mg de vitamine C par comprimé",
+   "100 comprimés, soit plus de 3 mois",
+   "Sans gélatine"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "La vitamine C soutient les défenses naturelles et la fabrication du collagène de la peau. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B07ZKT9TCD",
+    "label": "Default Title",
+    "aed": 34.0,
+    "img": "https://m.media-amazon.com/images/I/51OdyHiR+VL._AC_SL1000_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "oladole-complexe-vitamines-b-acide-folique-vitamine-c-120-comprimes",
+  "title": "Oladole vitamines B, acide folique et vitamine C, 120 comprimés",
+  "vendor": "Oladole",
+  "product_type": "Compléments & nutrition",
+  "tags_base": [
+   "cat:complements",
+   "nouveau",
+   "stock:sur-commande",
+   "sur-commande",
+   "rayon:complements-vitamines",
+   "sub:cp-vitamines"
+  ],
+  "rayon": "rayon:complements-vitamines",
+  "sub": "sub:cp-vitamines",
+  "weight_g": 130,
+  "option": "Title",
+  "intro": "Les vitamines du groupe B aident à transformer les aliments en énergie et à réduire la fatigue. Un comprimé par jour, pendant un repas.",
+  "points": [
+   "Vitamines B1, B2, B3, B5, B6, B9, B12, biotine et vitamine C",
+   "120 comprimés, soit 4 mois",
+   "Sans gélatine"
+  ],
+  "note": "Complément alimentaire. Ne remplace pas une alimentation variée. Demandez conseil à un professionnel de santé en cas de grossesse, d'allaitement ou de traitement.",
+  "seo_desc": "Les vitamines du groupe B aident à transformer les aliments en énergie et à réduire la fatigue. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B09MCVTF72",
+    "label": "Default Title",
+    "aed": 39.0,
+    "img": "https://m.media-amazon.com/images/I/51DWVt4MW-L._AC_SL1000_.jpg"
+   }
+  ]
+ }
+]
