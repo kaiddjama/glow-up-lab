@@ -1,0 +1,2241 @@
+{
+ "products": [
+  {
+   "handle": "tirtir-mask-fit-red-cushion",
+   "variants": [
+    {
+     "sku": "B0DBZHM3XS",
+     "label": "10C Shell",
+     "url": "https://m.media-amazon.com/images/I/71SlqvdbBmL._AC_SL1500_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0D2KWV799",
+     "label": "13C Fair",
+     "url": "https://m.media-amazon.com/images/I/71UXZS5vZsL._AC_SL1500_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0D2KZS28Q",
+     "label": "13N Fair Ivory",
+     "url": "https://m.media-amazon.com/images/I/71UXZS5vZsL._AC_SL1500_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0D2L1YLNR",
+     "label": "15C Fair Porcelain",
+     "url": "https://m.media-amazon.com/images/I/71Xr+C6iW9L._AC_SL1500_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B09LCGN136",
+     "label": "17C Porcelain",
+     "url": "https://m.media-amazon.com/images/I/71pIRUonQlL._AC_SL1500_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0D2L21YMS",
+     "label": "21C Cool Ivory",
+     "url": "https://m.media-amazon.com/images/I/71YSUF6ttoL._AC_SL1500_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0CS6BFDM7",
+     "label": "21W Natural Ivory",
+     "url": "https://m.media-amazon.com/images/I/71QP-gBAY7L._AC_SL1500_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0CR9LFM72",
+     "label": "24N Latte",
+     "url": "https://m.media-amazon.com/images/I/71DW3KkW6IL._AC_SL1500_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0CS6DG353",
+     "label": "24W Soft Beige",
+     "url": "https://m.media-amazon.com/images/I/71HmxkTaO5L._AC_SL1500_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0D58K45NC",
+     "label": "27C Cool Beige",
+     "url": "https://m.media-amazon.com/images/I/71Kqu5uGuoL._AC_SL1500_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0CR9KM7RJ",
+     "label": "27N Camel",
+     "url": "https://m.media-amazon.com/images/I/71znmuVksaL._AC_SL1500_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0D2L39Y4P",
+     "label": "33N Macchiato",
+     "url": "https://m.media-amazon.com/images/I/71xjNRy+bbL._AC_SL1500_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0CR9L4TFV",
+     "label": "25N Mocha",
+     "url": "https://m.media-amazon.com/images/I/71pOvy5s0-L._AC_SL1500_.jpg",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "elf-16hr-camo-concealer-correcteur-6-ml",
+   "variants": [
+    {
+     "sku": "B08LHH6PJC",
+     "label": "Deep Caramel",
+     "rename": "Deep Caramel",
+     "urls": [
+      "https://m.media-amazon.com/images/I/41DwFxJzGCL._AC_SL1000_.jpg",
+      {
+       "url": "https://m.media-amazon.com/images/I/61btkTLuhoL._AC_SL1500_.jpg",
+       "crop": [
+        0,
+        0,
+        1,
+        0.8
+       ],
+       "h": 0.35
+      }
+     ],
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "tirtir-waterism-tinted-lip-gloss-mini",
+   "variants": [
+    {
+     "sku": "B0DSBX9Y8K",
+     "label": "06 Honey Nut (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51X-zu5gFBL._AC_SL1080.jpg?v=1792824488",
+     "redo": true
+    },
+    {
+     "sku": "B0DSBVZVH7",
+     "label": "08 Summer Pumpkin (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/510No-AoqdL._AC_SL1080.jpg?v=1792824488",
+     "redo": true
+    },
+    {
+     "sku": "B0DSBWFP5S",
+     "label": "05 Scotch Shot (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51FrC4F5VvL._AC_SL1080.jpg?v=1792824489",
+     "redo": true
+    },
+    {
+     "sku": "B0DSBWV59L",
+     "label": "03 Sand Mond (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51o89xQitRL._AC_SL1080.jpg?v=1792824488",
+     "redo": true
+    },
+    {
+     "sku": "B0DSBTBZQ9",
+     "label": "02 Merry Coral (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51xdS9rjMEL._AC_SL1080.jpg?v=1792824488",
+     "redo": true
+    },
+    {
+     "sku": "B0DSBWW7Z1",
+     "label": "01 Mauve Rose (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51f3Dcq7eTL._AC_SL1080.jpg?v=1792824488",
+     "redo": true
+    },
+    {
+     "sku": "B0D4TSYF8G",
+     "label": "01 Mauve Rose (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D4TSYF8G.jpg?v=1798140749",
+     "redo": true
+    },
+    {
+     "sku": "B0D798SFDS",
+     "label": "02 Merry Coral (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D798SFDS.jpg?v=1798140749",
+     "redo": true
+    },
+    {
+     "sku": "B0D799Y4QC",
+     "label": "03 Sand Mond (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D799Y4QC.jpg?v=1798140749",
+     "redo": true
+    },
+    {
+     "sku": "B0D79BV8N6",
+     "label": "04 Fig Peach (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D79BV8N6.jpg?v=1798140749",
+     "redo": true
+    },
+    {
+     "sku": "B0D79BNKDN",
+     "label": "05 Scotch Shot (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D79BNKDN.jpg?v=1798140749",
+     "redo": true
+    },
+    {
+     "sku": "B0D799SG7B",
+     "label": "06 Honey Nut (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D799SG7B.jpg?v=1798140749",
+     "redo": true
+    },
+    {
+     "sku": "B0D79CJD2R",
+     "label": "07 Cassis Plum (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D79CJD2R.jpg?v=1798140749",
+     "redo": true
+    },
+    {
+     "sku": "B0D4V94N23",
+     "label": "08 Summer Pumpkin (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D4V94N23.jpg?v=1798140749",
+     "redo": true
+    },
+    {
+     "sku": "B0D799XWBS",
+     "label": "09 Salmon Syrup (4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D799XWBS.jpg?v=1798140749",
+     "redo": true
+    },
+    {
+     "sku": "B0DSBVZVH5",
+     "label": "27 Muty Rose (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DSBVZVH5.jpg?v=1798140749",
+     "redo": true
+    },
+    {
+     "sku": "B0DSBV3R9K",
+     "label": "29 Eveny (mini 1,77 ml)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51DUz2_z0FL._AC_SL1080.jpg?v=1792824488",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-lip-iv-gloss-teinte-hydratant",
+   "variants": [
+    {
+     "sku": "B0DK7S132D",
+     "label": "Mocha Me Wet",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-mocha-me-wet_4c79e24d-2c48-4af2-8ad4-ac159748288a.jpg?v=1792131777",
+     "redo": true
+    },
+    {
+     "sku": "B0DK7VKTY1",
+     "label": "Espresso Soak",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-espresso-soak.jpg?v=1792131776",
+     "redo": true
+    },
+    {
+     "sku": "B0DKPDGXYZ",
+     "label": "Caramel Drip",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-caramel-drip_b2f57225-c5d5-4323-beb2-278b23b51e73.jpg?v=1792131176",
+     "redo": true
+    },
+    {
+     "sku": "B0DMFJPK74",
+     "label": "Cocoa Quench!",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-cocoa-quench.jpg?v=1792131777",
+     "redo": true
+    },
+    {
+     "sku": "B0DK7TXTGY",
+     "label": "Hydra-Honey",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-hydra-honey_af3e9b0c-08e3-4469-8500-2921c7266349.jpg?v=1792131777",
+     "redo": true
+    },
+    {
+     "sku": "B0DK7V357Z",
+     "label": "Drippin' In Rose",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-drippin-in-rose_4c343839-202c-4118-a2e7-edda1262350a.jpg?v=1792131777",
+     "redo": true
+    },
+    {
+     "sku": "B0DK7TCD9H",
+     "label": "Blush Rush",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-blush-rush.jpg?v=1792131777",
+     "redo": true
+    },
+    {
+     "sku": "B0DK7VS9QB",
+     "label": "Berry Thirsty",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-berry-thirsty.jpg?v=1792131777",
+     "redo": true
+    },
+    {
+     "sku": "B0DK7W9DJY",
+     "label": "Cranberry Splash",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-cranberry-splash.jpg?v=1792131780",
+     "redo": true
+    },
+    {
+     "sku": "B0DK7TPLPK",
+     "label": "Red-y. Set. Wet!",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-red-y-set-wet.jpg?v=1792131777",
+     "redo": true
+    },
+    {
+     "sku": "B0DKPBC41X",
+     "label": "Burst That Tang!",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-burst-that-tang.jpg?v=1792131777",
+     "redo": true
+    },
+    {
+     "sku": "B0DK7TJ545",
+     "label": "Bubblegum Burst",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lip-iv-gloss-teinte-hydratant-bubblegum-burst.jpg?v=1792131777",
+     "redo": true
+    },
+    {
+     "sku": "B0DK7W5JB6",
+     "label": "Mauve N' Moist",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DK7W5JB6.jpg?v=1793628101",
+     "redo": true
+    },
+    {
+     "sku": "B0DK7TLK1C",
+     "label": "Water 'Bout Wine?",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DK7TLK1C.jpg?v=1793628101",
+     "redo": true
+    },
+    {
+     "sku": "B0DMFMKWWS",
+     "label": "Grape Gushin'",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DMFMKWWS.jpg?v=1793628101",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-fat-oil-lip-drip-4-8-ml",
+   "variants": [
+    {
+     "sku": "B0BL9Y85VG",
+     "label": "01 My Main",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-my-primary.jpg?v=1792131176",
+     "redo": true
+    },
+    {
+     "sku": "B0D686D836",
+     "label": "Chillin Like A Villain",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-chillin-like-a-villain.jpg?v=1792131597",
+     "redo": true
+    },
+    {
+     "sku": "B0D68GVTZN",
+     "label": "Inside Scoop",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-inside-scoop.jpg?v=1792131597",
+     "redo": true
+    },
+    {
+     "sku": "B0BL94TDYQ",
+     "label": "Supermodel",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-supermodel.jpg?v=1792131597",
+     "redo": true
+    },
+    {
+     "sku": "B0BL8HXJMX",
+     "label": "Newsfeed",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-newsfeed.jpg?v=1792131597",
+     "redo": true
+    },
+    {
+     "sku": "B0BL8HQNTP",
+     "label": "04 That's Chic",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-04-that-s-chic.jpg?v=1792131597",
+     "redo": true
+    },
+    {
+     "sku": "B0BL9JMT13",
+     "label": "Scrollin",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-scrollin.jpg?v=1792131597",
+     "redo": true
+    },
+    {
+     "sku": "B0D686ZYF2",
+     "label": "Splash Of Cream",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-splash-of-cream.jpg?v=1792131600",
+     "redo": true
+    },
+    {
+     "sku": "B0D68KM6V1",
+     "label": "Sprinkle Sprinkle",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-sprinkle-sprinkle.jpg?v=1792131597",
+     "redo": true
+    },
+    {
+     "sku": "B0D67Y52L1",
+     "label": "Losin Control",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-fat-oil-lip-drip-4-8-ml-losin-control.jpg?v=1792131597",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "rom-nd-juicy-lasting-tint",
+   "variants": [
+    {
+     "sku": "B0855YQYFG",
+     "label": "05 Rose Splash (Glasting Water Tint, 4 g)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/71ea2z1zGCL._SR1312_1312_BO144_255_255_255.jpg?v=1792825085",
+     "redo": true
+    },
+    {
+     "sku": "B0C2TN3FZR",
+     "label": "31 Bare Apricot",
+     "rename": "31 Bare Apricot",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0C2TN3FZR.jpg?v=1797874980",
+     "redo": true
+    },
+    {
+     "sku": "B0C2TN72H6",
+     "label": "33 Bare Vine",
+     "rename": "33 Bare Vine",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0C2TN72H6.jpg?v=1797874980",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "wonderskin-wonder-blading-encre-levres-peel-off",
+   "variants": [
+    {
+     "sku": "B0BGSW6XBP",
+     "label": "Lovely (brun châtaigne)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BGSW6XBP.jpg?v=1798509347",
+     "redo": true
+    },
+    {
+     "sku": "B0BD94Y2S9",
+     "label": "Hayley (rouge neutre)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BD94Y2S9.jpg?v=1798509347",
+     "redo": true
+    },
+    {
+     "sku": "B0C28VSTM7",
+     "label": "Playful (rouge baie)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0C28VSTM7.jpg?v=1798509347",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-mello-jello-baume-levres",
+   "variants": [
+    {
+     "sku": "B0CY5J2NHB",
+     "label": "Garnet",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CY5J2NHB.jpg?v=1798107705",
+     "redo": true
+    },
+    {
+     "sku": "B0CY5HZ9KB",
+     "label": "Ruby",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CY5HZ9KB.jpg?v=1798107705",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-buttery-bling-stick-enlumineur",
+   "variants": [
+    {
+     "sku": "B0FVXL3XPV",
+     "label": "Pink Satin",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FVXL3XPV.jpg?v=1798107205",
+     "redo": true
+    },
+    {
+     "sku": "B0FVXJYPPG",
+     "label": "Rose Rush",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FVXJYPPG.jpg?v=1798107205",
+     "redo": true
+    },
+    {
+     "sku": "B0FVXBTWC3",
+     "label": "Gold Rings",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FVXBTWC3.jpg?v=1798107205",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "wet-n-wild-megaglo-poudre-illuminatrice-blossom-glow",
+   "variants": [
+    {
+     "sku": "B0797F7XW5",
+     "label": "Blossom Glow",
+     "url": "https://m.media-amazon.com/images/I/81fJZC+5-mL._AC_SL1500_.jpg",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-jumbo-eye-pencil",
+   "variants": [
+    {
+     "sku": "B001TK4LM8",
+     "label": "604 Milk",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-jumbo-eye-pencil-604-milk.jpg?v=1792131777",
+     "redo": true
+    },
+    {
+     "sku": "B002QI4ST8",
+     "label": "636 Donut (Lilac)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B002QI4ST8.jpg?v=1797875019",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "essence-juicy-bomb-gloss-repulpant",
+   "variants": [
+    {
+     "sku": "B0GX23VWMM",
+     "label": "04",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GX23VWMM_7920c2ee-49fb-449f-9730-4ca9d9022293.jpg?v=1794739996",
+     "redo": true
+    },
+    {
+     "sku": "B0GJPY98LN",
+     "label": "08",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GJPY98LN_5a6106d8-07cf-47c1-b7f5-95fbbeb8ea9a.jpg?v=1794739996",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "maybelline-superstay-matte-ink",
+   "variants": [
+    {
+     "sku": "B0816PBHHF",
+     "label": "Warm Blush Pink",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0816PBHHF.jpg?v=1797874930",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "essence-jelly-jewels-stick-paillete-2-5-g",
+   "variants": [
+    {
+     "sku": "B0FKC37D4W",
+     "label": "02 Diamond Dust",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FKC37D4W_c8538c0e-65b7-45c6-beb3-04b58c129cc1.jpg?v=1794739651",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "essence-what-the-fake-gloss-repulpant",
+   "variants": [
+    {
+     "sku": "B0GJPPMSK4",
+     "label": "100",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GJPPMSK4_f65e0735-e015-4427-b8a1-6652a8c274f2.jpg?v=1794740624",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "essence-juicy-bomb-baume-glossy-2-5-g",
+   "variants": [
+    {
+     "sku": "B0D6NDQCRB",
+     "label": "02 So Berry Cute",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D6NDQCRB_f86ee4b2-66dd-458d-9060-484b1fb720d5.jpg?v=1794739750",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "tirtir-mask-fit-ai-filter-cushion",
+   "variants": [
+    {
+     "sku": "B0F6C9TD2L",
+     "label": "23N Sand (mini 4,5 g)",
+     "urls": [
+      "https://m.media-amazon.com/images/I/61vpfvJOwiL._AC_SL1500_.jpg",
+      {
+       "url": "https://m.media-amazon.com/images/I/61ue09fUc1L._AC_SL1080_.jpg",
+       "crop": [
+        0.112,
+        0.52,
+        0.25,
+        0.612
+       ],
+       "h": 0.3
+      }
+     ],
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "loreal-true-match-foundation-30-ml",
+   "variants": [
+    {
+     "sku": "B07QVGYL97",
+     "label": "10N Cocoa",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/unnamed_9e881894-4a10-4157-807f-42a860688735.jpg?v=1792348631",
+     "redo": true
+    },
+    {
+     "sku": "B01BNCWZU6",
+     "label": "7R Ambre Rosé",
+     "rename": "7R Ambre Rosé",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/unnamed_aec355af-5ccd-4077-a879-e18345bbe446.jpg?v=1792348632",
+     "redo": true
+    },
+    {
+     "sku": "B01CQLIVTC",
+     "label": "3R Beige Rosé",
+     "rename": "3R Beige Rosé",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/unnamed_29ab4971-4dd3-46ea-8771-ca259f9a2250.jpg?v=1792348632",
+     "redo": true
+    },
+    {
+     "sku": "B0BCH41Y8G",
+     "label": "W2.5 Light Medium",
+     "rename": "W2.5 Light Medium",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCH41Y8G.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCH2CZTJ",
+     "label": "C3 Light Medium",
+     "rename": "C3 Light Medium",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCH2CZTJ.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCH6Y3D7",
+     "label": "N2 Light",
+     "rename": "N2 Light",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCH6Y3D7.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BFRV3GCS",
+     "label": "C5 Medium",
+     "rename": "C5 Medium",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BFRV3GCS.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCH488X6",
+     "label": "C7 Medium Deep",
+     "rename": "C7 Medium Deep",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCH488X6.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCGXNC3Z",
+     "label": "W9 Medium Deep",
+     "rename": "W9 Medium Deep",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCGXNC3Z.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BFRVV836",
+     "label": "W5 Medium",
+     "rename": "W5 Medium",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BFRVV836.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCH4MQ7Z",
+     "label": "C9 Deep",
+     "rename": "C9 Deep",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCH4MQ7Z.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCJ1FM5W",
+     "label": "W10.5 Deep",
+     "rename": "W10.5 Deep",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCJ1FM5W.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCH4W84N",
+     "label": "C1.5 Light",
+     "rename": "C1.5 Light",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCH4W84N.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCH2ZL1X",
+     "label": "N0.5 Light",
+     "rename": "N0.5 Light",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCH2ZL1X.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCH33BRJ",
+     "label": "C2.5 Light Medium",
+     "rename": "C2.5 Light Medium",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCH33BRJ.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCGZ5KRL",
+     "label": "C1 Light",
+     "rename": "C1 Light",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCGZ5KRL.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCH357LC",
+     "label": "W4 Light Medium",
+     "rename": "W4 Light Medium",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCH357LC.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCH31JQW",
+     "label": "W6 Medium",
+     "rename": "W6 Medium",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCH31JQW.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCH2254Q",
+     "label": "C6 Medium",
+     "rename": "C6 Medium",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCH2254Q.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCH5WVW6",
+     "label": "N4 Light Medium",
+     "rename": "N4 Light Medium",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCH5WVW6.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCH6GVJ1",
+     "label": "C2 Light",
+     "rename": "C2 Light",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCH6GVJ1.jpg?v=1797875094",
+     "redo": true
+    },
+    {
+     "sku": "B0BCGZZ62V",
+     "label": "C4 Light Medium",
+     "rename": "C4 Light Medium",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BCGZZ62V.jpg?v=1797875094",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "revlon-colorstay-foundation-peau-mixte-a-grasse-spf-15-30-ml",
+   "variants": [
+    {
+     "sku": "B0039UTV58",
+     "label": "380 Rich Ginger",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/revlon-colorstay-foundation-peau-mixte-a-grasse-spf-15-30-ml-380-rich-ginger.jpg?v=1792130635",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "catrice-hd-liquid-coverage-foundation-30-ml",
+   "variants": [
+    {
+     "sku": "B01LZT2C73",
+     "label": "020 Rose Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-020-pink-beige.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B01LXJ0GF3",
+     "label": "010 Light Beige",
+     "rename": "010 Light Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-light-beige.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B01M1E53HL",
+     "label": "030 Sand Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-030-sand-beige.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B07LHJ87BS",
+     "label": "036 Hazelnut Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-036-hazelnut-beige.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B07QCNVXRT",
+     "label": "080 Caramel Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-080-caramel-beige.jpg?v=1792131167",
+     "redo": true
+    },
+    {
+     "sku": "B07QGT2FKJ",
+     "label": "002 Porcelain Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-002-porcelain-beige.jpg?v=1792130840",
+     "redo": true
+    },
+    {
+     "sku": "B07W72MV3P",
+     "label": "005 Ivory Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-005-ivory-beige.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B07W4X2MY9",
+     "label": "034 Medium Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-034-medium-beige.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B07WLR2HLG",
+     "label": "042 Sandy Rose",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-042-sandy-rose.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B07W4X2HVB",
+     "label": "038 Honey Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-038-honey-beige.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B07W85XZCR",
+     "label": "037 Golden Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-037-golden-beige.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B07M59RR5G",
+     "label": "035 Natural Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-035-natural-beige.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B08PDVJWJ3",
+     "label": "Warm Driftwood",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-warm-driftwood.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B07W621KSF",
+     "label": "Camel Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-camel-beige.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B08YFCBD4T",
+     "label": "050 Rosy Ash",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-050-rosy-ash.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B07Z9LJP9L",
+     "label": "048 Desert Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-048-desert-beige.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B07BNY1TVP",
+     "label": "065 Bronze Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-065-bronze-beige.jpg?v=1792130988",
+     "redo": true
+    },
+    {
+     "sku": "B07BNWYZVD",
+     "label": "070 Toffee Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-070-toffee-beige.jpg?v=1792130987",
+     "redo": true
+    },
+    {
+     "sku": "B08PDXS3NC",
+     "label": "Warm Bamboo",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-warm-bamboo.jpg?v=1792131167",
+     "redo": true
+    },
+    {
+     "sku": "B0DPB95PKQ",
+     "label": "066 Warm Toffee",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-066-warm-toffee.jpg?v=1792131167",
+     "redo": true
+    },
+    {
+     "sku": "B07BNXBDYT",
+     "label": "085 Chestnut Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-085-chestnut-beige.jpg?v=1792131167",
+     "redo": true
+    },
+    {
+     "sku": "B0DPB7S11Z",
+     "label": "082 Warm Caramel",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-082-warm-caramel.jpg?v=1792131167",
+     "redo": true
+    },
+    {
+     "sku": "B07Z9QCG7H",
+     "label": "090 Espresso Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-090-espresso-beige.jpg?v=1792131167",
+     "redo": true
+    },
+    {
+     "sku": "B092R1R8J5",
+     "label": "095 Deep Mahogany",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-095-deep-mahogany.jpg?v=1792131167",
+     "redo": true
+    },
+    {
+     "sku": "B0DPB8P7L3",
+     "label": "097 Cool Mocha",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/catrice-hd-liquid-coverage-foundation-30-ml-097-cool-mocha.jpg?v=1792131167",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-buttery-bliss-blush-stick",
+   "variants": [
+    {
+     "sku": "B0F1RZR7SS",
+     "label": "Hush Hush",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-buttery-bliss-blush-stick-hush-hush.jpg?v=1792131818",
+     "redo": true
+    },
+    {
+     "sku": "B0F1STTL2J",
+     "label": "Rose Ritual",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-buttery-bliss-blush-stick-rose-ritual.jpg?v=1792130812",
+     "redo": true
+    },
+    {
+     "sku": "B0F1SGKPB6",
+     "label": "Painted Peony",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-buttery-bliss-blush-stick-painted-peony.jpg?v=1792130812",
+     "redo": true
+    },
+    {
+     "sku": "B0F1SBRC34",
+     "label": "Guava Juice",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-buttery-bliss-blush-stick-guava-juice.jpg?v=1792130813",
+     "redo": true
+    },
+    {
+     "sku": "B0F1S2GXHP",
+     "label": "Cherry Pick",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-buttery-bliss-blush-stick-cherry-pick.jpg?v=1792130812",
+     "redo": true
+    },
+    {
+     "sku": "B0F1SLQLZ2",
+     "label": "Love Cake",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-buttery-bliss-blush-stick-love-cake.jpg?v=1792130812",
+     "redo": true
+    },
+    {
+     "sku": "B0F1S7M7GH",
+     "label": "Chestnut Flush",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-buttery-bliss-blush-stick-chestnut-flush.jpg?v=1792130812",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "summer-fridays-lip-butter-balm-15-g",
+   "variants": [
+    {
+     "sku": "B09FYHDW6P",
+     "label": "Vanilla",
+     "url": "https://m.media-amazon.com/images/I/51KizE39+fL._AC_SL1500_.jpg",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-mascara-2-en-1-volume-et-longueur-waterproof",
+   "variants": [
+    {
+     "sku": "B0GVX5J3X7",
+     "label": "Tubing Black",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GVX5J3X7.jpg?v=1797874973",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-glow-bloom-highlighter-liquide-vanilla-frost",
+   "variants": [
+    {
+     "sku": "B0BHQQSX91",
+     "label": "Vanilla Frost",
+     "url": "https://m.media-amazon.com/images/I/31stsWfUllL._AC_SL1199_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0HK35QC3J",
+     "label": "06 Silver Ice",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0HK35QC3J.jpg?v=1798107760",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "e-l-f-putty-blush-10-g",
+   "variants": [
+    {
+     "sku": "B0947CYBHW",
+     "label": "Tahiti",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/e-l-f-putty-blush-10-g-tahiti_2140c724-c962-49a1-bb75-b3f010e92c6d.jpg?v=1792131384",
+     "redo": true
+    },
+    {
+     "sku": "B0985MMG9N",
+     "label": "Caribbean",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/e-l-f-putty-blush-10-g-caribbean.jpg?v=1792131350",
+     "redo": true
+    },
+    {
+     "sku": "B08T7CQ45X",
+     "label": "Turks and Caicos",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/e-l-f-putty-blush-10-g-turks-and-caicos.jpg?v=1792131350",
+     "redo": true
+    },
+    {
+     "sku": "B08T7CY6JC",
+     "label": "Bora Bora",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/e-l-f-putty-blush-10-g-bora-bora_69b544f7-e27c-4f08-adc3-37cb5ef9e87a.jpg?v=1792131356",
+     "redo": true
+    },
+    {
+     "sku": "B08T7D159C",
+     "label": "Maldives",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/e-l-f-putty-blush-10-g-maldives_98fb26cc-3c1d-481c-b47f-7759a255d83a.jpg?v=1792131351",
+     "redo": true
+    },
+    {
+     "sku": "B096N5YZ3H",
+     "label": "Fiji",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/e-l-f-putty-blush-10-g-fiji.jpg?v=1792131351",
+     "redo": true
+    },
+    {
+     "sku": "B08T7FGVXD",
+     "label": "Bali",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/e-l-f-putty-blush-10-g-bali.jpg?v=1792131351",
+     "redo": true
+    },
+    {
+     "sku": "B08T79Q8VF",
+     "label": "Bahamas",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/e-l-f-putty-blush-10-g-bahamas.jpg?v=1792131351",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "maybelline-lifter-gloss-a-lacide-hyaluronique-5-4-ml",
+   "variants": [
+    {
+     "sku": "B08XXKNND2",
+     "label": "007 Amber",
+     "rename": "007 Amber",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-lifter-gloss-a-lacide-hyaluronique-5-4-ml-amber.jpg?v=1792130639",
+     "redo": true
+    },
+    {
+     "sku": "B08XXQSDTH",
+     "label": "005 Petal",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-lifter-gloss-a-lacide-hyaluronique-5-4-ml-pink.jpg?v=1792130639",
+     "redo": true
+    },
+    {
+     "sku": "B08HLSL2FV",
+     "label": "003 Moon",
+     "rename": "003 Moon",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-lifter-gloss-a-lacide-hyaluronique-5-4-ml-moon.jpg?v=1792130640",
+     "redo": true
+    },
+    {
+     "sku": "B08XXSYKL1",
+     "label": "009 Topaz",
+     "rename": "009 Topaz",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-lifter-gloss-a-lacide-hyaluronique-5-4-ml-09-topaz.jpg?v=1792130640",
+     "redo": true
+    },
+    {
+     "sku": "B08XXRK9BS",
+     "label": "008 Stone",
+     "rename": "008 Stone",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-lifter-gloss-a-lacide-hyaluronique-5-4-ml-08-stone.jpg?v=1792130640",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-hd-finishing-powder-8-g",
+   "variants": [
+    {
+     "sku": "B014WOHZES",
+     "label": "01 Translucent",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-hd-finishing-powder-8-g-01-translucent.jpg?v=1792131176",
+     "redo": true
+    },
+    {
+     "sku": "B00Y1HYX8S",
+     "label": "02 Banana",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-hd-finishing-powder-8-g-02-banana.jpg?v=1792131597",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-glass-lock-gloss-effet-verre",
+   "variants": [
+    {
+     "sku": "B0G2XX5WJN",
+     "label": "High Key",
+     "url": "https://img.ltwebstatic.com/v4/j/dps/PS202608285141/201eb0915ca95f142b664fca769107a50116965234f46f039e9d2af0f1714aeb.jpg",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-boldline-gel-liner-waterproof",
+   "variants": [
+    {
+     "sku": "B0GDCHCMP1",
+     "label": "Noir",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GDCHCMP1.jpg?v=1798107323",
+     "redo": true
+    },
+    {
+     "sku": "B0GDD1LSB5",
+     "label": "Argent",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GDD1LSB5.jpg?v=1798107323",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "e-l-f-power-grip-dewy-setting-spray-80-ml",
+   "variants": [
+    {
+     "sku": "B0CXQR14J3",
+     "label": "Transparent",
+     "rename": "Transparent",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/e-l-f-power-grip-dewy-setting-spray-80-ml-1.jpg?v=1792131383",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "essence-hydra-kiss-huile-levres-brillante-4-ml",
+   "variants": [
+    {
+     "sku": "B0DQTRTXFP",
+     "label": "06 Cranberry Is Back",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DQTRTXFP.jpg?v=1797448114",
+     "redo": true
+    },
+    {
+     "sku": "B0DQTTJ3FC",
+     "label": "07 Classy Glassy",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DQTTJ3FC.jpg?v=1797448114",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-epic-wear-liner-stick",
+   "variants": [
+    {
+     "sku": "B08B22WRF3",
+     "label": "Gunmetal Gaze",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-epic-wear-liner-stick-gunmetal-gaze.jpg?v=1792131358",
+     "redo": true
+    },
+    {
+     "sku": "B08B22XWC3",
+     "label": "15 Frosted Lilac",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-epic-wear-liner-stick-15-frosted-lilac.jpg?v=1792131597",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "revolution-loose-baking-powder-poudre-libre-32-g",
+   "variants": [
+    {
+     "sku": "B0D476D1F9",
+     "label": "Peach",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D476D1F9.jpg?v=1793629761",
+     "redo": true
+    },
+    {
+     "sku": "B0D4752RVV",
+     "label": "Rose",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D4752RVV.jpg?v=1793629762",
+     "redo": true
+    },
+    {
+     "sku": "B07NGV8XMK",
+     "label": "Banana Deep",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07NGV8XMK.jpg?v=1793629762",
+     "redo": true
+    },
+    {
+     "sku": "B081X3KTGW",
+     "label": "Banana",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B081X3KTGW.jpg?v=1793629761",
+     "redo": true
+    },
+    {
+     "sku": "B07NGQ2TWQ",
+     "label": "Banana Light",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07NGQ2TWQ.jpg?v=1793629762",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-suede-matte-lip-liner-1-g",
+   "variants": [
+    {
+     "sku": "B07GXDD1FX",
+     "label": "Girl, Bye 58",
+     "rename": "Girl, Bye 58",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/71UqWhIukRL._SR1312_1312_BO144_255_255_255.jpg?v=1792824957",
+     "redo": true
+    },
+    {
+     "sku": "B07GXDFR42",
+     "label": "Brunch Me 53",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-suede-matte-lip-liner-1-g-brunch-me-53.jpg?v=1792130277",
+     "redo": true
+    },
+    {
+     "sku": "B07GXDR7TV",
+     "label": "52 Free Spirit",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-suede-matte-lip-liner-1-g-52-free-spirit.jpg?v=1792130276",
+     "redo": true
+    },
+    {
+     "sku": "B06X3Z4WWM",
+     "label": "Cannes",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-suede-matte-lip-liner-1-g-cannes.jpg?v=1792130276",
+     "redo": true
+    },
+    {
+     "sku": "B01MYYRZ7T",
+     "label": "Los Angeles",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-suede-matte-lip-liner-1-g-los-angeles.jpg?v=1792130276",
+     "redo": true
+    },
+    {
+     "sku": "B06X3Z4XRQ",
+     "label": "26 Maison",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-suede-matte-lip-liner-1-g-26-maison.jpg?v=1792130276",
+     "redo": true
+    },
+    {
+     "sku": "B07GXGT355",
+     "label": "67 Moonwalk",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-suede-matte-lip-liner-1-g-67-moonwalk.jpg?v=1792130276",
+     "redo": true
+    },
+    {
+     "sku": "B06WLPJDG2",
+     "label": "12 Vintage",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-suede-matte-lip-liner-1-g-12-vintage.jpg?v=1792130276",
+     "redo": true
+    },
+    {
+     "sku": "B06WGT6L81",
+     "label": "Club Hopper 23",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-suede-matte-lip-liner-1-g-club-hopper-23.jpg?v=1792130276",
+     "redo": true
+    },
+    {
+     "sku": "B01NBJ45OJ",
+     "label": "01 Stone Fox",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-suede-matte-lip-liner-1-g-01-stone-fox.jpg?v=1792130276",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-buttermelt-stix-enlumineur-creme-stick",
+   "variants": [
+    {
+     "sku": "B0FZC9W25K",
+     "label": "1 Big Melt Energy",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FZC9W25K.jpg?v=1793629211",
+     "redo": true
+    },
+    {
+     "sku": "B0FZC99K5B",
+     "label": "4 My Melt Era",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FZC99K5B.jpg?v=1793629211",
+     "redo": true
+    },
+    {
+     "sku": "B0FZC7GDV2",
+     "label": "3 That's So Melt",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FZC7GDV2.jpg?v=1793629211",
+     "redo": true
+    },
+    {
+     "sku": "B0FZC934C5",
+     "label": "9 Melt Down",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FZC934C5.jpg?v=1793629211",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "revolution-relove-baby-tint-levres-joues",
+   "variants": [
+    {
+     "sku": "B0BS41MFP6",
+     "label": "Fuchsia",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0BS41MFP6.jpg?v=1794744991",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sally-hansen-good-kind-pure-vernis-a-ongles-vegane-10-ml",
+   "variants": [
+    {
+     "sku": "B08149568R",
+     "label": "Cherry Amore",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B08149568R.jpg?v=1793007373",
+     "redo": true
+    },
+    {
+     "sku": "B08148VFKJ",
+     "label": "Eco-Rose",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B08148VFKJ.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B081FBSP9K",
+     "label": "Laven-Dear",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B081FBSP9K.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B08148QQNQ",
+     "label": "White Tea",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B08148QQNQ.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B08LJ2WL7Y",
+     "label": "Mint Refresh",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B08LJ2WL7Y.jpg?v=1793007374",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "tirtir-prism-highlighter-duo",
+   "variants": [
+    {
+     "sku": "B0FWHKSRFV",
+     "label": "03 Purple Meteo",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/713JmNIySXL._AC_SL1080.jpg?v=1792824488",
+     "redo": true
+    },
+    {
+     "sku": "B0FWJBQH38",
+     "label": "02 Rosegold Solar",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/71dsMZ_-hUL._AC_SL1080.jpg?v=1792824816",
+     "redo": true
+    },
+    {
+     "sku": "B0FWJ63K4C",
+     "label": "01 Champagne Halo",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/71MOObvo-xL._AC_SL1080.jpg?v=1792824816",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "huda-beauty-faux-filler-lip-gloss-3-9-ml",
+   "variants": [
+    {
+     "sku": "B0CY8KJ685",
+     "label": "Glassy",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/huda-beauty-faux-filler-lip-gloss-3-9-ml-glassy.jpg?v=1792131840",
+     "redo": true
+    },
+    {
+     "sku": "B0CY5DJKWB",
+     "label": "Posh",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/huda-beauty-faux-filler-lip-gloss-3-9-ml-posh.jpg?v=1792131768",
+     "redo": true
+    },
+    {
+     "sku": "B0CY8HZHJ8",
+     "label": "Foxy",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/huda-beauty-faux-filler-lip-gloss-3-9-ml-foxy.jpg?v=1792131769",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-blur-in-a-bottle-poudre-libre-fixante",
+   "variants": [
+    {
+     "sku": "B0GGB6R1X1",
+     "label": "Translucent",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GGB6R1X1.jpg?v=1793629763",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "maybelline-fit-me-dewy-smooth-foundation-30-ml",
+   "variants": [
+    {
+     "sku": "B0046VIGS2",
+     "label": "125 Nude Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-125-nude-beige.jpg?v=1792130463",
+     "redo": true
+    },
+    {
+     "sku": "B00467D14K",
+     "label": "220 Natural Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-220-natural-beige.jpg?v=1792130463",
+     "redo": true
+    },
+    {
+     "sku": "B00467BA5M",
+     "label": "Sun Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-sun-beige.jpg?v=1792130463",
+     "redo": true
+    },
+    {
+     "sku": "B07BVV7XZM",
+     "label": "Fair Porcelain",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-fair.jpg?v=1792130456",
+     "redo": true
+    },
+    {
+     "sku": "B07BVW129V",
+     "label": "105 Fair Ivory",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-105-fair-ivory.jpg?v=1792130463",
+     "redo": true
+    },
+    {
+     "sku": "B0046VGITG",
+     "label": "110 Porcelain",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-110-porcelain.jpg?v=1792130463",
+     "redo": true
+    },
+    {
+     "sku": "B004675EI6",
+     "label": "120 Classic Ivory",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-120-classic-ivory.jpg?v=1792130463",
+     "redo": true
+    },
+    {
+     "sku": "B00467DASM",
+     "label": "115 Ivory",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-115-ivory.jpg?v=1792130463",
+     "redo": true
+    },
+    {
+     "sku": "B07BVVYPF2",
+     "label": "Soft Tan",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-soft-tan.jpg?v=1792130463",
+     "redo": true
+    },
+    {
+     "sku": "B0046VIKGA",
+     "label": "Soft Honey",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-soft-honey.jpg?v=1792130463",
+     "redo": true
+    },
+    {
+     "sku": "B004677FCE",
+     "label": "235 Pure Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-235-pure-beige.jpg?v=1792130463",
+     "redo": true
+    },
+    {
+     "sku": "B00FF7MJ70",
+     "label": "Toffee",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-toffee.jpg?v=1792130463",
+     "redo": true
+    },
+    {
+     "sku": "B07GWV9LV4",
+     "label": "245 Classic Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-245-classic-beige.jpg?v=1792130464",
+     "redo": true
+    },
+    {
+     "sku": "B07BVKSC6H",
+     "label": "322 Warm Honey",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-322-warm-honey.jpg?v=1792130463",
+     "redo": true
+    },
+    {
+     "sku": "B00EXRVKEG",
+     "label": "360 Mocha",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-360-mocha.jpg?v=1792130464",
+     "redo": true
+    },
+    {
+     "sku": "B07BVVVXH9",
+     "label": "375 Java",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/maybelline-fit-me-dewy-smooth-foundation-30-ml-375-java.jpg?v=1792130463",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "loreal-paris-infaillible-fresh-wear-fond-de-teint-cushion-24h",
+   "variants": [
+    {
+     "sku": "B0G1D3BT2G",
+     "label": "300",
+     "url": "https://m.media-amazon.com/images/I/51SNBVXVZWL._AC_SL1080_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0G1D42X4M",
+     "label": "260",
+     "url": "https://m.media-amazon.com/images/I/61fbI+jkagL._AC_SL1080_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0G1D3H93Q",
+     "label": "250",
+     "url": "https://m.media-amazon.com/images/I/612N29HmeGL._AC_SL1080_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0G1D4PPFZ",
+     "label": "220",
+     "url": "https://m.media-amazon.com/images/I/51I5tQ4YEhL._AC_SL1080_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0G1D35BLL",
+     "label": "140",
+     "url": "https://m.media-amazon.com/images/I/610VcwGLclL._AC_SL1080_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0G1D4B6C5",
+     "label": "120",
+     "url": "https://m.media-amazon.com/images/I/51CCw0JdLxL._AC_SL1080_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0G1D2164X",
+     "label": "20",
+     "url": "https://m.media-amazon.com/images/I/612dN8ow2mL._AC_SL1080_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B0G1CZT2DC",
+     "label": "100",
+     "url": "https://m.media-amazon.com/images/I/61NT8VgdtpL._AC_SL1080_.jpg",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "tirtir-mask-fit-aura-silver-cushion",
+   "variants": [
+    {
+     "sku": "B0DG2HFXZF",
+     "label": "23N Sand",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/71JSHgLSEYL._AC_SL1500.jpg?v=1792824488",
+     "redo": true
+    },
+    {
+     "sku": "B0DG2KTRTK",
+     "label": "29N Natural Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/71f6Vf3i9DL._AC_SL1500.jpg?v=1792824815",
+     "redo": true
+    },
+    {
+     "sku": "B0DG2KPH43",
+     "label": "24N Milk",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/71gVPaj1hDL._AC_SL1500.jpg?v=1792824815",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "loreal-infallible-32h-fresh-wear-foundation",
+   "variants": [
+    {
+     "sku": "B07D7M5T4V",
+     "label": "260 Golden Sun",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/unnamed_d4bc5694-bce6-4f22-b6b2-dcab59b75432.jpg?v=1792348632",
+     "redo": true
+    },
+    {
+     "sku": "B07DSWJLJ1",
+     "label": "125 Natural Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/51-X2QVMDgL._SR1312_1312_BO144_255_255_255.jpg?v=1792824957",
+     "redo": true
+    },
+    {
+     "sku": "B07DSH55BM",
+     "label": "145 Rose Beige",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/unnamed_f923ddb5-9237-4af3-a607-25faaa7a145e.jpg?v=1792348631",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-cant-stop-wont-stop-correcteur-contour",
+   "variants": [
+    {
+     "sku": "B07KBCBTMQ",
+     "label": "Deep 22",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07KBCBTMQ.jpg?v=1793628656",
+     "redo": true
+    },
+    {
+     "sku": "B07KBBHHH9",
+     "label": "Walnut",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07KBBHHH9.jpg?v=1793628656",
+     "redo": true
+    },
+    {
+     "sku": "B07KBC7D2H",
+     "label": "Warm Caramel 15.7",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07KBC7D2H.jpg?v=1793628656",
+     "redo": true
+    },
+    {
+     "sku": "B07KBF9SDT",
+     "label": "Caramel 15",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07KBF9SDT.jpg?v=1793628656",
+     "redo": true
+    },
+    {
+     "sku": "B07KBHGHFM",
+     "label": "Deep Walnut 22.7",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07KBHGHFM.jpg?v=1793628656",
+     "redo": true
+    },
+    {
+     "sku": "B07KBX3BS8",
+     "label": "Alabaster",
+     "rename": "Alabaster",
+     "url": "https://m.media-amazon.com/images/I/616y4YPcNHL._AC_SL1500_.jpg",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-fall-in-line-crayon-levres-peel-off",
+   "variants": [
+    {
+     "sku": "B0F43N41M6",
+     "label": "Pinky Promise",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-fall-in-line-crayon-levres-peel-off-pinky-promise.jpg?v=1792130270",
+     "redo": true
+    },
+    {
+     "sku": "B0F43LNW8R",
+     "label": "Brownie Points",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-fall-in-line-crayon-levres-peel-off-brownie-points.jpg?v=1792130813",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-glowchi-highlighter",
+   "variants": [
+    {
+     "sku": "B0FKMSHBHZ",
+     "label": "Powdered Sugar",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-glowchi-highlighter-powdered-sugar.jpg?v=1792130270",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "huda-beauty-fauxfilter-under-eye-color-corrector-9-ml",
+   "variants": [
+    {
+     "sku": "B0CS31VXV7",
+     "label": "Cherry Blossom",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/huda-beauty-fauxfilter-under-eye-color-corrector-9-ml-cherry-blossom.jpg?v=1792131769",
+     "redo": true
+    },
+    {
+     "sku": "B0CC5YNWXC",
+     "label": "Peach",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/huda-beauty-fauxfilter-under-eye-color-corrector-9-ml-peach.jpg?v=1792131769",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-jelly-wow-huile-a-levres-berry-involved",
+   "variants": [
+    {
+     "sku": "B0BDQ79QQ5",
+     "label": "Green Apple Envy",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/unnamed_f71cf23e-15f0-4c32-a814-d78f8a4ba946.jpg?v=1792348713",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-palette-de-9-fards",
+   "variants": [
+    {
+     "sku": "B0F5H77M6W",
+     "label": "Coffee Shop",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-palette-de-9-fards-coffee-shop_372b46b6-73b8-4cce-8992-da8961482359.jpg?v=1792130270",
+     "redo": true
+    },
+    {
+     "sku": "B0F5H7BQ9G",
+     "label": "Cinnamon Spice",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-palette-de-9-fards-cinnamon-spice_eb40bfa5-477f-4eab-b63f-5300dfa117a0.jpg?v=1792131003",
+     "redo": true
+    },
+    {
+     "sku": "B0F5H7C274",
+     "label": "Golden Mirage",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-palette-de-9-fards-golden-mirage.jpg?v=1792131003",
+     "redo": true
+    },
+    {
+     "sku": "B0F5H5MRV2",
+     "label": "Just Blushed",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-palette-de-9-fards-just-blushed.jpg?v=1792131004",
+     "redo": true
+    },
+    {
+     "sku": "B0F5H7WJ87",
+     "label": "Glimmer & Gleams",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/sheglam-palette-de-9-fards-glimmer-gleams.jpg?v=1792131003",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "e-l-f-glow-reviver-huile-a-levres-7-6-ml",
+   "variants": [
+    {
+     "sku": "B0DFMX8YWJ",
+     "label": "It's Giving Guava",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/e-l-f-glow-reviver-huile-a-levres-7-6-ml-its-giving-guava.jpg?v=1792131350",
+     "redo": true
+    },
+    {
+     "sku": "B0CLRMZ4S2",
+     "label": "Crystal Clear",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/e-l-f-glow-reviver-huile-a-levres-7-6-ml-crystal-clear.jpg?v=1792131350",
+     "redo": true
+    },
+    {
+     "sku": "B0DFMWGXYL",
+     "label": "Hot as Fudge",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/e-l-f-glow-reviver-huile-a-levres-7-6-ml-hot-as-fudge_26341182-94c4-4713-93e3-51e95d86ff14.jpg?v=1792131204",
+     "redo": true
+    },
+    {
+     "sku": "B0DFMW6VZV",
+     "label": "Money Mauve",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/e-l-f-glow-reviver-huile-a-levres-7-6-ml-money-mauve.jpg?v=1792131350",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-soft-matte-lip-cream-8-ml",
+   "variants": [
+    {
+     "sku": "B019YUC9JQ",
+     "label": "27 Madrid",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-soft-matte-lip-cream-8-ml-27-madrid.jpg?v=1792130276",
+     "redo": true
+    },
+    {
+     "sku": "B07CVXRZDG",
+     "label": "61 Montreal",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B07CVXRZDG.jpg?v=1794514407",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "huda-beauty-easy-bake-loose-baking-powder-mini-6-g",
+   "variants": [
+    {
+     "sku": "B0FJ8YK6DZ",
+     "label": "Sugar Cookie",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/huda-beauty-easy-bake-loose-baking-powder-mini-6-g-sugar-cookie.jpg?v=1792131584",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "maybelline-lifter-glaze-baume-huile-levres",
+   "variants": [
+    {
+     "sku": "B0DZXZF18Z",
+     "label": "008 Acai Glaze",
+     "urls": [
+      "https://m.media-amazon.com/images/I/41yU-6N4hYL._AC_SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/41Bw4urdFdL._AC_SL1000_.jpg"
+     ],
+     "redo": true
+    },
+    {
+     "sku": "B0DZY1KJ2C",
+     "label": "009 Latte Crush",
+     "urls": [
+      "https://m.media-amazon.com/images/I/418DCMzzDfL._AC_SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/41ruid9VGfL._AC_SL1000_.jpg"
+     ],
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-butter-gloss-madeleine",
+   "variants": [
+    {
+     "sku": "B00ICT8JRC",
+     "label": "Madeleine 14",
+     "rename": "Madeleine 14",
+     "url": "https://m.media-amazon.com/images/I/61EcIoezuJL._AC_SL1500_.jpg",
+     "redo": true
+    },
+    {
+     "sku": "B00ICTZ3YE",
+     "label": "Angel Food Cake 15",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00ICTZ3YE.jpg?v=1794514406",
+     "redo": true
+    },
+    {
+     "sku": "B0845HDTXF",
+     "label": "Rocky Road",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0845HDTXF.jpg?v=1794514406",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "milani-baked-blush-3-5-g",
+   "variants": [
+    {
+     "sku": "B00LTYNDV4",
+     "label": "Tea Rose (Rose Powder Blush)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/milani-baked-blush-3-5-g-tea-rose.jpg?v=1792130816",
+     "redo": true
+    },
+    {
+     "sku": "B089N368SR",
+     "label": "Wild Rose (Rose Powder Blush)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/milani-baked-blush-3-5-g-wild-rose.jpg?v=1792130816",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-lip-lingerie-crayon-levres-liner-stain",
+   "variants": [
+    {
+     "sku": "B0FZCK5H1B",
+     "label": "11 Hot & Heavy",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0FZCK5H1B.jpg?v=1793628272",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-lift-snatch-feutre-sourcils",
+   "variants": [
+    {
+     "sku": "B08MRC7JXN",
+     "label": "10 Black",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/nyx-lift-snatch-feutre-sourcils-10-black_14183e13-72d8-48b4-8c73-32e1c606b962.jpg?v=1792131177",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-crystal-glaze-gloss-gelee-hydratant",
+   "variants": [
+    {
+     "sku": "B0F3XKZHPH",
+     "label": "Watermelon Sorbet",
+     "urls": [
+      "https://img.ltwebstatic.com/v4/j/pi/2025/05/07/0b/174661276811efdead0862fe08a200846761d1c21c.jpg",
+      {
+       "url": "https://m.media-amazon.com/images/I/71-N4AukS9L._AC_SL1500_.jpg",
+       "circle": [
+        0.735,
+        0.292,
+        0.025
+       ],
+       "h": 0.35
+      }
+     ],
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-booster-shine-gloss-repulpant",
+   "variants": [
+    {
+     "sku": "B0F1CL1BX7",
+     "label": "Sepia Kiss",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F1CL1BX7.jpg?v=1798107626",
+     "redo": true
+    },
+    {
+     "sku": "B0F1CRH5N8",
+     "label": "Get Started",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F1CRH5N8.jpg?v=1798107626",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-brow-fection-encre-et-pinceau-sourcils",
+   "variants": [
+    {
+     "sku": "B0DNZ6TJ65",
+     "label": "Chocolate",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DNZ6TJ65.jpg?v=1798107443",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "sheglam-real-flow-feutre-sourcils-laminage",
+   "variants": [
+    {
+     "sku": "B0F59S58N9",
+     "label": "Taupe",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F59S58N9.jpg?v=1798107434",
+     "redo": true
+    },
+    {
+     "sku": "B0F59S3283",
+     "label": "Chocolate",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F59S3283.jpg?v=1798107434",
+     "redo": true
+    },
+    {
+     "sku": "B0F59RP6WJ",
+     "label": "Espresso",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F59RP6WJ.jpg?v=1798107434",
+     "redo": true
+    },
+    {
+     "sku": "B0F59YBCHV",
+     "label": "Ebony",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F59YBCHV.jpg?v=1798107434",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-slim-lip-pencil",
+   "variants": [
+    {
+     "sku": "B002R23DOE",
+     "label": "03 Burgundy",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B002R23DOE.jpg?v=1794514406",
+     "redo": true
+    },
+    {
+     "sku": "B002R23DJO",
+     "label": "01 Auburn",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B002R23DJO.jpg?v=1798509405",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "maybelline-sky-high-mascara",
+   "variants": [
+    {
+     "sku": "B0D1PH5J8S",
+     "label": "Burgundy Haze (lavable)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0D1PH5J8S.jpg?v=1797870995",
+     "redo": true
+    },
+    {
+     "sku": "B0CJ5GBZPC",
+     "label": "Blue Mist (bleu)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0CJ5GBZPC.jpg?v=1797870995",
+     "redo": true
+    },
+    {
+     "sku": "B08H3JPH74",
+     "label": "Blackest Black (lavable)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B08H3JPH74.jpg?v=1797870995",
+     "redo": true
+    },
+    {
+     "sku": "B08H4FSGDW",
+     "label": "Very Black (lavable)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B08H4FSGDW.jpg?v=1797870995",
+     "redo": true
+    },
+    {
+     "sku": "B08H43738R",
+     "label": "Brownish Black (waterproof)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B08H43738R.jpg?v=1797870995",
+     "redo": true
+    },
+    {
+     "sku": "B0F5BWVK9R",
+     "label": "Plum Twilight (lavable)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0F5BWVK9R.jpg?v=1797870995",
+     "redo": true
+    },
+    {
+     "sku": "B0DHCYMVQJ",
+     "label": "Space Diamond (pailleté)",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DHCYMVQJ.jpg?v=1797870995",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "essie-vernis-a-ongles-13-5-ml",
+   "variants": [
+    {
+     "sku": "B013CFXRJK",
+     "label": "Bordeaux",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B013CFXRJK.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B3HPQ",
+     "label": "Angora Cardi",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B3HPQ.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B3LC0",
+     "label": "Sole Mate",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B3LC0.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B41TM",
+     "label": "Forever Yummy",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B41TM.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B013CFXSL2",
+     "label": "Aperitif",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B013CFXSL2.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B4B7Y",
+     "label": "Fifth Avenue",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B4B7Y.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B013CG1SBI",
+     "label": "Mezmerised",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B013CG1SBI.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B2YCI",
+     "label": "Watermelon",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B2YCI.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B4K1G",
+     "label": "Peach Daiquiri",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B4K1G.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B4LS8",
+     "label": "Cute As A Button",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B4LS8.jpg?v=1793007375",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B3G34",
+     "label": "Island Hopping",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B3G34.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B4Q7O",
+     "label": "Chinchilly",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B4Q7O.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B5PHO",
+     "label": "Mint Candy Apple",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B5PHO.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B0002Z8NFW",
+     "label": "Mademoiselle",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0002Z8NFW.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00993DH4U",
+     "label": "Spaghetti Strap",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00993DH4U.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00IKEWSC6",
+     "label": "Romper Room",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00IKEWSC6.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B2DOW",
+     "label": "Allure",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B2DOW.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B27RA",
+     "label": "Blanc",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B27RA.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00JF810M0",
+     "label": "Pure Pearlfection",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00JF810M0.jpg?v=1793007375",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B3XNM",
+     "label": "Thigh High",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B3XNM.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B01EJ3LZRA",
+     "label": "Mrs Always-Right",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B01EJ3LZRA.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00B4TN3XW",
+     "label": "Russian Roulette",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00B4TN3XW.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B4MS2",
+     "label": "Tart Deco",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B4MS2.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00BS6AJOW",
+     "label": "Play Date",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00BS6AJOW.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00A3B5GJQ",
+     "label": "Lapiz of Luxury",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00A3B5GJQ.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B007KT3G2S",
+     "label": "Without A Stitch",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B007KT3G2S.jpg?v=1793007374",
+     "redo": true
+    },
+    {
+     "sku": "B00EC8FXKS",
+     "label": "Cocktail Bling",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B00EC8FXKS.jpg?v=1793007374",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "essence-mono-fard-paupieres-mat",
+   "variants": [
+    {
+     "sku": "B0GP6BLYLD",
+     "label": "02 Neutral Brown",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GP6BLYLD_f3aa35a9-15bd-454c-bdca-0ba3a67d16dd.jpg?v=1794740099",
+     "redo": true
+    },
+    {
+     "sku": "B0GPQGJVFS",
+     "label": "03",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0GPQGJVFS_7cec5b49-56fb-4e48-80ba-f44e043f4e8c.jpg?v=1794740099",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "essence-what-a-tint-teinte-levres-joues",
+   "variants": [
+    {
+     "sku": "B0DQDBP5XZ",
+     "label": "02 Coral Sunset",
+     "url": "https://cdn.shopify.com/s/files/1/1036/2965/2149/files/B0DQDBP5XZ_eb3c131e-3839-4b71-9874-01d778611436.jpg?v=1794739634",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "maitys-lot-de-12-houppettes-triangle-noires",
+   "variants": [
+    {
+     "sku": "B08W52F7D6",
+     "label": "",
+     "url": "https://m.media-amazon.com/images/I/71vQTH7UpGL._AC_SL1500_.jpg",
+     "redo": true
+    }
+   ]
+  },
+  {
+   "handle": "nyx-bare-with-me-hydrating-jelly-primer-40-ml",
+   "variants": [
+    {
+     "sku": "B07SB2J1QP",
+     "label": "",
+     "url": "https://m.media-amazon.com/images/I/418sEeY1Q3L._AC_SL1000_.jpg",
+     "redo": true
+    }
+   ]
+  }
+ ]
+}
