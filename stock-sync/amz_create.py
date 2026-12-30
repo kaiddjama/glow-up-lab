@@ -50,7 +50,9 @@ def white_square(raw, crop=None, wipe=None):
     """Main photo -> 1600 px square, pure white (#FFFFFF) background, product centred with a margin.
     crop = [left, top, right, bottom] in pixels of the source photo (to cut a texture smear or a packaging shadow);
     wipe = [[x0, y0, x1, y1], ...] in source pixels: light-grey pixels (> 200) of those boxes become white (texture smear);
-    a small photo (< 1000 px high) is enlarged to the canvas with a light sharpening."""
+    a small photo (< 1000 px high) is enlarged to the canvas with a light sharpening.
+    Only an off-white background touching the edges is whitened: whitening every near-white pixel erased parts of
+    white and clear products."""
     from PIL import Image, ImageChops, ImageDraw, ImageFilter  # installed by the workflow
     im = Image.open(io.BytesIO(raw)).convert("RGB")
     for x0, y0, x1, y1 in wipe or []:
