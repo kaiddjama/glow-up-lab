@@ -52,14 +52,29 @@ def font(size):
         return ImageFont.load_default(size=size)
 
 
+def whiten_backdrop(im):
+    """Makes an off-white background pure white, only where it touches the edges. Whitening every near-white pixel
+    erased parts of white and clear products (30 Dec 2026, same method as amz_create.white_square)."""
+    from PIL import Image, ImageChops, ImageDraw
+    r, g, b = im.split()
+    darkest = ImageChops.darker(ImageChops.darker(r, g), b)
+    w, h = im.size
+    corners = [darkest.getpixel(p) for p in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1))]
+    backdrop = min((v for v in corners if v >= 245), default=255)
+    if backdrop < 255:  # a pure white background is left exactly as it is
+        framed = Image.new("L", (w + 2, h + 2), 255)
+        framed.paste(darkest.point(lambda v: 255 if v >= backdrop - 1 else 0), (1, 1))
+        ImageDraw.floodfill(framed, (0, 0), 128)
+        im.paste((255, 255, 255), mask=framed.crop((1, 1, w + 1, h + 1)).point(lambda v: 255 if v == 128 else 0))
+
+
 def compose(raw, label, crop=None):
     """Source picture -> 1600 px white square: the product trimmed of its empty margins, the shade name under it."""
     from PIL import Image, ImageChops, ImageDraw
     im = Image.open(io.BytesIO(raw)).convert("RGBA")
     flat = Image.new("RGB", im.size, (255, 255, 255))
     flat.paste(im, mask=im.getchannel("A"))
-    r, g, b = flat.split()  # near-white backgrounds (Amazon: 247-255) become pure white, as in amz_create.white_square
-    flat.paste((255, 255, 255), mask=ImageChops.darker(ImageChops.darker(r, g), b).point(lambda v: 255 if v >= 247 else 0))
+    whiten_backdrop(flat)
     if crop:  # fractions of the source: [left, top, right, bottom], to leave out an icon or a badge beside the product
         flat = flat.crop((int(crop[0] * flat.width), int(crop[1] * flat.height), int(crop[2] * flat.width), int(crop[3] * flat.height)))
     diff = ImageChops.difference(flat, Image.new("RGB", flat.size, (255, 255, 255))).convert("L")
@@ -193,7 +208,7 @@ def product(entry, outdir, dry, log):
         if "label" not in v and "url" not in v and "urls" not in v:
             continue
         old = (n["media"]["nodes"] or [None])[0]
-        if PREFIX + key_of(n) in url_of(old):
+        if PREFIX + key_of(n) in url_of(old) and not v.get("redo"):  # "redo": make again a picture already made
             continue
         src = v.get("urls") or v.get("url") or url_of(old)
         if not src:
