@@ -48,10 +48,12 @@ def html(p):
 
 def white_square(raw, crop=None, wipe=None):
     """Main photo -> 1600 px square, pure white (#FFFFFF) background, product centred with a margin.
+    Only an off-white background touching the edges is whitened: whitening every near-white pixel erased parts of
+    white and clear products.
     crop = [left, top, right, bottom] in pixels of the source photo (to cut a texture smear or a packaging shadow);
     wipe = [[x0, y0, x1, y1], ...] in source pixels: light-grey pixels (> 200) of those boxes become white (texture smear);
     a small photo (< 1000 px high) is enlarged to the canvas with a light sharpening."""
-    from PIL import Image, ImageFilter  # installed by the workflow
+    from PIL import Image, ImageChops, ImageDraw, ImageFilter  # installed by the workflow
     im = Image.open(io.BytesIO(raw)).convert("RGB")
     for x0, y0, x1, y1 in wipe or []:
         pw = im.load()
@@ -65,12 +67,16 @@ def white_square(raw, crop=None, wipe=None):
         k = 1480 / max(im.size)
         im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 80, 2))
     im.thumbnail((1480, 1480), Image.LANCZOS)
-    px = im.load()
-    for y in range(im.height):  # near-white pixels (Amazon backgrounds are 250-255) become exactly 255
-        for x in range(im.width):
-            r, g, b = px[x, y]
-            if r >= 247 and g >= 247 and b >= 247:
-                px[x, y] = (255, 255, 255)
+    r, g, b = im.split()
+    darkest = ImageChops.darker(ImageChops.darker(r, g), b)
+    w, h = im.size
+    corners = [darkest.getpixel(p) for p in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1))]
+    backdrop = min((c for c in corners if c >= 245), default=255)
+    if backdrop < 255:  # a pure white background is left exactly as it is
+        framed = Image.new("L", (w + 2, h + 2), 255)
+        framed.paste(darkest.point(lambda v: 255 if v >= backdrop - 1 else 0), (1, 1))
+        ImageDraw.floodfill(framed, (0, 0), 128)
+        im.paste((255, 255, 255), mask=framed.crop((1, 1, w + 1, h + 1)).point(lambda v: 255 if v == 128 else 0))
     canvas = Image.new("RGB", (1600, 1600), (255, 255, 255))
     canvas.paste(im, ((1600 - im.width) // 2, (1600 - im.height) // 2))
     out = io.BytesIO()
