@@ -25,7 +25,8 @@ TERMS = [x.strip() for x in os.environ["TERMS"].split(",")] if os.environ.get("T
 PAGES = (1, 2, 3)
 JS = """() => [...document.querySelectorAll('div[data-component-type="s-search-result"]')].map(d => ({
   asin: d.getAttribute('data-asin'),
-  title: (d.querySelector('h2') || {}).innerText || '',
+  title: ((t, alt) => alt.length > t.length ? alt : t)((d.querySelector('h2') || {}).innerText || '',
+    ((d.querySelector('img.s-image') || {}).alt || '').replace(/^Sponsored Ad - /, '')),
   price: ((d.querySelector('.a-price .a-offscreen') || {}).textContent || ''),
   sponsored: /Sponsored/i.test(d.innerText.slice(0, 200)),
   more: (d.innerText.match(/\\+\\s*\\d+\\s*(colou?rs?|sizes?|options?)/i) || [''])[0]
