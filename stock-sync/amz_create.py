@@ -115,9 +115,18 @@ def upload(data, name):
 
 
 def photo_file(p, v):
+    """A shade or colour gets its name written under the product (29 Dec 2026: a customer ordered the wrong shade).
+    The label must be the shade named in the Amazon.ae product TITLE, and the photo must be that shade: check both before
+    the run. "label_in_photo": true when the source picture already names it (brand picture)."""
     raw = download(v["img"])
-    return {"originalSource": upload(white_square(raw, v.get("crop"), v.get("wipe")), f"{v['asin']}.jpg"), "alt": f"{p['title']} - {v['label']}",
-            "contentType": "IMAGE"}
+    if p.get("option", "Teinte") in ("Teinte", "Couleur") and v["label"] != "Default Title" and not v.get("label_in_photo"):
+        import shade_photos  # here: shade_photos imports this module
+        if v.get("crop") or v.get("wipe"):
+            raw = white_square(raw, v.get("crop"), v.get("wipe"))
+        data, name = shade_photos.compose(raw, v["label"]), f"{shade_photos.PREFIX}{v['asin']}.jpg"
+    else:
+        data, name = white_square(raw, v.get("crop"), v.get("wipe")), f"{v['asin']}.jpg"
+    return {"originalSource": upload(data, name), "alt": f"{p['title']} - {v['label']}", "contentType": "IMAGE"}
 
 
 def variant_input(p, v, now, bulk=False):
