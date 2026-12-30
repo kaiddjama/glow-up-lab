@@ -46,14 +46,13 @@ def html(p):
     return f"<p>{p['intro']}</p><ul>{items}</ul>"
 
 
-def white_square(raw, crop=None, wipe=None):
-    """Main photo -> 1600 px square, pure white (#FFFFFF) background, product centred with a margin.
-    Only an off-white background touching the edges is whitened: whitening every near-white pixel erased parts of
-    white and clear products.
-    crop = [left, top, right, bottom] in pixels of the source photo (to cut a texture smear or a packaging shadow);
-    wipe = [[x0, y0, x1, y1], ...] in source pixels: light-grey pixels (> 200) of those boxes become white (texture smear);
-    a small photo (< 1000 px high) is enlarged to the canvas with a light sharpening."""
-    from PIL import Image, ImageChops, ImageDraw, ImageFilter  # installed by the workflow
+def edit_source(raw, crop=None, wipe=None):
+    """Optional touch-ups of the source photo before it is framed: crop = [left, top, right, bottom] in pixels of the
+    source photo (to cut a texture smear or a packaging shadow); wipe = [[x0, y0, x1, y1], ...] in source pixels:
+    light-grey pixels (> 200) of those boxes become white (texture smear)."""
+    if not crop and not wipe:
+        return raw
+    from PIL import Image  # installed by the workflow
     im = Image.open(io.BytesIO(raw)).convert("RGB")
     for x0, y0, x1, y1 in wipe or []:
         pw = im.load()
@@ -63,6 +62,17 @@ def white_square(raw, crop=None, wipe=None):
                     pw[x, y] = (255, 255, 255)
     if crop:
         im = im.crop(tuple(crop))
+    out = io.BytesIO()
+    im.save(out, "PNG")
+    return out.getvalue()
+
+
+def white_square(raw):
+    """Main photo -> 1600 px square, pure white (#FFFFFF) background, product centred with a margin.
+    Only an off-white background touching the edges is whitened: whitening every near-white pixel erased parts of
+    white and clear products. A small photo (< 1000 px high) is enlarged to the canvas with a light sharpening."""
+    from PIL import Image, ImageChops, ImageDraw, ImageFilter  # installed by the workflow
+    im = Image.open(io.BytesIO(raw)).convert("RGB")
     if max(im.size) < 1000:
         k = 1480 / max(im.size)
         im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 80, 2))
@@ -115,9 +125,16 @@ def upload(data, name):
 
 
 def photo_file(p, v):
-    raw = download(v["img"])
-    return {"originalSource": upload(white_square(raw, v.get("crop"), v.get("wipe")), f"{v['asin']}.jpg"), "alt": f"{p['title']} - {v['label']}",
-            "contentType": "IMAGE"}
+    """A shade or colour gets its name written under the product (29 Dec 2026: a customer ordered the wrong shade).
+    The label must be the shade named in the Amazon.ae product TITLE, and the photo must be that shade: check both before
+    the run. "label_in_photo": true when the source picture already names it (brand picture)."""
+    raw = edit_source(download(v["img"]), v.get("crop"), v.get("wipe"))
+    if p.get("option", "Teinte") in ("Teinte", "Couleur") and v["label"] != "Default Title" and not v.get("label_in_photo"):
+        import shade_photos  # here: shade_photos imports this module
+        data, name = shade_photos.compose(raw, v["label"]), f"{shade_photos.PREFIX}{v['asin']}.jpg"
+    else:
+        data, name = white_square(raw), f"{v['asin']}.jpg"
+    return {"originalSource": upload(data, name), "alt": f"{p['title']} - {v['label']}", "contentType": "IMAGE"}
 
 
 def variant_input(p, v, now, bulk=False):
