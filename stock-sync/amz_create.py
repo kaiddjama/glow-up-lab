@@ -46,23 +46,34 @@ def html(p):
     return f"<p>{p['intro']}</p><ul>{items}</ul>"
 
 
-def white_square(raw):
-    """Main photo -> 1600 px square, pure white (#FFFFFF) background, product centred with a margin.
+def white_square(raw, erase=None, bg=None):
+    """Main photo -> 1600 px square, pure white (#FFFFFF) background, product cropped to its outline and centred.
     Only an off-white background touching the edges is whitened: whitening every near-white pixel erased parts of
-    white and clear products."""
-    from PIL import Image, ImageChops, ImageDraw  # installed by the workflow
+    white and clear products. erase = [[x0,y0,x1,y1],...] source-pixel boxes painted white (a badge next to the product);
+    bg = darkest channel value of a tinted backdrop (default: read from the corners, 245 or lighter)."""
+    from PIL import Image, ImageChops, ImageDraw, ImageFilter  # installed by the workflow
     im = Image.open(io.BytesIO(raw)).convert("RGB")
-    im.thumbnail((1480, 1480), Image.LANCZOS)
+    for box in erase or []:
+        ImageDraw.Draw(im).rectangle(box, fill=(255, 255, 255))
     r, g, b = im.split()
     darkest = ImageChops.darker(ImageChops.darker(r, g), b)
     w, h = im.size
     corners = [darkest.getpixel(p) for p in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1))]
-    backdrop = min((c for c in corners if c >= 245), default=255)
+    backdrop = bg or min((c for c in corners if c >= 245), default=255)
     if backdrop < 255:  # a pure white background is left exactly as it is
         framed = Image.new("L", (w + 2, h + 2), 255)
         framed.paste(darkest.point(lambda v: 255 if v >= backdrop - 1 else 0), (1, 1))
         ImageDraw.floodfill(framed, (0, 0), 128)
         im.paste((255, 255, 255), mask=framed.crop((1, 1, w + 1, h + 1)).point(lambda v: 255 if v == 128 else 0))
+    r, g, b = im.split()
+    box = ImageChops.darker(ImageChops.darker(r, g), b).point(lambda v: 255 if v <= 248 else 0).getbbox()
+    if box:
+        m = max(box[2] - box[0], box[3] - box[1]) // 100 + 2
+        im = im.crop((max(0, box[0] - m), max(0, box[1] - m), min(w, box[2] + m), min(h, box[3] + m)))
+    k = 1480 / max(im.size)
+    im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+    if k > 1.3:
+        im = im.filter(ImageFilter.UnsharpMask(2, 60, 2))
     canvas = Image.new("RGB", (1600, 1600), (255, 255, 255))
     canvas.paste(im, ((1600 - im.width) // 2, (1600 - im.height) // 2))
     out = io.BytesIO()
@@ -101,16 +112,9 @@ def upload(data, name):
 
 
 def photo_file(p, v):
-    """A shade or colour gets its name written under the product (29 Dec 2026: a customer ordered the wrong shade).
-    The label must be the shade named in the Amazon.ae product TITLE, and the photo must be that shade: check both before
-    the run. "label_in_photo": true when the source picture already names it (brand picture)."""
     raw = download(v["img"])
-    if p.get("option", "Teinte") in ("Teinte", "Couleur") and v["label"] != "Default Title" and not v.get("label_in_photo"):
-        import shade_photos  # here: shade_photos imports this module
-        data, name = shade_photos.compose(raw, v["label"]), f"{shade_photos.PREFIX}{v['asin']}.jpg"
-    else:
-        data, name = white_square(raw), f"{v['asin']}.jpg"
-    return {"originalSource": upload(data, name), "alt": f"{p['title']} - {v['label']}", "contentType": "IMAGE"}
+    return {"originalSource": upload(white_square(raw, v.get("erase"), v.get("bg")), f"{v['asin']}.jpg"), "alt": f"{p['title']} - {v['label']}",
+            "contentType": "IMAGE"}
 
 
 def variant_input(p, v, now, bulk=False):
@@ -155,6 +159,9 @@ def link_photos(p, pid, vs, sku_to_id, by_alt):
 
 
 def tags_of(p):
+    if p.get("tags_base"):  # non-makeup products: the entry gives its own base tags
+        base = list(p["tags_base"]) + [s.OUT_TAG]
+        return base + [t for t in p.get("tags", []) if t not in base]
     base = ["cat:maquillage", "concern:maquillage", "maquillage", "nouveau", p["rayon"], p["sub"], "stock:sur-commande",
             "sur-commande", s.OUT_TAG]
     return base + [t for t in p.get("tags", []) if t not in base]
@@ -296,7 +303,7 @@ def main():
             errors += 1
             continue
         inp = {
-            "title": p["title"], "handle": p["handle"], "vendor": p["vendor"], "productType": PRODUCT_TYPE, "status": "DRAFT",
+            "title": p["title"], "handle": p["handle"], "vendor": p["vendor"], "productType": p.get("product_type", PRODUCT_TYPE), "status": "DRAFT",
             "tags": tags_of(p), "descriptionHtml": html(p),
             "seo": {"title": p.get("seo_title") or p["title"][:60], "description": p["seo_desc"]},
             "productOptions": [{"name": p.get("option", "Teinte"), "values": [{"name": v["label"]} for v in p["variants"]]}],
