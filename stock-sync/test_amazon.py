@@ -887,6 +887,14 @@ def test_header_location():
     assert s.amazon_page.location_of(head("Deliver to", "Dubai, Ras ...")) == "Deliver to Dubai, Ras ..."
 
 
+def test_stamps_before_back_online():
+    """29 Dec: products put back online before their "verified" stamp was written were hidden again by park_soldout.py,
+    which runs every 10 min and hides an ACTIVE product without supplier.checked_at."""
+    import inspect
+    src = inspect.getsource(s.main)
+    assert src.index('gql(META_M, {"m": fields[i:i + 25]})') < src.index("for pid in revive - failed")
+
+
 def test_manual_source():
     assert s.is_manual({"tags": ["homme", "Source-Manuelle"]}) and not s.is_manual({"tags": ["homme"]}) and not s.is_manual({})
 

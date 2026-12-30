@@ -1073,7 +1073,15 @@ def main():
                                     seller_class(seen["seller"], ds[0]["r"]["vendor"])))
             if ok:
                 fields.append(field(pid, "delivery_days", "number_integer", str(min(d["days"] for d in ok) + EXTRA_DAYS)))
-        for pid in revive - failed:  # back online: ACTIVE, tag removed (after the prices and stock above)
+        # The "verified" stamps (supplier.checked_at) go BEFORE a product comes back online: park_soldout.py, which runs
+        # every 10 min with the MedX and PadelShop syncs, hides an ACTIVE product without that stamp (29 Dec: 26 new
+        # sun creams put back online, then hidden again a few seconds later because the stamps were still to be written).
+        for i in range(0, len(fields), 25):
+            res = gql(META_M, {"m": fields[i:i + 25]})["metafieldsSet"]["userErrors"]
+            errors += len(res)
+            for e in res[:3]:
+                print("metafield error:", e)
+        for pid in revive - failed:  # back online: ACTIVE, tag removed (after the prices, stock and stamps above)
             for q, vars_ in ((STATUS_M, {"p": {"id": pid, "status": "ACTIVE"}}),
                              (TAGS_REMOVE_M, {"id": pid, "t": [PARK_TAG, OUT_TAG]})):
                 errs = next(iter(gql(q, vars_).values()))["userErrors"]
@@ -1082,11 +1090,6 @@ def main():
                     print("republish error:", pid, e)
         for pid in second - failed:
             errors += len(gql(TAGS_ADD_M, {"id": pid, "t": [SECOND_SOURCE_TAG]})["tagsAdd"]["userErrors"])
-        for i in range(0, len(fields), 25):
-            res = gql(META_M, {"m": fields[i:i + 25]})["metafieldsSet"]["userErrors"]
-            errors += len(res)
-            for e in res[:3]:
-                print("metafield error:", e)
         # The cost notes go last and apart: a note that Shopify refuses must never keep a "verified" stamp from being
         # written (one refused value cancels its whole batch), nor turn a good check into an alert.
         notes = [f for pid, fs in costs.items() if pid not in failed for f in fs]
