@@ -1,0 +1,859 @@
+[
+ {
+  "handle": "maybelline-lifter-liner-crayon-levres",
+  "title": "Maybelline Lifter Liner crayon à lèvres à l'acide hyaluronique",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 20,
+  "option": "Teinte",
+  "intro": "Un crayon à lèvres crémeux qui dessine le contour sans tirer ni dessécher. Seul pour un effet naturel, ou sous un gloss pour des lèvres qui paraissent plus pulpeuses.",
+  "points": [
+   "Texture crémeuse, facile à estomper",
+   "Acide hyaluronique pour le confort",
+   "Tons bruns et rosés faciles à porter"
+  ],
+  "seo_desc": "Un crayon à lèvres crémeux qui dessine le contour sans tirer ni dessécher. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "best-seller",
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B0D231Y8CQ",
+    "label": "03 Player",
+    "aed": 21.0,
+    "img": "https://m.media-amazon.com/images/I/41+AdPyq-QL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0D233VNQ7",
+    "label": "04 Out of Line",
+    "aed": 22.75,
+    "img": "https://m.media-amazon.com/images/I/41u12gD-vFL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0D23234TG",
+    "label": "05 On It",
+    "aed": 22.75,
+    "img": "https://m.media-amazon.com/images/I/41t5Gcj7E5L._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0D2311C33",
+    "label": "06 Line Leader",
+    "aed": 22.75,
+    "img": "https://m.media-amazon.com/images/I/410k4Em4XyL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0D2344JLH",
+    "label": "07 Big Lift",
+    "aed": 21.0,
+    "img": "https://m.media-amazon.com/images/I/41cc+Cl8eWL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0D22YFJ3G",
+    "label": "08 Fine Line",
+    "aed": 22.75,
+    "img": "https://m.media-amazon.com/images/I/41ZSYYjav4L._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0D231GZGK",
+    "label": "09 Peaking",
+    "aed": 22.75,
+    "img": "https://m.media-amazon.com/images/I/41Ua4YzeXzL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0D23393R5",
+    "label": "10 Main Character",
+    "aed": 22.75,
+    "img": "https://m.media-amazon.com/images/I/41vrcujZnLL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0FVFMZ98X",
+    "label": "11 Upstate",
+    "aed": 21.0,
+    "img": "https://m.media-amazon.com/images/I/41uXRjtcnHL._AC_SL1080_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-superstay-vinyl-ink-rouge-levres-liquide",
+  "title": "Maybelline SuperStay Vinyl Ink rouge à lèvres liquide brillant, 4,2 ml",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Un rouge à lèvres liquide à l'effet vinyle brillant, qui tient des heures sans transférer. Secouez bien le flacon avant d'appliquer, puis laissez sécher.",
+  "points": [
+   "Brillance effet vinyle",
+   "Très longue tenue, ne transfère pas",
+   "Des nudes aux rouges intenses"
+  ],
+  "seo_desc": "Un rouge à lèvres liquide à l'effet vinyle brillant, qui tient des heures sans transférer. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "best-seller",
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B09NQG6J5V",
+    "label": "Peachy",
+    "aed": 30.0,
+    "img": "https://m.media-amazon.com/images/I/519TIG5iQYL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B09NQG78ND",
+    "label": "Cheeky",
+    "aed": 42.6,
+    "img": "https://m.media-amazon.com/images/I/41N7HjR5xJL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B09NQFQSJ1",
+    "label": "Lippy",
+    "aed": 43.5,
+    "img": "https://m.media-amazon.com/images/I/51srurM+HcL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B09NQFDP43",
+    "label": "Witty",
+    "aed": 39.62,
+    "img": "https://m.media-amazon.com/images/I/51tRNjQVgWL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B09NQFK2S9",
+    "label": "Wicked",
+    "aed": 40.3,
+    "img": "https://m.media-amazon.com/images/I/41zUESlm34L._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B09NQH1P4S",
+    "label": "Coy",
+    "aed": 42.6,
+    "img": "https://m.media-amazon.com/images/I/51MUv2UA+IL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B007P4ZHA2",
+    "label": "Unrivaled",
+    "aed": 42.6,
+    "img": "https://m.media-amazon.com/images/I/51qIc8gw7GL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B00DJAOUX6",
+    "label": "Charmed",
+    "aed": 39.35,
+    "img": "https://m.media-amazon.com/images/I/71UpzMBOMmL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BM9KGX3G",
+    "label": "Punchy",
+    "aed": 42.6,
+    "img": "https://m.media-amazon.com/images/I/71A0KxjsiIL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BM9NGP48",
+    "label": "Awestruck",
+    "aed": 38.95,
+    "img": "https://m.media-amazon.com/images/I/71DMxS43TPL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BMGR14DT",
+    "label": "Captivated",
+    "aed": 46.15,
+    "img": "https://m.media-amazon.com/images/I/71WvEOkLffL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0BMGNRSY9",
+    "label": "Keen",
+    "aed": 46.15,
+    "img": "https://m.media-amazon.com/images/I/71e1u4q6yaL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-superstay-teddy-tint-encre-levres",
+  "title": "Maybelline SuperStay Teddy Tint encre à lèvres mate effet doux",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Une encre à lèvres à la texture mousse, au fini mat flouté et doux comme du velours. Elle tient jusqu'à 12 heures sans alourdir les lèvres.",
+  "points": [
+   "Fini mat flouté",
+   "Tenue jusqu'à 12 h",
+   "Texture légère et confortable"
+  ],
+  "seo_desc": "Une encre à lèvres à la texture mousse, au fini mat flouté et doux comme du velours. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "best-seller",
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B0DHCSZFDM",
+    "label": "10 Current Mood",
+    "aed": 32.0,
+    "img": "https://m.media-amazon.com/images/I/71vJrxUMVZL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DH87QLNL",
+    "label": "15 Skinny Dip",
+    "aed": 32.4,
+    "img": "https://m.media-amazon.com/images/I/41mBj36pxrL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0DH86WKRM",
+    "label": "25 Baby Tee",
+    "aed": 27.75,
+    "img": "https://m.media-amazon.com/images/I/51EKldZn67L._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B07M7WSD29",
+    "label": "30 Coquettish",
+    "aed": 35.1,
+    "img": "https://m.media-amazon.com/images/I/41mXzpNUojL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0DHY4R8T8",
+    "label": "55 Knee High",
+    "aed": 35.1,
+    "img": "https://m.media-amazon.com/images/I/71pKmyeuK3L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-lifter-glaze-baume-huile-levres",
+  "title": "Maybelline Lifter Glaze baume à lèvres brillant à l'huile",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Un baume à lèvres teinté qui nourrit comme une huile et brille comme un gloss. À glisser directement sur les lèvres, seul ou par-dessus un crayon.",
+  "points": [
+   "Brillance et confort sans effet collant",
+   "Acide hyaluronique et extrait de cerise acérola",
+   "Couleur transparente à modulable"
+  ],
+  "seo_desc": "Un baume à lèvres teinté qui nourrit comme une huile et brille comme un gloss. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B0F3XLC1C7",
+    "label": "003 Rose Bite",
+    "aed": 29.9,
+    "img": "https://m.media-amazon.com/images/I/51lhvSL13kL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0DZY1MXKY",
+    "label": "004 Cherry Swirl",
+    "aed": 24.9,
+    "img": "https://m.media-amazon.com/images/I/51RZm3lgq4L._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0F5H55LTH",
+    "label": "005 Peach Quench",
+    "aed": 29.9,
+    "img": "https://m.media-amazon.com/images/I/51nlG+-FQbL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0F5H23BY2",
+    "label": "006 Caramel Glow",
+    "aed": 29.9,
+    "img": "https://m.media-amazon.com/images/I/51yN73p2dbL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0F5H39SQ3",
+    "label": "007 Berry Haze",
+    "aed": 29.9,
+    "img": "https://m.media-amazon.com/images/I/51yDIOpRhPL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0DZXZF18Z",
+    "label": "008 Acai Glaze",
+    "aed": 35.05,
+    "img": "https://m.media-amazon.com/images/I/41yU-6N4hYL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0DZY1KJ2C",
+    "label": "009 Latte Crush",
+    "aed": 34.79,
+    "img": "https://m.media-amazon.com/images/I/418DCMzzDfL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0F5H4PY2L",
+    "label": "010 Espresso Kiss",
+    "aed": 29.9,
+    "img": "https://m.media-amazon.com/images/I/51EHAXvMaXL._AC_SL1080_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-fit-me-bb-nude-creme-spf50",
+  "title": "Maybelline Fit Me BB Nude crème teintée SPF 50, 30 ml",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 60,
+  "option": "Teinte",
+  "intro": "Une BB crème légère au fini naturel et lumineux, avec une protection SPF 50 et 2 % de niacinamide. Pour unifier le teint au quotidien sans effet masque.",
+  "points": [
+   "Protection SPF 50",
+   "Niacinamide pour un teint plus uniforme",
+   "Fini lumineux, hydratation 24 h"
+  ],
+  "seo_desc": "Une BB crème légère au fini naturel et lumineux, avec une protection SPF 50 et 2 % de niacinamide. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate"
+  ],
+  "variants": [
+   {
+    "asin": "B0FDWS6H3F",
+    "label": "10 Clair",
+    "aed": 47.7,
+    "img": "https://m.media-amazon.com/images/I/61fbwZvgODL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FDWWWN9M",
+    "label": "30 Clair à moyen",
+    "aed": 44.9,
+    "img": "https://m.media-amazon.com/images/I/61sarNBzejL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FDWVRZSS",
+    "label": "40 Moyen",
+    "aed": 45.05,
+    "img": "https://m.media-amazon.com/images/I/61bRiV+USaL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FDVK628N",
+    "label": "50 Hâlé",
+    "aed": 33.52,
+    "img": "https://m.media-amazon.com/images/I/61mk4C9zvRL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-super-lock-brow-glue-gel-sourcils",
+  "title": "Maybelline Super Lock Brow Glue gel fixateur sourcils 24 h",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-yeux",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Un gel qui plaque et fixe les sourcils toute la journée, sans laisser de résidus blancs. Transparent pour garder votre couleur, ou teinté pour les remplir en même temps.",
+  "points": [
+   "Tenue jusqu'à 24 h",
+   "Résiste à l'eau, ne s'effrite pas",
+   "Effet sourcils brossés vers le haut"
+  ],
+  "seo_desc": "Un gel qui plaque et fixe les sourcils toute la journée, sans laisser de résidus blancs. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [],
+  "variants": [
+   {
+    "asin": "B0CWS16Y87",
+    "label": "Transparent",
+    "aed": 27.0,
+    "img": "https://m.media-amazon.com/images/I/61TEyQdnTVL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0F4D79MNH",
+    "label": "Brun moyen",
+    "aed": 36.0,
+    "img": "https://m.media-amazon.com/images/I/41Ce8K-IwDL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0F4D9B673",
+    "label": "Brun foncé",
+    "aed": 29.25,
+    "img": "https://m.media-amazon.com/images/I/412OQWhEaML._AC_SL1080_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-baby-skin-instant-pore-eraser-base",
+  "title": "Maybelline Baby Skin base de teint effaceur de pores, 22 ml",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 50,
+  "option": "Title",
+  "intro": "Une base de teint qui floute les pores et lisse la peau avant le maquillage. Appliquez une petite quantité sur les zones à pores visibles, seule ou sous le fond de teint.",
+  "points": [
+   "Pores floutés",
+   "Fini mat et lisse",
+   "Aide le fond de teint à mieux tenir"
+  ],
+  "seo_desc": "Une base de teint qui floute les pores et lisse la peau avant le maquillage. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "best-seller"
+  ],
+  "variants": [
+   {
+    "asin": "B00H56KCUU",
+    "label": "Default Title",
+    "aed": 33.0,
+    "img": "https://m.media-amazon.com/images/I/61UScrwNzQL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-paris-hyaluron-tint-encre-levres-serum",
+  "title": "L'Oréal Paris Hyaluron Tint encre à lèvres sérum à l'acide hyaluronique",
+  "vendor": "L'Oréal Paris",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 40,
+  "option": "Teinte",
+  "intro": "Une teinte à lèvres qui commence brillante comme un gloss puis laisse une couleur qui tient. Sa texture sérum hydrate les lèvres pendant qu'elle colore.",
+  "points": [
+   "Brillant puis couleur longue tenue",
+   "Acide hyaluronique",
+   "Confort sans dessécher"
+  ],
+  "seo_desc": "Une teinte à lèvres qui commence brillante comme un gloss puis laisse une couleur qui tient. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B0FPXC9LDM",
+    "label": "485 Nude Espresso",
+    "aed": 49.2,
+    "img": "https://m.media-amazon.com/images/I/41wp1gRLWdL._AC_SL1050_.jpg"
+   },
+   {
+    "asin": "B0FPX8H1MQ",
+    "label": "490 Berry Jolie",
+    "aed": 80.0,
+    "img": "https://m.media-amazon.com/images/I/41rzxV2nYTL._AC_SL1050_.jpg"
+   },
+   {
+    "asin": "B0FPX8LB7S",
+    "label": "601 Worth It",
+    "aed": 49.2,
+    "img": "https://m.media-amazon.com/images/I/51h7J834pLL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0FPX8KNQR",
+    "label": "635 Worth It Medium",
+    "aed": 55.99,
+    "img": "https://m.media-amazon.com/images/I/4131BxDS4vL._AC_SL1050_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "rimmel-lasting-finish-matte-crayon-levres",
+  "title": "Rimmel Lasting Finish crayon à lèvres mat, 1,2 g",
+  "vendor": "Rimmel",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 20,
+  "option": "Teinte",
+  "intro": "Un crayon à lèvres mat pour dessiner un contour net qui empêche le rouge de filer. À porter seul sur toute la lèvre ou sous un gloss.",
+  "points": [
+   "Fini mat",
+   "Longue tenue",
+   "Teintes brune, mauve et bordeaux"
+  ],
+  "seo_desc": "Un crayon à lèvres mat pour dessiner un contour net qui empêche le rouge de filer. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B08CFSS35N",
+    "label": "705 Cappuccino",
+    "aed": 13.5,
+    "img": "https://m.media-amazon.com/images/I/51SrD-X2EZL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08CG1GL74",
+    "label": "215 Mauve",
+    "aed": 13.0,
+    "img": "https://m.media-amazon.com/images/I/510rITsvouL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08CFW2K93",
+    "label": "880 Wine",
+    "aed": 21.6,
+    "img": "https://m.media-amazon.com/images/I/51Gq8rrjK8L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-paris-telescopic-extensionist-mascara",
+  "title": "L'Oréal Paris Telescopic Extensionist mascara allongeant recourbant, noir",
+  "vendor": "L'Oréal Paris",
+  "rayon": "rayon:maquillage-mascaras",
+  "sub": "sub:mk-yeux",
+  "weight_g": 40,
+  "option": "Title",
+  "intro": "Un mascara qui allonge et recourbe les cils pour un effet proche des extensions. Appliquez de la racine vers les pointes, en plusieurs passages pour plus d'intensité.",
+  "points": [
+   "Allonge et recourbe",
+   "Courbure tenue jusqu'à 24 h",
+   "Noir intense"
+  ],
+  "seo_desc": "Un mascara qui allonge et recourbe les cils pour un effet proche des extensions. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [],
+  "variants": [
+   {
+    "asin": "B0FPX87BRC",
+    "label": "Default Title",
+    "aed": 39.0,
+    "img": "https://m.media-amazon.com/images/I/41bt1U9rm4L._AC_SL1080_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "e-l-f-sheer-for-it-blush-tint-levres-joues",
+  "title": "e.l.f. Sheer For It teinte liquide joues et lèvres",
+  "vendor": "e.l.f.",
+  "rayon": "rayon:maquillage-blush",
+  "sub": "sub:mk-joues",
+  "weight_g": 40,
+  "option": "Teinte",
+  "intro": "Une teinte liquide transparente qui donne bonne mine sur les joues et colore les lèvres. Déposez quelques points et estompez vite avec les doigts.",
+  "points": [
+   "Deux usages, joues et lèvres",
+   "Couleur modulable, effet naturel",
+   "Longue tenue"
+  ],
+  "seo_desc": "Une teinte liquide transparente qui donne bonne mine sur les joues et colore les lèvres. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "best-seller",
+   "delai-etendu",
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B0F3J6CWRW",
+    "label": "Orange Crush",
+    "aed": 36.99,
+    "img": "https://m.media-amazon.com/images/I/61QxZ0cxtiL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0F3J8RY35",
+    "label": "Pink Positive",
+    "aed": 38.0,
+    "img": "https://m.media-amazon.com/images/I/615ToV1lkUL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0F3J92Z7B",
+    "label": "Plums Up",
+    "aed": 39.79,
+    "img": "https://m.media-amazon.com/images/I/61CBFm15CcL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0F3J6W5KW",
+    "label": "Cherry Cola",
+    "aed": 44.0,
+    "img": "https://m.media-amazon.com/images/I/61yMLyhZixL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "wonderskin-wonder-blading-encre-levres-peel-off",
+  "title": "Wonderskin Wonder Blading encre à lèvres peel-off longue tenue",
+  "vendor": "Wonderskin",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 40,
+  "option": "Teinte",
+  "intro": "L'encre à lèvres bleue devenue virale : on l'applique, on attend environ une minute, puis on l'essuie avec un linge humide pour révéler une couleur qui ne bouge pas. Hydratez les lèvres avant, et ajoutez un gloss si vous aimez la brillance.",
+  "points": [
+   "Couleur révélée après retrait du masque bleu",
+   "Longue tenue, résiste à l'eau et au transfert",
+   "Fini mat naturel"
+  ],
+  "seo_desc": "L'encre à lèvres bleue devenue virale : on l'applique, on attend environ une minute, puis on l'essuie avec un linge humide pour révéler une couleur qui ne bouge pas. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B0BGSW6XBP",
+    "label": "Lovely (brun châtaigne)",
+    "aed": 90.7,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/claude/project-thread-nf5eu0/tmp-photos/B0BGSW6XBP.jpg"
+   },
+   {
+    "asin": "B0BD94Y2S9",
+    "label": "Hayley (rouge neutre)",
+    "aed": 98.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/claude/project-thread-nf5eu0/tmp-photos/B0BD94Y2S9.jpg"
+   },
+   {
+    "asin": "B0C28VSTM7",
+    "label": "Playful (rouge baie)",
+    "aed": 98.0,
+    "img": "https://m.media-amazon.com/images/I/61oCLoI2AIL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "nyx-stain-loud-encre-et-gloss-levres",
+  "title": "NYX Stain Loud duo feutre teinté et gloss lèvres",
+  "vendor": "NYX",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Un duo à deux embouts : un feutre qui teinte les lèvres pour la tenue, et un gloss pour la brillance. Dessinez et remplissez avec le feutre, puis posez le gloss au centre.",
+  "points": [
+   "2 en 1, teinte et brillance",
+   "La couleur reste quand le gloss s'efface",
+   "Nouveauté NYX"
+  ],
+  "seo_desc": "Un duo à deux embouts : un feutre qui teinte les lèvres pour la tenue, et un gloss pour la brillance. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "delai-etendu",
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B0HMD34SH1",
+    "label": "Bare-Ly Quiet",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/61R7+CL8cqL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0HMD5FB1B",
+    "label": "Choco Chattin'",
+    "aed": 62.0,
+    "img": "https://m.media-amazon.com/images/I/61YDBWqpx6L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0HMD2K3YX",
+    "label": "Mouth Off Magenta",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/614BGzVx-7L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0HMCSDSGB",
+    "label": "Mouthy Mauve",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/61BT99CIpfL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0HMCZWXCX",
+    "label": "On About Opal",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/613a9fIyYDL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0HMCVHMZQ",
+    "label": "Amber Attitude",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/61uYtodX4PL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0HMD3QKKZ",
+    "label": "Pink N' Petty",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/61mFuLSOjqL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0HMD4V1T4",
+    "label": "Cherry Chatter",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/61Koj3WqbJL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0HMD55X4P",
+    "label": "Pout Loud Pink",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/61B-E9XOaCL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0HMD7V31M",
+    "label": "Rosie N' Roasted",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/61FqgTAKS7L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0HMD8VJ8R",
+    "label": "Laven'Durr",
+    "aed": 59.0,
+    "img": "https://m.media-amazon.com/images/I/61HRCBSUyHL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "essence-silky-blur-poudre-libre-translucide",
+  "title": "essence Silky Blur poudre libre translucide, 9 g",
+  "vendor": "essence",
+  "rayon": "rayon:maquillage-poudres",
+  "sub": "sub:mk-teint",
+  "weight_g": 50,
+  "option": "Title",
+  "intro": "Une poudre libre translucide qui fixe le maquillage et floute la peau. Tapotez-en un peu à la houppette sur la zone T et sous les yeux.",
+  "points": [
+   "Fini mat soyeux",
+   "Effet flouté",
+   "Fixe l'anticernes et le fond de teint"
+  ],
+  "seo_desc": "Une poudre libre translucide qui fixe le maquillage et floute la peau. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "delai-etendu"
+  ],
+  "variants": [
+   {
+    "asin": "B0GJPV1CTT",
+    "label": "Default Title",
+    "aed": 20.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/claude/project-thread-nf5eu0/tmp-photos/B0GJPV1CTT.jpg"
+   }
+  ]
+ },
+ {
+  "extend": "nyx-butter-gloss-madeleine",
+  "handle": "nyx-butter-gloss-madeleine",
+  "title": "NYX Butter Gloss brillant à lèvres, 8 ml",
+  "variants": [
+   {
+    "asin": "B00BKH7ZDC",
+    "label": "Merengue 04",
+    "aed": 25.0,
+    "img": "https://m.media-amazon.com/images/I/619VJgTMwpL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0725VJFVJ",
+    "label": "Strawberry Cheesecake 32",
+    "aed": 30.42,
+    "img": "https://m.media-amazon.com/images/I/61HWvIoo-rL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0845HLJDR",
+    "label": "Summer Fruit 38",
+    "aed": 35.0,
+    "img": "https://m.media-amazon.com/images/I/61f0BBadwhL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B01M1NY8EZ",
+    "label": "Sunday Mimosa",
+    "aed": 45.0,
+    "img": "https://m.media-amazon.com/images/I/61E0tjqo86L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "extend": "loreal-infallible-32h-fresh-wear-foundation",
+  "handle": "loreal-infallible-32h-fresh-wear-foundation",
+  "variants": [
+   {
+    "asin": "B07DSHXRQM",
+    "label": "140 Golden Beige",
+    "aed": 48.68,
+    "img": "https://m.media-amazon.com/images/I/41FaSKgrUtL._AC_SL1060_.jpg",
+    "crop": [
+     80,
+     0,
+     642,
+     1060
+    ]
+   }
+  ]
+ },
+ {
+  "extend": "catrice-hd-liquid-coverage-foundation-30-ml",
+  "handle": "catrice-hd-liquid-coverage-foundation-30-ml",
+  "variants": [
+   {
+    "asin": "B01M0FTSTL",
+    "label": "040 Warm Beige",
+    "aed": 36.95,
+    "img": "https://m.media-amazon.com/images/I/61pVeqpOryL._AC_SL1500_.jpg",
+    "crop": [
+     0,
+     0,
+     590,
+     1500
+    ]
+   },
+   {
+    "asin": "B07LHJDNZM",
+    "label": "032 Nude Beige",
+    "aed": 37.0,
+    "img": "https://m.media-amazon.com/images/I/61SAnOis18L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "extend": "nyx-slim-lip-pencil",
+  "handle": "nyx-slim-lip-pencil",
+  "variants": [
+   {
+    "asin": "B002R23DJO",
+    "label": "01 Auburn",
+    "aed": 32.0,
+    "img": "https://m.media-amazon.com/images/I/717H9YY7hKL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B079ZY1WW1",
+    "label": "54 Pale Pink",
+    "aed": 38.98,
+    "img": "https://m.media-amazon.com/images/I/614hSnWqQ4L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B009WI4JVC",
+    "label": "49 Beige",
+    "aed": 41.58,
+    "img": "https://m.media-amazon.com/images/I/61WUy1kDYFL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "extend": "loreal-paris-infaillible-more-than-concealer-anti-cernes-11-ml",
+  "handle": "loreal-paris-infaillible-more-than-concealer-anti-cernes-11-ml",
+  "variants": [
+   {
+    "asin": "B07MNLBYJ4",
+    "label": "322 - Ivory",
+    "aed": 45.14,
+    "img": "https://m.media-amazon.com/images/I/61q4Jm5+xrL._AC_SL1500_.jpg"
+   }
+  ]
+ }
+]
