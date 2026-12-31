@@ -27,7 +27,7 @@ JS = """() => [...document.querySelectorAll('div[data-component-type="s-search-r
   asin: d.getAttribute('data-asin'),
   title: ((t, alt) => alt.length > t.length ? alt : t)(((d.querySelector('h2') || {}).getAttribute && d.querySelector('h2').getAttribute('aria-label')) || (d.querySelector('h2') || {}).innerText || '',
     ((d.querySelector('img.s-image') || {}).alt || '').replace(/^Sponsored Ad - /, '')),
-  text: d.innerText.replace(/\s+/g, ' ').slice(0, 260),
+  text: d.innerText.replace(/\\s+/g, ' ').slice(0, 260),
   price: ((d.querySelector('.a-price .a-offscreen') || {}).textContent || ''),
   sponsored: /Sponsored/i.test(d.innerText.slice(0, 200)),
   more: (d.innerText.match(/\\+\\s*\\d+\\s*(colou?rs?|sizes?|options?)/i) || [''])[0]
