@@ -1,0 +1,553 @@
+[
+ {
+  "handle": "beplain-mung-bean-mousse-nettoyante-160-ml",
+  "title": "beplain Mung Bean mousse nettoyante douce pour les pores, 160 ml",
+  "vendor": "beplain",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:pores",
+   "concern:sensible",
+   "nouveau",
+   "rayon:k-beaute-nettoyants",
+   "sub:kb-nettoyants",
+   "stock:sur-commande",
+   "sur-commande",
+   "best-seller"
+  ],
+  "rayon": "rayon:k-beaute-nettoyants",
+  "sub": "sub:kb-nettoyants",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Une mousse nettoyante douce au haricot mungo, très populaire en Corée, qui enlève le sébum et les impuretés sans tirailler. Faites-la mousser entre les mains mouillées, massez le visage puis rincez, matin et soir.",
+  "points": [
+   "Extrait et poudre de haricot mungo",
+   "pH équilibré, convient aux peaux sensibles",
+   "Aide à garder les pores nets"
+  ],
+  "seo_desc": "Une mousse nettoyante douce au haricot mungo, très populaire en Corée, qui enlève le sébum et les impuretés sans tirailler. Faites-la mousser entre les mains mouillées, massez le visage puis rincez, matin et soir. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DRBKTCL1",
+    "label": "Default Title",
+    "aed": 42.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B0DRBKTCL1.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "beplain-mung-bean-masque-argile-pores",
+  "title": "beplain Mung Bean masque à l'argile purifiant et exfoliant pour les pores",
+  "vendor": "beplain",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:pores",
+   "concern:sebum",
+   "nouveau",
+   "rayon:k-beaute-masques",
+   "sub:kb-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-masques",
+  "sub": "sub:kb-masques",
+  "weight_g": 230,
+  "option": "Title",
+  "intro": "Un masque à l'argile au haricot mungo pour les peaux grasses, les points noirs et le grain de peau irrégulier. Appliquez une couche sur la peau propre, laissez poser environ 10 minutes puis rincez en massant doucement, 1 à 2 fois par semaine.",
+  "points": [
+   "Argile et haricot mungo",
+   "Fines particules de coque de coco pour exfolier en douceur",
+   "Aide à désincruster les points noirs"
+  ],
+  "seo_desc": "Un masque à l'argile au haricot mungo pour les peaux grasses, les points noirs et le grain de peau irrégulier. Appliquez une couche sur la peau propre, laissez poser environ 10 minutes puis rincez en massant doucement, 1 à 2 fois par semaine. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DR8KJBGC",
+    "label": "Default Title",
+    "aed": 45.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B0DR8KJBGC.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "biodance-skin-glow-essence-cream-50-ml",
+  "title": "Biodance Skin-Glow crème-essence hydratante éclat, 50 ml",
+  "vendor": "Biodance",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:eclat",
+   "eclat",
+   "concern:sensible",
+   "nouveau",
+   "rayon:k-beaute-cremes",
+   "sub:kb-cremes",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-cremes",
+  "sub": "sub:kb-cremes",
+  "weight_g": 130,
+  "option": "Title",
+  "intro": "Une crème légère qui hydrate en profondeur et renforce la barrière de la peau pour un teint frais et lumineux. Appliquez-la matin et soir en dernière étape de votre routine, avant la protection solaire le matin.",
+  "points": [
+   "Céramides, acide hyaluronique et probiotiques",
+   "Contient de la niacinamide pour l'éclat"
+  ],
+  "seo_desc": "Une crème légère qui hydrate en profondeur et renforce la barrière de la peau pour un teint frais et lumineux. Appliquez-la matin et soir en dernière étape de votre routine, avant la protection solaire le matin. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0B2RN691M",
+    "label": "Default Title",
+    "aed": 87.59,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B0B2RN691M.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "biodance-collagen-peptide-fluide-solaire-spf50-50-ml",
+  "title": "Biodance Collagen Peptide fluide solaire SPF50+ PA++++, sans trace blanche, 50 ml",
+  "vendor": "Biodance",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:solaire",
+   "solaire",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-solaires",
+   "sub:kb-solaires",
+   "stock:sur-commande",
+   "sur-commande",
+   "best-seller"
+  ],
+  "rayon": "rayon:k-beaute-solaires",
+  "sub": "sub:kb-solaires",
+  "weight_g": 100,
+  "option": "Title",
+  "intro": "Une protection solaire fluide à la texture de sérum, transparente sur les peaux mates à foncées, qui laisse un fini lumineux et se porte bien sous le maquillage. Appliquez-en généreusement chaque matin et renouvelez en cas d'exposition.",
+  "points": [
+   "SPF50+ PA++++",
+   "Sans trace blanche",
+   "Indispensable contre les taches et le masque de grossesse"
+  ],
+  "seo_desc": "Une protection solaire fluide à la texture de sérum, transparente sur les peaux mates à foncées, qui laisse un fini lumineux et se porte bien sous le maquillage. Appliquez-en généreusement chaque matin et renouvelez en cas d'exposition. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GT991JW7",
+    "label": "Default Title",
+    "aed": 95.17,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B0GT991JW7.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "tosowoong-alpha-arbutin-2-serum-riz-33-ml",
+  "title": "TOSOWOONG sérum anti-taches à l'alpha-arbutine 2 % et au riz, 33 ml",
+  "vendor": "TOSOWOONG",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:taches",
+   "taches",
+   "concern:eclat",
+   "eclat",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-serums-ampoules",
+   "sub:kb-serums",
+   "stock:sur-commande",
+   "sur-commande",
+   "best-seller"
+  ],
+  "rayon": "rayon:k-beaute-serums-ampoules",
+  "sub": "sub:kb-serums",
+  "weight_g": 110,
+  "option": "Title",
+  "intro": "Un sérum léger à l'alpha-arbutine et à l'eau de son de riz pour atténuer les marques de boutons et les taches brunes. Appliquez quelques gouttes matin et soir sur le visage propre, avec une protection solaire le matin.",
+  "points": [
+   "Alpha-arbutine 2 % et niacinamide",
+   "74 % d'eau de son de riz",
+   "Aide à unifier le teint"
+  ],
+  "seo_desc": "Un sérum léger à l'alpha-arbutine et à l'eau de son de riz pour atténuer les marques de boutons et les taches brunes. Appliquez quelques gouttes matin et soir sur le visage propre, avec une protection solaire le matin. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DLWQ6JHT",
+    "label": "Default Title",
+    "aed": 74.46,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B0DLWQ6JHT.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "tosowoong-niacinamide-10-arbutine-7-serum-33-ml",
+  "title": "TOSOWOONG sérum anti-taches niacinamide 10 % et arbutine 7 %, 33 ml",
+  "vendor": "TOSOWOONG",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:taches",
+   "taches",
+   "concern:eclat",
+   "eclat",
+   "nouveau",
+   "rayon:k-beaute-serums-ampoules",
+   "sub:kb-serums",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-serums-ampoules",
+  "sub": "sub:kb-serums",
+  "weight_g": 110,
+  "option": "Title",
+  "intro": "Un sérum concentré pour les taches installées et le teint irrégulier. Appliquez quelques gouttes sur le visage propre, une fois par jour au début puis matin et soir si la peau le tolère bien, avec une protection solaire en journée.",
+  "points": [
+   "Niacinamide 10 % et arbutine 7 %",
+   "Couleur rose naturelle due à la vitamine B12",
+   "Protection solaire indispensable en journée"
+  ],
+  "seo_desc": "Un sérum concentré pour les taches installées et le teint irrégulier. Appliquez quelques gouttes sur le visage propre, une fois par jour au début puis matin et soir si la peau le tolère bien, avec une protection solaire en journée. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FH1WTDLN",
+    "label": "Default Title",
+    "aed": 77.78,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B0FH1WTDLN.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "abib-glutathione-acide-kojique-patchs-yeux-60",
+  "title": "Abib patchs yeux anti-cernes au glutathion et à l'acide kojique, 60 patchs",
+  "vendor": "Abib",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:taches",
+   "taches",
+   "concern:eclat",
+   "eclat",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-yeux-patchs",
+   "sub:kb-cibles",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-yeux-patchs",
+  "sub": "sub:kb-cibles",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Des patchs gelée pour le contour des yeux terne ou marqué de cernes bruns. Posez-les sous les yeux sur peau propre pendant 20 minutes, puis faites pénétrer le reste du soin.",
+  "points": [
+   "Glutathion, acide kojique et niacinamide",
+   "60 patchs, soit 30 utilisations",
+   "Effet frais et défatigant"
+  ],
+  "seo_desc": "Des patchs gelée pour le contour des yeux terne ou marqué de cernes bruns. Posez-les sous les yeux sur peau propre pendant 20 minutes, puis faites pénétrer le reste du soin. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GMQKFBXY",
+    "label": "Default Title",
+    "aed": 90.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B0GMQKFBXY.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "mediheal-watermide-disques-hydratants-100",
+  "title": "Mediheal Watermide disques toniques hydratants, 100 disques",
+  "vendor": "Mediheal",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:sensible",
+   "nouveau",
+   "rayon:k-beaute-toners",
+   "sub:kb-lotions",
+   "stock:sur-commande",
+   "sur-commande",
+   "best-seller"
+  ],
+  "rayon": "rayon:k-beaute-toners",
+  "sub": "sub:kb-lotions",
+  "weight_g": 330,
+  "option": "Title",
+  "intro": "Des disques imbibés d'une lotion fraîche pour les peaux déshydratées, de la marque coréenne star des masques et des disques. Passez-les sur le visage propre ou laissez-les poser quelques minutes sur les zones sèches.",
+  "points": [
+   "10 types d'acide hyaluronique et squalane",
+   "Pince fournie",
+   "Effet rafraîchissant, idéal par temps chaud"
+  ],
+  "seo_desc": "Des disques imbibés d'une lotion fraîche pour les peaux déshydratées, de la marque coréenne star des masques et des disques. Passez-les sur le visage propre ou laissez-les poser quelques minutes sur les zones sèches. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0BHVD4PC5",
+    "label": "Default Title",
+    "aed": 90.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B0BHVD4PC5.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "numbuzin-no1-centella-disques-toner-70",
+  "title": "numbuzin N°1 disques toner apaisants à la centella, 70 disques",
+  "vendor": "numbuzin",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:sensible",
+   "concern:sebum",
+   "concern:pores",
+   "nouveau",
+   "rayon:k-beaute-toners",
+   "sub:kb-lotions",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-toners",
+  "sub": "sub:kb-lotions",
+  "weight_g": 300,
+  "option": "Title",
+  "intro": "Des disques double face à la centella pour les peaux irritées, grasses ou sujettes aux boutons. Essuyez le visage avec la face douce, ou laissez-les poser quelques minutes sur les zones rouges.",
+  "points": [
+   "Centella asiatica et panthénol",
+   "Sans parfum",
+   "Aide à limiter l'excès de sébum"
+  ],
+  "seo_desc": "Des disques double face à la centella pour les peaux irritées, grasses ou sujettes aux boutons. Essuyez le visage avec la face douce, ou laissez-les poser quelques minutes sur les zones rouges. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0BQTZK431",
+    "label": "Default Title",
+    "aed": 53.9,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B0BQTZK431.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "numbuzin-no9-masque-tissu-liftant-nad-4-masques",
+  "title": "numbuzin N°9 masque tissu liftant au NAD+ avec bande, 4 masques",
+  "vendor": "numbuzin",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:eclat",
+   "eclat",
+   "nouveau",
+   "rayon:k-beaute-masques",
+   "sub:kb-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-masques",
+  "sub": "sub:kb-masques",
+  "weight_g": 180,
+  "option": "Title",
+  "intro": "Un masque en deux parties avec bande de maintien pour une peau plus rebondie et lumineuse, parfait avant une occasion. Posez-le sur la peau propre pendant 20 à 40 minutes puis faites pénétrer le sérum restant.",
+  "points": [
+   "NAD+, peptides, collagène et niacinamide",
+   "4 masques et une bande liftante",
+   "<strong style=\"color:#c0392b\">Contient du rétinol : déconseillé pendant la grossesse et l'allaitement.</strong>"
+  ],
+  "seo_desc": "Un masque en deux parties avec bande de maintien pour une peau plus rebondie et lumineuse, parfait avant une occasion. Posez-le sur la peau propre pendant 20 à 40 minutes puis faites pénétrer le sérum restant. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0DLKG4Q9X",
+    "label": "Default Title",
+    "aed": 40.24,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B0DLKG4Q9X.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "heimish-all-clean-balm-mandarine-120-ml",
+  "title": "heimish All Clean Balm démaquillant à la mandarine, 120 ml",
+  "vendor": "heimish",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:eclat",
+   "eclat",
+   "concern:sensible",
+   "nouveau",
+   "rayon:k-beaute-nettoyants",
+   "sub:kb-nettoyants",
+   "stock:sur-commande",
+   "sur-commande",
+   "best-seller"
+  ],
+  "rayon": "rayon:k-beaute-nettoyants",
+  "sub": "sub:kb-nettoyants",
+  "weight_g": 200,
+  "option": "Title",
+  "intro": "Un baume démaquillant qui fond en huile et enlève maquillage et crème solaire sans frotter. Massez-le sur peau sèche, ajoutez un peu d'eau pour l'émulsionner puis rincez.",
+  "points": [
+   "Enlève le maquillage waterproof et la crème solaire",
+   "Se rince sans film gras",
+   "Parfum léger de mandarine"
+  ],
+  "seo_desc": "Un baume démaquillant qui fond en huile et enlève maquillage et crème solaire sans frotter. Massez-le sur peau sèche, ajoutez un peu d'eau pour l'émulsionner puis rincez. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0BBFPX2HD",
+    "label": "Default Title",
+    "aed": 47.33,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B0BBFPX2HD.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "torriden-solid-in-essence-levres-ceramides-11-ml",
+  "title": "Torriden SOLID-IN essence lèvres aux céramides, 11 ml",
+  "vendor": "Torriden",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "nouveau",
+   "rayon:k-beaute-yeux-patchs",
+   "sub:kb-cibles",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-yeux-patchs",
+  "sub": "sub:kb-cibles",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Un soin brillant qui nourrit les lèvres sèches ou gercées et les lisse en douceur. Appliquez-le dans la journée, ou en couche plus épaisse le soir comme masque de nuit.",
+  "points": [
+   "5 céramides et huile de jojoba",
+   "Fini brillant, sans coller"
+  ],
+  "seo_desc": "Un soin brillant qui nourrit les lèvres sèches ou gercées et les lisse en douceur. Appliquez-le dans la journée, ou en couche plus épaisse le soir comme masque de nuit. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0B5GQFD9Y",
+    "label": "Default Title",
+    "aed": 31.75,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B0B5GQFD9Y.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "aromatica-rosemary-pdrn-serum-cuir-chevelu-100-ml",
+  "title": "Aromatica Rosemary PDRN sérum cuir chevelu avec brosse intégrée, 100 ml",
+  "vendor": "Aromatica",
+  "product_type": "Cheveux",
+  "tags_base": [
+   "cat:cheveux",
+   "cat:k-beauty",
+   "concern:cheveux",
+   "concern:pousse",
+   "pousse",
+   "nouveau",
+   "rayon:cheveux-anti-chute",
+   "sub:ch-soins",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:cheveux-anti-chute",
+  "sub": "sub:ch-soins",
+  "weight_g": 170,
+  "option": "Title",
+  "intro": "Un sérum au romarin et au PDRN pour les cheveux fins ou qui tombent, avec une brosse intégrée qui l'applique directement sur le cuir chevelu. Massez-le sur les zones clairsemées, sans rincer, en refermant la brosse après usage.",
+  "points": [
+   "Romarin, PDRN, caféine et biotine",
+   "Brosse massante intégrée",
+   "Sans rinçage"
+  ],
+  "seo_desc": "Un sérum au romarin et au PDRN pour les cheveux fins ou qui tombent, avec une brosse intégrée qui l'applique directement sur le cuir chevelu. Massez-le sur les zones clairsemées, sans rincer, en refermant la brosse après usage. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GYRQ4PQB",
+    "label": "Default Title",
+    "aed": 69.8,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B0GYRQ4PQB.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "isntree-hyaluronic-acid-moist-creme-100-ml",
+  "title": "Isntree Hyaluronic Acid Moist crème hydratante riche, 100 ml",
+  "vendor": "Isntree",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:sensible",
+   "nouveau",
+   "rayon:k-beaute-cremes",
+   "sub:kb-cremes",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-cremes",
+  "sub": "sub:kb-cremes",
+  "weight_g": 140,
+  "option": "Title",
+  "intro": "Une crème à l'acide hyaluronique pour les peaux sèches ou tiraillées, notamment avec la climatisation. Appliquez-la matin et soir sur le visage propre.",
+  "points": [
+   "Plusieurs types d'acide hyaluronique",
+   "Scelle l'hydratation sans effet lourd"
+  ],
+  "seo_desc": "Une crème à l'acide hyaluronique pour les peaux sèches ou tiraillées, notamment avec la climatisation. Appliquez-la matin et soir sur le visage propre. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B08DN1W613",
+    "label": "Default Title",
+    "aed": 44.9,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B08DN1W613.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "round-lab-birch-juice-nettoyant-hydratant-150-ml",
+  "title": "Round Lab Birch Juice nettoyant visage hydratant à la sève de bouleau, 150 ml",
+  "vendor": "ROUND LAB",
+  "product_type": "Skincare coréen",
+  "tags_base": [
+   "cat:k-beauty",
+   "concern:hydratation",
+   "hydratation",
+   "concern:sensible",
+   "nouveau",
+   "rayon:k-beaute-nettoyants",
+   "sub:kb-nettoyants",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:k-beaute-nettoyants",
+  "sub": "sub:kb-nettoyants",
+  "weight_g": 190,
+  "option": "Title",
+  "intro": "Un gel nettoyant doux à la sève de bouleau qui mousse et lave sans dessécher. Faites-le mousser avec de l'eau, massez le visage puis rincez, matin et soir.",
+  "points": [
+   "Sève de bouleau et acide hyaluronique",
+   "Sans parfum",
+   "Pour les peaux déshydratées"
+  ],
+  "seo_desc": "Un gel nettoyant doux à la sève de bouleau qui mousse et lave sans dessécher. Faites-le mousser avec de l'eau, massez le visage puis rincez, matin et soir. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B093W78YWZ",
+    "label": "Default Title",
+    "aed": 34.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/bce30488a14f361a8780d348af5da3cb2f7dac3b/tmp-photos/B093W78YWZ.jpg"
+   }
+  ]
+ }
+]
