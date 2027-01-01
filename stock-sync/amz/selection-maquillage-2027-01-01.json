@@ -1,0 +1,880 @@
+[
+ {
+  "handle": "maybelline-fit-me-poudre-compacte-matifiante",
+  "title": "Maybelline Fit Me Matte + Poreless poudre compacte, 12 g",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-poudres",
+  "sub": "sub:mk-correcteurs",
+  "weight_g": 60,
+  "option": "Teinte",
+  "intro": "La poudre compacte qui matifie et floute les pores sans effet plâtre. Pour les peaux normales à grasses : seule, ou sur le fond de teint pour le fixer et éviter la brillance.",
+  "points": [
+   "Fini mat naturel",
+   "Floute l'apparence des pores",
+   "Du porcelaine au caramel (110 à 330)"
+  ],
+  "seo_desc": "La poudre compacte qui matifie et floute les pores sans effet plâtre. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "best-seller",
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B09855ZJM5",
+    "label": "110 Porcelain",
+    "aed": 27.3,
+    "img": "https://m.media-amazon.com/images/I/61RT4iEmQaL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0984Z3NZ9",
+    "label": "115 Ivory",
+    "aed": 26.65,
+    "img": "https://m.media-amazon.com/images/I/51m-Vxw5M0S._AC_SL1300_.jpg"
+   },
+   {
+    "asin": "B09859RJWG",
+    "label": "120 Classic Ivory",
+    "aed": 24.9,
+    "img": "https://m.media-amazon.com/images/I/61WoigeAjaL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B09856JW7S",
+    "label": "128 Warm Nude",
+    "aed": 24.0,
+    "img": "https://m.media-amazon.com/images/I/61SmY85tavL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0985H2V3Y",
+    "label": "130 Buff Beige",
+    "aed": 24.0,
+    "img": "https://m.media-amazon.com/images/I/6134mGm9ilL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0984XC6BM",
+    "label": "220 Natural Beige",
+    "aed": 23.01,
+    "img": "https://m.media-amazon.com/images/I/71jHvZJ35jL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B09852BRVF",
+    "label": "230 Natural Buff",
+    "aed": 30.0,
+    "img": "https://m.media-amazon.com/images/I/61nxob6hiLS._AC_SL1300_.jpg"
+   },
+   {
+    "asin": "B099FX3V7W",
+    "label": "330 Toffee",
+    "aed": 24.0,
+    "img": "https://m.media-amazon.com/images/I/61K+-z6Q2iL._AC_SL1350_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "rimmel-stay-matte-poudre-compacte",
+  "title": "Rimmel Stay Matte poudre compacte matifiante, 14 g",
+  "vendor": "Rimmel",
+  "rayon": "rayon:maquillage-poudres",
+  "sub": "sub:mk-correcteurs",
+  "weight_g": 60,
+  "option": "Teinte",
+  "intro": "Une poudre légère qui contrôle la brillance et fixe le maquillage. Pratique pour les retouches dans la journée, surtout sur peau grasse et par temps chaud.",
+  "points": [
+   "Matifie jusqu'à 5 heures",
+   "Texture légère",
+   "Boîtier à glisser dans le sac"
+  ],
+  "seo_desc": "Une poudre légère qui contrôle la brillance et fixe le maquillage. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B006EHWCUE",
+    "label": "002 Pink Blossom",
+    "aed": 15.0,
+    "img": "https://m.media-amazon.com/images/I/71ZU9-esp1L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B006EHWDEE",
+    "label": "005 Silky Beige",
+    "aed": 15.0,
+    "img": "https://m.media-amazon.com/images/I/71Rnja5f14L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07JG785XZ",
+    "label": "Deep Beige",
+    "aed": 44.56,
+    "img": "https://m.media-amazon.com/images/I/81ivZLrWZ6L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07JGVDR7Y",
+    "label": "Toffee",
+    "aed": 40.77,
+    "img": "https://m.media-amazon.com/images/I/81wLBB8bLUL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "la-girl-pro-conceal-correcteur",
+  "title": "L.A. Girl Pro Conceal correcteur haute définition, 8 g",
+  "vendor": "L.A. Girl",
+  "rayon": "rayon:maquillage-anticernes",
+  "sub": "sub:mk-correcteurs",
+  "weight_g": 25,
+  "option": "Teinte",
+  "intro": "Un correcteur crémeux à embout pinceau qui camoufle cernes, boutons et taches. La gamme va jusqu'aux teintes très foncées, avec des correcteurs de couleur pour neutraliser avant d'appliquer votre teinte.",
+  "points": [
+   "Couvrance modulable",
+   "Embout pinceau précis",
+   "Orange ou jaune pour neutraliser cernes et taches, lavande pour le teint terne"
+  ],
+  "seo_desc": "Un correcteur crémeux à embout pinceau qui camoufle cernes, boutons et taches. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "best-seller",
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B007MJKHN2",
+    "label": "GC972 Natural",
+    "aed": 22.0,
+    "img": "https://m.media-amazon.com/images/I/61dqmGWBWzL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B00L340R6E",
+    "label": "GC973 Creamy Beige",
+    "aed": 33.55,
+    "img": "https://m.media-amazon.com/images/I/61r4Yl7i5iL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B007MJKHZ0",
+    "label": "GC978 Medium Beige",
+    "aed": 24.7,
+    "img": "https://m.media-amazon.com/images/I/61S1hO78VOL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B007MJKHTQ",
+    "label": "GC975 Medium Bisque",
+    "aed": 29.0,
+    "img": "https://m.media-amazon.com/images/I/61jJ3wzx8+L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B007MJKHWI",
+    "label": "Warm Sand",
+    "aed": 25.18,
+    "img": "https://m.media-amazon.com/images/I/61Xhu64vLQL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B009WI04PM",
+    "label": "Warm Honey",
+    "aed": 20.0,
+    "img": "https://m.media-amazon.com/images/I/61CuDDvkg8L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B007MJKI54",
+    "label": "Cool Tan",
+    "aed": 26.4,
+    "img": "https://m.media-amazon.com/images/I/61WVi+wy5vL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B009WI06DC",
+    "label": "Toffee",
+    "aed": 24.7,
+    "img": "https://m.media-amazon.com/images/I/61ixgqmcXxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B007MJKI22",
+    "label": "Almond",
+    "aed": 35.21,
+    "img": "https://m.media-amazon.com/images/I/61K+RjSwE+L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B009WI042K",
+    "label": "Toast",
+    "aed": 35.39,
+    "img": "https://m.media-amazon.com/images/I/61UakbybOgL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B009WI07U4",
+    "label": "Chestnut",
+    "aed": 28.42,
+    "img": "https://m.media-amazon.com/images/I/61XCFuY3REL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B009WI08QW",
+    "label": "Beautiful Bronze",
+    "aed": 24.65,
+    "img": "https://m.media-amazon.com/images/I/61-Mn3XgVvL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B009WI073Q",
+    "label": "Espresso",
+    "aed": 29.4,
+    "img": "https://m.media-amazon.com/images/I/61o6oGrSDWL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B00VKIJI1I",
+    "label": "Mahogany",
+    "aed": 24.32,
+    "img": "https://m.media-amazon.com/images/I/61-rv9hQjSL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B00T85AFAS",
+    "label": "Dark Cocoa",
+    "aed": 22.37,
+    "img": "https://m.media-amazon.com/images/I/61MsAKq2TuL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B00VKKJ01Y",
+    "label": "Correcteur jaune",
+    "aed": 24.7,
+    "img": "https://m.media-amazon.com/images/I/61ivL4pKJRL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B00VKKIXD0",
+    "label": "Correcteur orange",
+    "aed": 37.0,
+    "img": "https://m.media-amazon.com/images/I/51FkzWit7FL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B01M1H3RSB",
+    "label": "Correcteur lavande",
+    "aed": 37.0,
+    "img": "https://m.media-amazon.com/images/I/61joVKAqw+L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-superstay-lumi-matte-fond-de-teint",
+  "title": "Maybelline SuperStay Lumi-Matte fond de teint 30 h, 35 ml",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-fonds-de-teint",
+  "sub": "sub:mk-teint",
+  "weight_g": 90,
+  "option": "Teinte",
+  "intro": "Un fond de teint léger à longue tenue, au fini mat mais lumineux. Appliquez-en une fine couche au pinceau ou à l'éponge, puis ajoutez-en là où vous voulez plus de couvrance.",
+  "points": [
+   "Tenue annoncée jusqu'à 30 heures",
+   "Résiste à la chaleur et à la transpiration",
+   "Flacon pompe"
+  ],
+  "seo_desc": "Un fond de teint léger à longue tenue, au fini mat mais lumineux. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B0D8JGTT4D",
+    "label": "96",
+    "aed": 40.0,
+    "img": "https://m.media-amazon.com/images/I/611Fpxy1QrL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D8JFBP7X",
+    "label": "98",
+    "aed": 49.9,
+    "img": "https://m.media-amazon.com/images/I/71rJp5A3n+L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D8JFKP5Q",
+    "label": "108",
+    "aed": 36.0,
+    "img": "https://m.media-amazon.com/images/I/61vr0jI2aiL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D8JJF74N",
+    "label": "115",
+    "aed": 36.0,
+    "img": "https://m.media-amazon.com/images/I/61+lr3MJSsL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D8JFL1ZB",
+    "label": "118",
+    "aed": 42.0,
+    "img": "https://m.media-amazon.com/images/I/61DxgvKZyvL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D8JJ9DTW",
+    "label": "119",
+    "aed": 36.0,
+    "img": "https://m.media-amazon.com/images/I/71Ut4FrG+fL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D8JD9KCF",
+    "label": "140",
+    "aed": 36.0,
+    "img": "https://m.media-amazon.com/images/I/71boCvP-2pL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D8JFRW3S",
+    "label": "250",
+    "aed": 36.0,
+    "img": "https://m.media-amazon.com/images/I/61EAmWkBV4L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DHW67YM1",
+    "label": "332",
+    "aed": 45.0,
+    "img": "https://m.media-amazon.com/images/I/61hOEYoL4+L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0D8JCZPNP",
+    "label": "350",
+    "aed": 31.0,
+    "img": "https://m.media-amazon.com/images/I/71qTIc788sL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-paris-panorama-mascara-volume",
+  "title": "L'Oréal Paris Panorama mascara volume",
+  "vendor": "L'Oréal Paris",
+  "rayon": "rayon:maquillage-mascaras",
+  "sub": "sub:mk-yeux",
+  "weight_g": 40,
+  "option": "Version",
+  "intro": "Le mascara Panorama étire les cils d'un coin à l'autre de l'œil pour un regard plus ouvert. Passez la brosse de la racine aux pointes, en une ou deux couches.",
+  "points": [
+   "Volume en éventail",
+   "Sans paquets",
+   "All Night Black : noir intense, tenue 24 h"
+  ],
+  "seo_desc": "Le mascara Panorama étire les cils d'un coin à l'autre de l'œil pour un regard plus ouvert. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "best-seller"
+  ],
+  "variants": [
+   {
+    "asin": "B0CJ5GW8RY",
+    "label": "Noir",
+    "aed": 51.01,
+    "img": "https://m.media-amazon.com/images/I/41cURY8FZvL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0DHCZP2S1",
+    "label": "All Night Black",
+    "aed": 43.61,
+    "img": "https://m.media-amazon.com/images/I/61fzzTPr6kL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-colossal-bubble-mascara",
+  "title": "Maybelline Colossal Bubble mascara volume, 10 ml",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-mascaras",
+  "sub": "sub:mk-yeux",
+  "weight_g": 45,
+  "option": "Version",
+  "intro": "Un mascara à la texture aérée qui gonfle les cils sans les alourdir. Appliquez en partant de la racine et superposez les couches pour plus de volume.",
+  "points": [
+   "Volume spectaculaire",
+   "Noir profond",
+   "Existe en version waterproof"
+  ],
+  "seo_desc": "Un mascara à la texture aérée qui gonfle les cils sans les alourdir. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [],
+  "variants": [
+   {
+    "asin": "B0DSJMFRTN",
+    "label": "Noir",
+    "aed": 25.94,
+    "img": "https://m.media-amazon.com/images/I/51WuvrCNAtL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0F2HPCS7L",
+    "label": "Noir waterproof",
+    "aed": 50.0,
+    "img": "https://m.media-amazon.com/images/I/61b5rTf7eML._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-paris-brow-lamination-gel-sourcils",
+  "title": "L'Oréal Paris Brow Lamination gel sourcils transparent 24 h",
+  "vendor": "L'Oréal Paris",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-sourcils",
+  "weight_g": 35,
+  "option": "Title",
+  "intro": "Un gel transparent qui relève et fixe les sourcils pour un effet laminé, sans rendez-vous en institut. Brossez les poils vers le haut puis laissez sécher.",
+  "points": [
+   "Sourcils liftés et plus fournis",
+   "Transparent, convient à toutes les couleurs",
+   "Tenue jusqu'à 24 heures"
+  ],
+  "seo_desc": "Un gel transparent qui relève et fixe les sourcils pour un effet laminé, sans rendez-vous en institut. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "best-seller"
+  ],
+  "variants": [
+   {
+    "asin": "B0CQ3373JW",
+    "label": "Default Title",
+    "aed": 37.7,
+    "img": "https://m.media-amazon.com/images/I/61buVjh-wxL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-brow-ultra-slim-crayon-sourcils",
+  "title": "Maybelline Brow Ultra Slim crayon sourcils ultra fin",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-sourcils",
+  "weight_g": 15,
+  "option": "Teinte",
+  "intro": "Un crayon à mine très fine qui dessine les sourcils poil par poil. La brosse à l'autre bout permet d'estomper pour un résultat naturel.",
+  "points": [
+   "Mine rétractable 1,5 mm",
+   "Brosse intégrée",
+   "Tracé précis"
+  ],
+  "seo_desc": "Un crayon à mine très fine qui dessine les sourcils poil par poil. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [],
+  "variants": [
+   {
+    "asin": "B07VDMKGYD",
+    "label": "03 Warm Brown",
+    "aed": 25.0,
+    "img": "https://m.media-amazon.com/images/I/61nsDyclWdL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07VBH3DRK",
+    "label": "04 Medium Brown",
+    "aed": 21.44,
+    "img": "https://m.media-amazon.com/images/I/51bw0TDeSQL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B07VJT1Z73",
+    "label": "06 Black Brown",
+    "aed": 21.44,
+    "img": "https://m.media-amazon.com/images/I/51WyaapMRUL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "loreal-paris-infaillible-faux-brow-feutre-sourcils",
+  "title": "L'Oréal Paris Infaillible Faux Brow feutre sourcils",
+  "vendor": "L'Oréal Paris",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-sourcils",
+  "weight_g": 20,
+  "option": "Teinte",
+  "intro": "Un feutre à double pointe qui imite les poils pour remplir les sourcils clairsemés. Tracez de petits traits dans le sens de la pousse.",
+  "points": [
+   "Effet poil à poil",
+   "Résiste au transfert",
+   "Rendu naturel"
+  ],
+  "seo_desc": "Un feutre à double pointe qui imite les poils pour remplir les sourcils clairsemés. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [],
+  "variants": [
+   {
+    "asin": "B0DGQQMYFV",
+    "label": "Dark Blonde",
+    "aed": 38.03,
+    "img": "https://m.media-amazon.com/images/I/61ogo2njLDL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DGQS3ZVD",
+    "label": "Light Brunette",
+    "aed": 42.29,
+    "img": "https://m.media-amazon.com/images/I/5137GSRJSFL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DGQS9TKB",
+    "label": "Dark Brunette",
+    "aed": 42.29,
+    "img": "https://m.media-amazon.com/images/I/61-MKhSQMxL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0DGQSF7KR",
+    "label": "Soft Black",
+    "aed": 42.29,
+    "img": "https://m.media-amazon.com/images/I/61SrA7ucBJL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-hyper-easy-eyeliner-feutre-noir",
+  "title": "Maybelline Hyper Easy eyeliner feutre noir mat",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-eyeliners-sourcils",
+  "sub": "sub:mk-yeux",
+  "weight_g": 20,
+  "option": "Title",
+  "intro": "Un eyeliner feutre à pointe pinceau, facile à maîtriser même quand on débute. Posez la pointe au ras des cils et tirez vers l'extérieur.",
+  "points": [
+   "Noir mat intense",
+   "Waterproof",
+   "Longue tenue"
+  ],
+  "seo_desc": "Un eyeliner feutre à pointe pinceau, facile à maîtriser même quand on débute. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "best-seller"
+  ],
+  "variants": [
+   {
+    "asin": "B0816PC5JB",
+    "label": "Default Title",
+    "aed": 24.0,
+    "img": "https://m.media-amazon.com/images/I/61qTGDtbdNL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-cloudtopia-mousse-joues-levres",
+  "title": "Maybelline Cloudtopia mousse blush et lèvres, 5 g",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-blush",
+  "sub": "sub:mk-joues",
+  "weight_g": 35,
+  "option": "Teinte",
+  "intro": "Une mousse légère à porter sur les joues et sur les lèvres pour une couleur floutée et veloutée. Tapotez avec les doigts et estompez.",
+  "points": [
+   "2 en 1 joues et lèvres",
+   "Fini mat flouté",
+   "Tenue longue durée"
+  ],
+  "seo_desc": "Une mousse légère à porter sur les joues et sur les lèvres pour une couleur floutée et veloutée. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B0GRW76HCZ",
+    "label": "Dreamy Dawn",
+    "aed": 36.0,
+    "img": "https://m.media-amazon.com/images/I/51PdFYh91GL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0GRW41KV4",
+    "label": "Coral Illusion",
+    "aed": 36.0,
+    "img": "https://m.media-amazon.com/images/I/51D3wg+qz9L._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0HMRLFYL8",
+    "label": "Moonlit Rose",
+    "aed": 36.0,
+    "img": "https://m.media-amazon.com/images/I/51GxtLyF-vL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0GRVYG3MK",
+    "label": "Enchanted Mauve",
+    "aed": 36.0,
+    "img": "https://m.media-amazon.com/images/I/51bhManZBAL._AC_SL1080_.jpg"
+   },
+   {
+    "asin": "B0GRW3YVM2",
+    "label": "Divine Crimson",
+    "aed": 36.0,
+    "img": "https://m.media-amazon.com/images/I/51LLZvO-E0L._AC_SL1080_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "maybelline-lifter-plump-gloss-repulpant",
+  "title": "Maybelline Lifter Plump gloss repulpant au piment, 5,4 ml",
+  "vendor": "Maybelline",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 35,
+  "option": "Teinte",
+  "intro": "Un gloss repulpant à l'extrait de piment qui donne aux lèvres un effet plus pulpeux et brillant. Une légère sensation de chaleur à l'application est normale.",
+  "points": [
+   "Effet repulpant",
+   "Brillance miroir",
+   "Large applicateur"
+  ],
+  "seo_desc": "Un gloss repulpant à l'extrait de piment qui donne aux lèvres un effet plus pulpeux et brillant. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B0CJ5BKSR7",
+    "label": "Peach Fever",
+    "aed": 38.35,
+    "img": "https://m.media-amazon.com/images/I/71U30Y7PidL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CJ5FL2HJ",
+    "label": "Mauve Bite",
+    "aed": 30.0,
+    "img": "https://m.media-amazon.com/images/I/61QXx+XmhhL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CJ5FM314",
+    "label": "Blush Blaze",
+    "aed": 29.8,
+    "img": "https://m.media-amazon.com/images/I/61cdah1FXeL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "catrice-plumping-lip-liner-crayon-levres",
+  "title": "Catrice Plumping Lip Liner crayon à lèvres repulpant",
+  "vendor": "Catrice",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 15,
+  "option": "Teinte",
+  "intro": "Un crayon à lèvres au fini mat qui redessine le contour et donne une impression de volume. Seul ou sous un gloss.",
+  "points": [
+   "Rétractable avec taille-mine",
+   "Tracé crémeux",
+   "Bruns, nudes et rouges"
+  ],
+  "seo_desc": "Un crayon à lèvres au fini mat qui redessine le contour et donne une impression de volume. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B08TLGH9MR",
+    "label": "010 Understated Chic",
+    "aed": 7.3,
+    "img": "https://m.media-amazon.com/images/I/31+GXWQumpL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B08TLSRWTW",
+    "label": "040 Starring Role",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/319cZASKOCL._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0C37HPN5F",
+    "label": "069 Mainhattan",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/51d47hfH9IL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B08HJNYWV1",
+    "label": "100 Go All-Out",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/31pectu0m0L._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B09HHB3461",
+    "label": "120 Stay Powerful",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/31E8vL6wM8L._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B09V1C65MG",
+    "label": "150 Queen Vibes",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/31oOsmbBW4L._AC_SL1000_.jpg"
+   },
+   {
+    "asin": "B0CPM1J5P9",
+    "label": "160 S-peach-less",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/51oL46H23RL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CPLZCXZ2",
+    "label": "180 Cherry Lady",
+    "aed": 7.34,
+    "img": "https://m.media-amazon.com/images/I/51+4sDk2EeL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0CPLYWVX3",
+    "label": "200 Rosie Feels Rosy",
+    "aed": 7.31,
+    "img": "https://m.media-amazon.com/images/I/51EyoGy-NFL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "catrice-gel-glide-crayon-levres",
+  "title": "Catrice Gel Glide crayon à lèvres gel longue tenue",
+  "vendor": "Catrice",
+  "rayon": "rayon:maquillage-rouges-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 15,
+  "option": "Teinte",
+  "intro": "Un crayon gel qui glisse sans tirer et tient des heures. Dessinez le contour, puis estompez vers l'intérieur pour un effet dégradé.",
+  "points": [
+   "Texture gel très douce",
+   "Résiste au transfert",
+   "De beaux bruns pour le contour"
+  ],
+  "seo_desc": "Un crayon gel qui glisse sans tirer et tient des heures. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B0G44LQFD5",
+    "label": "010 Princess Charming",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/51IjuFhvPAL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0G44C1GT3",
+    "label": "020 Drip The Drama",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/51REzMqIXLL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0G44GSJ9C",
+    "label": "030 Left On Red",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/51bWROkWXRL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0G44J79MW",
+    "label": "040 Latte Lines",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/51lPBpjeMlL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0G44GR1HL",
+    "label": "050 Sip & Slay",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/51kSGgX6ICL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GHP2PVT3",
+    "label": "060 Deep Talk",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/412o7XN260L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GHNW561M",
+    "label": "080 Sass & Flirty",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/710fsFVpSSL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GHNYCB5Q",
+    "label": "090 Toffee Talk",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/71xy2Bx6t7L._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GHNH732D",
+    "label": "100 Bare Trace",
+    "aed": 11.0,
+    "img": "https://m.media-amazon.com/images/I/31DnimKD2gL._AC_SL1200_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "catrice-filler-supreme-gloss",
+  "title": "Catrice Filler Supreme gloss à lèvres effet volume",
+  "vendor": "Catrice",
+  "rayon": "rayon:maquillage-gloss-levres",
+  "sub": "sub:mk-levres",
+  "weight_g": 30,
+  "option": "Teinte",
+  "intro": "Un gloss brillant et confortable qui donne aux lèvres un effet plus pulpeux. Seul, ou par-dessus un crayon brun pour le look tendance.",
+  "points": [
+   "Brillance intense",
+   "Transparent, nudes, bruns et rouges",
+   "Applicateur doux"
+  ],
+  "seo_desc": "Un gloss brillant et confortable qui donne aux lèvres un effet plus pulpeux. Disponible chez Aimé Essentials à Djibouti.",
+  "tags": [
+   "carnation:claire",
+   "carnation:medium",
+   "carnation:mate",
+   "carnation:foncee",
+   "carnation:tres-foncee"
+  ],
+  "variants": [
+   {
+    "asin": "B0GHNVNP31",
+    "label": "010 High Gloss, Low Drama",
+    "aed": 10.1,
+    "img": "https://m.media-amazon.com/images/I/61Cy0PLDMtL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GHNM29BC",
+    "label": "020 Fairytale Filter",
+    "aed": 16.0,
+    "img": "https://m.media-amazon.com/images/I/61xi3wxkaqL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GHNPDFTR",
+    "label": "030 Miss Behave",
+    "aed": 16.0,
+    "img": "https://m.media-amazon.com/images/I/617WPPjnCHL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GHNVZC4P",
+    "label": "040 Drama Certified",
+    "aed": 10.1,
+    "img": "https://m.media-amazon.com/images/I/51OKTOTIdJL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GHNWS4K7",
+    "label": "050 Nude, Not Rude",
+    "aed": 16.0,
+    "img": "https://m.media-amazon.com/images/I/613a8NP1SQL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GHNVTM23",
+    "label": "060 Too Juicy To Care",
+    "aed": 16.0,
+    "img": "https://m.media-amazon.com/images/I/41Sm08kjr0L._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GHNNRSQB",
+    "label": "070 Golden Hour Flex",
+    "aed": 9.6,
+    "img": "https://m.media-amazon.com/images/I/51u0lZ-5RWL._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GHNGZ2XV",
+    "label": "080 The Sugarcoated Truth",
+    "aed": 10.1,
+    "img": "https://m.media-amazon.com/images/I/51vlcHUK7ML._AC_SL1200_.jpg"
+   },
+   {
+    "asin": "B0GHNTD6SP",
+    "label": "090 Say Less, Serve More",
+    "aed": 10.1,
+    "img": "https://m.media-amazon.com/images/I/61BfVv8F6eL._AC_SL1500_.jpg"
+   },
+   {
+    "asin": "B0GHNQNYP4",
+    "label": "100 Cinnamon Glazed",
+    "aed": 10.1,
+    "img": "https://m.media-amazon.com/images/I/41Y+UdbHS0L._AC_SL1200_.jpg"
+   }
+  ]
+ }
+]
