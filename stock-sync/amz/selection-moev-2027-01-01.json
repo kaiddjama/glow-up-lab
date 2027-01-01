@@ -1,0 +1,251 @@
+[
+ {
+  "handle": "moev-annurcatin-shampooing-fortifiant-525-ml",
+  "title": "MOEV Annurcatin shampooing fortifiant pomme et biotine, cheveux fins, 525 ml",
+  "vendor": "MOEV",
+  "product_type": "Cheveux",
+  "tags_base": [
+   "cat:cheveux",
+   "cat:k-beauty",
+   "concern:cheveux",
+   "nouveau",
+   "rayon:cheveux-shampoings",
+   "sub:ch-shampoings",
+   "stock:sur-commande",
+   "sur-commande",
+   "concern:pousse",
+   "pousse",
+   "best-seller"
+  ],
+  "rayon": "rayon:cheveux-shampoings",
+  "sub": "sub:ch-shampoings",
+  "weight_g": 621,
+  "option": "Title",
+  "intro": "Un shampooing coréen à l'extrait de pomme Annurca et à la biotine pour les cheveux fins, fragiles ou qui tombent. Il nettoie en douceur le cuir chevelu, donne du volume aux racines et laisse un parfum frais de pomme. Massez sur cheveux mouillés, laissez agir une à deux minutes puis rincez.",
+  "points": [
+   "Pomme Annurca et biotine",
+   "Sans sulfates, parabènes ni silicones",
+   "Tous types de cheveux"
+  ],
+  "seo_desc": "Un shampooing coréen à l'extrait de pomme Annurca et à la biotine pour les cheveux fins, fragiles ou qui tombent. Il nettoie en douceur le cuir chevelu, donne du volume aux racines et laisse un parfum frais de pomme. Massez sur cheveux mouillés, laissez agir une à deux minutes puis rincez. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0FDKZ4VHZ",
+    "label": "Default Title",
+    "aed": 75.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/30f59c1b4c921434274734bf39b095cfbba8c8b3/tmp-photos/B0FDKZ4VHZ.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "moev-pdrn-shampooing-hydratant-500-ml",
+  "title": "MOEV PDRN shampooing hydratant pour cuir chevelu et cheveux abîmés, 500 ml",
+  "vendor": "MOEV",
+  "product_type": "Cheveux",
+  "tags_base": [
+   "cat:cheveux",
+   "cat:k-beauty",
+   "concern:cheveux",
+   "nouveau",
+   "rayon:cheveux-shampoings",
+   "sub:ch-shampoings",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:cheveux-shampoings",
+  "sub": "sub:ch-shampoings",
+  "weight_g": 604,
+  "option": "Title",
+  "intro": "Un shampooing au PDRN d'origine végétale pour les cheveux abîmés et le cuir chevelu qui a besoin de confort. Il équilibre le sébum et l'hydratation, pour une sensation fraîche et légère. Massez en mousse sur cheveux mouillés puis rincez soigneusement, tous les jours si besoin.",
+  "points": [
+   "PDRN issu de la levure, céramides et calamine",
+   "Apaise les démangeaisons et l'excès de sébum",
+   "Parfum doux"
+  ],
+  "seo_desc": "Un shampooing au PDRN d'origine végétale pour les cheveux abîmés et le cuir chevelu qui a besoin de confort. Il équilibre le sébum et l'hydratation, pour une sensation fraîche et légère. Massez en mousse sur cheveux mouillés puis rincez soigneusement, tous les jours si besoin. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0HPBQ6PNT",
+    "label": "Default Title",
+    "aed": 90.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/30f59c1b4c921434274734bf39b095cfbba8c8b3/tmp-photos/B0HPBQ6PNT.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "moev-pdrn-masque-reparateur-cheveux-200-g",
+  "title": "MOEV PDRN masque réparateur cheveux secs et abîmés, 200 g",
+  "vendor": "MOEV",
+  "product_type": "Cheveux",
+  "tags_base": [
+   "cat:cheveux",
+   "cat:k-beauty",
+   "concern:cheveux",
+   "nouveau",
+   "rayon:cheveux-apres-shampoings",
+   "sub:ch-masques",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:cheveux-apres-shampoings",
+  "sub": "sub:ch-masques",
+  "weight_g": 250,
+  "option": "Title",
+  "intro": "Un masque crémeux au PDRN pour les cheveux secs, abîmés ou qui frisottent. Après le shampooing, appliquez des pointes vers les racines, laissez poser 3 à 5 minutes puis rincez. Il peut aussi se masser une minute sur un cuir chevelu sec.",
+  "points": [
+   "PDRN issu de la levure et céramides",
+   "Cheveux plus doux et plus souples",
+   "Texture légère, ne graisse pas"
+  ],
+  "seo_desc": "Un masque crémeux au PDRN pour les cheveux secs, abîmés ou qui frisottent. Après le shampooing, appliquez des pointes vers les racines, laissez poser 3 à 5 minutes puis rincez. Il peut aussi se masser une minute sur un cuir chevelu sec. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0HPBM8BC8",
+    "label": "Default Title",
+    "aed": 69.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/30f59c1b4c921434274734bf39b095cfbba8c8b3/tmp-photos/B0HPBM8BC8.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "moev-pdrn-soin-sans-rincage-thermoprotecteur-120-g",
+  "title": "MOEV PDRN après-shampooing sans rinçage, protection chaleur, 120 g",
+  "vendor": "MOEV",
+  "product_type": "Cheveux",
+  "tags_base": [
+   "cat:cheveux",
+   "cat:k-beauty",
+   "concern:cheveux",
+   "nouveau",
+   "rayon:cheveux-apres-shampoings",
+   "sub:ch-soins",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:cheveux-apres-shampoings",
+  "sub": "sub:ch-soins",
+  "weight_g": 170,
+  "option": "Title",
+  "intro": "Un soin sans rinçage au PDRN et à la kératine qui lisse les frisottis et protège les cheveux du sèche-cheveux et des appareils chauffants. Appliquez une noisette sur cheveux propres, humides ou secs, surtout sur les longueurs et les pointes, puis coiffez.",
+  "points": [
+   "PDRN, kératine et protéines",
+   "Protection contre la chaleur",
+   "Léger, sans rinçage"
+  ],
+  "seo_desc": "Un soin sans rinçage au PDRN et à la kératine qui lisse les frisottis et protège les cheveux du sèche-cheveux et des appareils chauffants. Appliquez une noisette sur cheveux propres, humides ou secs, surtout sur les longueurs et les pointes, puis coiffez. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0HPBZSVFB",
+    "label": "Default Title",
+    "aed": 69.99,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/30f59c1b4c921434274734bf39b095cfbba8c8b3/tmp-photos/B0HPBZSVFB.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "moev-annurcatin-huile-essence-cheveux-80-ml",
+  "title": "MOEV Annurcatin huile-essence brillance pour cheveux, 80 ml",
+  "vendor": "MOEV",
+  "product_type": "Cheveux",
+  "tags_base": [
+   "cat:cheveux",
+   "cat:k-beauty",
+   "concern:cheveux",
+   "nouveau",
+   "rayon:cheveux-huiles",
+   "sub:ch-huiles",
+   "stock:sur-commande",
+   "sur-commande",
+   "best-seller"
+  ],
+  "rayon": "rayon:cheveux-huiles",
+  "sub": "sub:ch-huiles",
+  "weight_g": 160,
+  "option": "Title",
+  "intro": "Une huile légère à la pomme Annurca qui nourrit les longueurs, apporte de la brillance et calme les frisottis. Chauffez une à deux pressions entre les mains et appliquez sur les longueurs et les pointes, sur cheveux humides ou secs.",
+  "points": [
+   "Pomme Annurca et biotine",
+   "Sans rinçage",
+   "Idéale pour les pointes sèches"
+  ],
+  "seo_desc": "Une huile légère à la pomme Annurca qui nourrit les longueurs, apporte de la brillance et calme les frisottis. Chauffez une à deux pressions entre les mains et appliquez sur les longueurs et les pointes, sur cheveux humides ou secs. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GHX6H8LC",
+    "label": "Default Title",
+    "aed": 32.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/30f59c1b4c921434274734bf39b095cfbba8c8b3/tmp-photos/B0GHX6H8LC.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "moev-annurcatin-creme-anti-sebum-cheveux-30-g",
+  "title": "MOEV Annurcatin crème anti-sébum pour racines et frange, 30 g",
+  "vendor": "MOEV",
+  "product_type": "Cheveux",
+  "tags_base": [
+   "cat:cheveux",
+   "cat:k-beauty",
+   "concern:cheveux",
+   "nouveau",
+   "rayon:cheveux-gels-coiffants",
+   "sub:ch-coiffants",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:cheveux-gels-coiffants",
+  "sub": "sub:ch-coiffants",
+  "weight_g": 60,
+  "option": "Title",
+  "intro": "Une petite crème poudrée pour les racines et la frange qui deviennent vite grasses. Elle absorbe l'excès de sébum sans laisser de traces blanches et garde les cheveux frais, sans laver. Appliquez-en un peu du bout des doigts sur les zones grasses.",
+  "points": [
+   "Effet mat immédiat",
+   "Sans dépôt blanc ni résidu collant",
+   "Format à glisser dans le sac"
+  ],
+  "seo_desc": "Une petite crème poudrée pour les racines et la frange qui deviennent vite grasses. Elle absorbe l'excès de sébum sans laisser de traces blanches et garde les cheveux frais, sans laver. Appliquez-en un peu du bout des doigts sur les zones grasses. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GV51BS8F",
+    "label": "Default Title",
+    "aed": 49.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/30f59c1b4c921434274734bf39b095cfbba8c8b3/tmp-photos/B0GV51BS8F.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "moev-annurcatin-parfum-cheveux-30-ml",
+  "title": "MOEV Annurcatin parfum pour cheveux Red Annurca, 30 ml",
+  "vendor": "MOEV",
+  "product_type": "Cheveux",
+  "tags_base": [
+   "cat:cheveux",
+   "cat:k-beauty",
+   "concern:cheveux",
+   "nouveau",
+   "rayon:cheveux-huiles",
+   "sub:ch-huiles",
+   "stock:sur-commande",
+   "sur-commande"
+  ],
+  "rayon": "rayon:cheveux-huiles",
+  "sub": "sub:ch-huiles",
+  "weight_g": 120,
+  "option": "Title",
+  "intro": "Un parfum pour cheveux en gel et huile qui laisse une odeur fruitée et florale qui dure, avec une touche de brillance. Appliquez-en un peu sur les longueurs et les pointes, à tout moment de la journée.",
+  "points": [
+   "Notes de pomme, fleurs et musc",
+   "Brillance et douceur",
+   "Petit format facile à emporter"
+  ],
+  "seo_desc": "Un parfum pour cheveux en gel et huile qui laisse une odeur fruitée et florale qui dure, avec une touche de brillance. Appliquez-en un peu sur les longueurs et les pointes, à tout moment de la journée. Disponible chez Aimé Essentials à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0GVC21JFX",
+    "label": "Default Title",
+    "aed": 81.0,
+    "img": "https://raw.githubusercontent.com/kaiddjama/glow-up-lab/30f59c1b4c921434274734bf39b095cfbba8c8b3/tmp-photos/B0GVC21JFX.jpg"
+   }
+  ]
+ }
+]
