@@ -1,0 +1,37 @@
+[
+ {
+  "handle": "matrix-food-for-soft-shampooing-hydratant-300-ml",
+  "title": "Matrix Food For Soft shampooing hydratant cheveux secs, avocat et acide hyaluronique, 300 ml",
+  "vendor": "Matrix",
+  "product_type": "Cheveux",
+  "tags_base": [
+   "cat:cheveux",
+   "concern:cheveux",
+   "nouveau",
+   "rayon:cheveux-shampoings",
+   "sub:ch-shampoings",
+   "stock:sur-commande",
+   "sur-commande",
+   "best-seller"
+  ],
+  "rayon": "rayon:cheveux-shampoings",
+  "sub": "sub:ch-shampoings",
+  "weight_g": 350,
+  "option": "Title",
+  "intro": "Un shampooing doux à l'huile d'avocat et à l'acide hyaluronique pour les cheveux secs et assoiffés. Il nettoie sans agresser et laisse les cheveux souples et doux. Massez sur cheveux mouillés, puis rincez.",
+  "points": [
+   "Huile d'avocat et acide hyaluronique",
+   "Pour tous les cheveux secs",
+   "Flacon de 300 ml"
+  ],
+  "seo_desc": "Shampooing hydratant Matrix Food For Soft à l'huile d'avocat et à l'acide hyaluronique, pour cheveux secs. Livraison en 4 à 5 jours à Djibouti.",
+  "variants": [
+   {
+    "asin": "B0BY9NG61J",
+    "label": "Default Title",
+    "aed": 98.0,
+    "img": "https://m.media-amazon.com/images/I/61eHaB6rQlL._AC_SL1500_.jpg"
+   }
+  ]
+ }
+]
