@@ -1,0 +1,33 @@
+name: Delivery text fix
+# Replaces "2 à 3 jours" with "4 à 5 jours" in product texts. On a push to the work branch the mode is the content of
+# stock-sync/delay-text.trigger ("dry" lists only, "write" updates). The old texts are kept as an artifact.
+on:
+  push:
+    branches: [claude/project-thread-m4kkvh]
+    paths: [stock-sync/delay-text.trigger]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: fix-delay-text
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - working-directory: stock-sync
+        env:
+          SHOPIFY_STORE: ${{ secrets.SHOPIFY_STORE }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+        run: MODE="$(cat delay-text.trigger)" python3 -u fix_delay_text.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: delay-text-backup
+          path: stock-sync/delay-text-backup.json
+          retention-days: 90
