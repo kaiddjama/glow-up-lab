@@ -1,0 +1,215 @@
+[
+ {
+  "handle": "labello-men-active-baume-a-levres-spf15-4-8-g",
+  "title": "Labello Men Active baume à lèvres SPF 15, 4,8 g",
+  "vendor": "Labello",
+  "product_type": "Homme",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Le baume à lèvres pensé pour les hommes : il hydrate sans laisser de brillance ni de couleur, et protège du soleil avec un SPF 15. Appliquez avant de sortir et renouvelez dans la journée.",
+  "points": [
+   "Sans brillance ni couleur",
+   "Sans parfum",
+   "Stick de 4,8 g"
+  ],
+  "seo_desc": "Baume à lèvres homme Labello Men Active SPF 15, sans brillance, 4,8 g.",
+  "tags_base": [
+   "cat:parapharmacie",
+   "homme",
+   "nouveau",
+   "rayon:homme",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:ho-visage",
+   "rayon:parapharmacie-levres-mains",
+   "sub:pa-levres-mains",
+   "best-seller"
+  ],
+  "variants": [
+   {
+    "label": "Default Title",
+    "asin": "B07MW26TCR",
+    "aed": 12.18,
+    "img": "https://m.media-amazon.com/images/I/71+f323yuuL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "vaseline-lip-therapy-baume-a-levres-homme",
+  "title": "Vaseline Lip Therapy baume à lèvres",
+  "vendor": "Vaseline",
+  "product_type": "Homme",
+  "weight_g": 35,
+  "option": "Modèle",
+  "intro": "Un soin simple à la vaseline pour les lèvres sèches ou gercées, en tube ou en stick à la menthe. Appliquez aussi souvent que nécessaire, surtout le soir et par temps sec.",
+  "points": [
+   "À la gelée de pétrole",
+   "Original en tube de 10 g",
+   "Menthe en stick de 4,8 g"
+  ],
+  "seo_desc": "Baume à lèvres Vaseline Lip Therapy pour lèvres sèches, tube ou stick menthe.",
+  "tags_base": [
+   "cat:parapharmacie",
+   "homme",
+   "nouveau",
+   "rayon:homme",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:ho-visage",
+   "rayon:parapharmacie-levres-mains",
+   "sub:pa-levres-mains"
+  ],
+  "variants": [
+   {
+    "label": "Original, tube 10 g",
+    "asin": "B0C9298C5J",
+    "aed": 12.49,
+    "img": "https://m.media-amazon.com/images/I/61NIz5l9d5L._AC_SL1201_.jpg"
+   },
+   {
+    "label": "Menthe, stick 4,8 g",
+    "asin": "B0BFDWDWLQ",
+    "aed": 12.79,
+    "img": "https://m.media-amazon.com/images/I/91xNLA1s46L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "jack-black-intense-therapy-baume-a-levres-spf25-7-g",
+  "title": "Jack Black Intense Therapy baume à lèvres SPF 25, 7 g",
+  "vendor": "Jack Black",
+  "product_type": "Homme",
+  "weight_g": 40,
+  "option": "Title",
+  "intro": "La marque américaine de soins pour hommes : un baume au beurre de karité et à la vitamine E qui soulage les lèvres sèches et les protège du soleil avec un SPF 25. Appliquez avant l'exposition au soleil et renouvelez régulièrement.",
+  "points": [
+   "SPF 25",
+   "Karité et vitamine E",
+   "Tube de 7 g"
+  ],
+  "seo_desc": "Baume à lèvres homme Jack Black SPF 25 au karité, tube de 7 g.",
+  "tags_base": [
+   "cat:parapharmacie",
+   "homme",
+   "nouveau",
+   "rayon:homme",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:ho-visage",
+   "rayon:parapharmacie-levres-mains",
+   "sub:pa-levres-mains"
+  ],
+  "variants": [
+   {
+    "label": "Default Title",
+    "asin": "B0070XAL0E",
+    "aed": 59.31,
+    "img": "https://m.media-amazon.com/images/I/71+oR54g6mL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "o-keeffe-s-lip-repair-baume-a-levres-rafraichissant-4-2-g",
+  "title": "O'Keeffe's Lip Repair baume à lèvres rafraîchissant, 4,2 g",
+  "vendor": "O'Keeffe's",
+  "product_type": "Homme",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Pour les lèvres très sèches et gercées : il apaise avec une sensation de fraîcheur et forme une barrière qui garde l'hydratation, avec un fini mat. Appliquez dans la journée dès que les lèvres tirent.",
+  "points": [
+   "Lèvres très sèches ou gercées",
+   "Fini mat, effet frais",
+   "Stick de 4,2 g"
+  ],
+  "seo_desc": "Baume à lèvres O'Keeffe's Lip Repair rafraîchissant pour lèvres gercées, 4,2 g.",
+  "tags_base": [
+   "cat:parapharmacie",
+   "homme",
+   "nouveau",
+   "rayon:homme",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:ho-visage",
+   "rayon:parapharmacie-levres-mains",
+   "sub:pa-levres-mains"
+  ],
+  "variants": [
+   {
+    "label": "Default Title",
+    "asin": "B01HWIEILY",
+    "aed": 42.27,
+    "img": "https://m.media-amazon.com/images/I/71z8X6LaMrL._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "blistex-onguent-pour-les-levres-6-g",
+  "title": "Blistex onguent pour les lèvres très sèches, 6 g",
+  "vendor": "Blistex",
+  "product_type": "Homme",
+  "weight_g": 30,
+  "option": "Title",
+  "intro": "Un onguent au menthol et au camphre pour les lèvres très sèches, abîmées ou sujettes aux boutons de fièvre. Appliquez 3 à 4 fois par jour ; avant 2 ans, demandez l'avis d'un médecin.",
+  "points": [
+   "Menthol et camphre",
+   "Soulage la gêne et la sécheresse",
+   "Tube de 6 g"
+  ],
+  "seo_desc": "Onguent Blistex pour lèvres très sèches et abîmées, tube de 6 g.",
+  "tags_base": [
+   "cat:parapharmacie",
+   "homme",
+   "nouveau",
+   "rayon:homme",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:ho-visage",
+   "rayon:parapharmacie-levres-mains",
+   "sub:pa-levres-mains"
+  ],
+  "variants": [
+   {
+    "label": "Default Title",
+    "asin": "B00HVWAF0U",
+    "aed": 29.95,
+    "img": "https://m.media-amazon.com/images/I/71TEIjTTv-L._AC_SL1500_.jpg"
+   }
+  ]
+ },
+ {
+  "handle": "the-man-company-baume-a-levres-homme-spf50-4-g",
+  "title": "The Man Company baume à lèvres homme anti-lèvres foncées SPF 50, 4 g",
+  "vendor": "The Man Company",
+  "product_type": "Homme",
+  "weight_g": 40,
+  "option": "Title",
+  "intro": "Conçu pour les lèvres foncées par le soleil ou le tabac : à l'acide kojique et au karité, il hydrate et aide à atténuer la pigmentation, avec un SPF 50. Incolore. Appliquez chaque matin et renouvelez dans la journée. Les résultats demandent plusieurs semaines d'usage régulier.",
+  "points": [
+   "Acide kojique et beurre de karité",
+   "SPF 50, incolore",
+   "Stick de 4 g"
+  ],
+  "seo_desc": "Baume à lèvres homme contre les lèvres foncées, SPF 50, 4 g.",
+  "tags_base": [
+   "cat:parapharmacie",
+   "homme",
+   "nouveau",
+   "rayon:homme",
+   "stock:sur-commande",
+   "sur-commande",
+   "sub:ho-visage",
+   "rayon:parapharmacie-levres-mains",
+   "sub:pa-levres-mains",
+   "taches",
+   "concern:taches"
+  ],
+  "variants": [
+   {
+    "label": "Default Title",
+    "asin": "B0H1CPJ676",
+    "aed": 22.93,
+    "img": "https://m.media-amazon.com/images/I/61DTzPUJcVL._AC_SL1100_.jpg"
+   }
+  ]
+ }
+]
