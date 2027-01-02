@@ -13,22 +13,23 @@ for pair in sys.argv[2:]:
     try:
         a.fetch(asin)
         p = a.READER.page
-        p.wait_for_timeout(3000)
+        p.wait_for_timeout(4000)
         link = p.locator("#sellerProfileTriggerId").first
-        print("T", sid, "link", link.count(), flush=True)
-        with p.expect_navigation(wait_until="domcontentloaded"):
-            link.click()
-        p.wait_for_timeout(3000)
-        h = p.content()
-        print("T", sid, "click", len(h), "% positive" in h, p.url[:150], flush=True)
+        if link.count():
+            href = link.get_attribute("href")
+            with p.expect_navigation(wait_until="domcontentloaded", timeout=30000):
+                link.evaluate("e => e.click()")
+            p.wait_for_timeout(3000)
+            h = p.content()
+            print("T", sid, "jsclick", len(h), "% positive" in h, p.url[:160], flush=True)
+            if "% positive" not in h:
+                p.wait_for_timeout(8000)
+                r = p.reload(wait_until="domcontentloaded")
+                p.wait_for_timeout(3000)
+                h = p.content()
+                print("T", sid, "reload", r.status if r else None, len(h), "% positive" in h, flush=True)
+        else:
+            print("T", sid, "nolink", flush=True)
     except Exception as e:
         print("T", sid, "ERR", str(e)[:200], flush=True)
-    p = a.READER.page
-    try:
-        r = p.goto(f"https://www.amazon.ae/gp/aag/main?seller={sid}", wait_until="domcontentloaded")
-        p.wait_for_timeout(3000)
-        h = p.content()
-        print("T", sid, "aag", r.status if r else None, len(h), "% positive" in h, flush=True)
-    except Exception as e:
-        print("T", sid, "ERR", str(e)[:200], flush=True)
-    p.wait_for_timeout(4000)
+    a.READER.page.wait_for_timeout(5000)
