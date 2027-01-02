@@ -47,6 +47,20 @@ def wait(ids, limit=3 * 3600):
     raise SystemExit("timeout waiting for the runs")
 
 
+def run_all(branch, mode, chunks, wave=int(os.environ.get("WAVE", "14"))):
+    """At most `wave` runs at a time, so the stock and order workflows keep free runners."""
+    ids = []
+    for i in range(0, len(chunks), wave):
+        part = chunks[i:i + wave]
+        for c in part:
+            dispatch(branch, mode, c)
+        new = latest_run_ids(branch, len(part))
+        wait(new)
+        ids += new
+        print(mode, "runs done:", len(ids), "/", len(chunks), flush=True)
+    return ids
+
+
 def download(run_id, dest):
     arts = json.loads(api(f"repos/{REPO}/actions/runs/{run_id}/artifacts"))["artifacts"]
     for a in arts:
@@ -62,10 +76,7 @@ def main():
     os.makedirs(out, exist_ok=True)
     chunks = [asins[i:i + chunk] for i in range(0, len(asins), chunk)]
     print(len(asins), "ASINs,", len(chunks), "runs", flush=True)
-    for c in chunks:
-        dispatch(branch, "dump", c)
-    ids = latest_run_ids(branch, len(chunks))
-    wait(ids)
+    ids = run_all(branch, "dump", chunks)
     pdirs = []
     for i in ids:
         d = f"{out}/pages-{i}"
@@ -78,10 +89,7 @@ def main():
     sdirs = []
     if seller_ids:
         sc = [seller_ids[i:i + 60] for i in range(0, len(seller_ids), 60)]
-        for c in sc:
-            dispatch(branch, "sellers", c)
-        sids = latest_run_ids(branch, len(sc))
-        wait(sids)
+        sids = run_all(branch, "sellers", sc)
         for i in sids:
             d = f"{out}/sellers-{i}"
             os.makedirs(d, exist_ok=True)
