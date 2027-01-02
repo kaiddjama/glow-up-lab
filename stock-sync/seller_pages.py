@@ -1,35 +1,47 @@
 #!/usr/bin/env python3
-"""Temporary test: open a seller profile by clicking its name on a product page."""
+"""Read-only: reads the Amazon.ae profile page of each seller id (rating, number of ratings, business name and address)
+and prints one "SELLER {json}" line per seller in the log. Used by the authenticity check. Usage: python3 -I seller_pages.py outdir SELLER_ID..."""
+import gzip
+import json
 import os
+import random
+import re
 import sys
+import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import amazon_sync as a  # noqa: E402
 
+
+def text_of(html):
+    t = re.sub(r"(?s)<(script|style)\b.*?</\1>", " ", html)
+    t = re.sub(r"<[^>]+>", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
 os.makedirs(sys.argv[1], exist_ok=True)
 a.start_browser()
-for pair in sys.argv[2:]:
-    sid, asin = pair.split(":")
+for sid in sys.argv[2:]:
+    out = {"seller_id": sid}
     try:
-        a.fetch(asin)
         p = a.READER.page
-        p.wait_for_timeout(4000)
-        link = p.locator("#sellerProfileTriggerId").first
-        if link.count():
-            href = link.get_attribute("href")
-            with p.expect_navigation(wait_until="domcontentloaded", timeout=30000):
-                link.evaluate("e => e.click()")
-            p.wait_for_timeout(3000)
-            h = p.content()
-            print("T", sid, "jsclick", len(h), "% positive" in h, p.url[:160], flush=True)
-            if "% positive" not in h:
-                p.wait_for_timeout(8000)
-                r = p.reload(wait_until="domcontentloaded")
-                p.wait_for_timeout(3000)
-                h = p.content()
-                print("T", sid, "reload", r.status if r else None, len(h), "% positive" in h, flush=True)
-        else:
-            print("T", sid, "nolink", flush=True)
+        p.goto(f"https://www.amazon.ae/sp?seller={sid}&language=en_AE", wait_until="domcontentloaded")
+        p.wait_for_timeout(int(random.uniform(2500, 4000)))
+        html = p.content()
+        with gzip.open(os.path.join(sys.argv[1], f"seller-{sid}.html.gz"), "wt", encoding="utf-8") as f:
+            f.write(html)
+        t = text_of(html)
+        out["name"] = (re.search(r"(?:Seller|Sold) (?:Name )?[:\-]?\s*([^|]{3,60}?)\s+(?:Just Launched|\d+(?:\.\d)? out of 5|Seller Rating)", t) or [None, None])[1]
+        out["business_name"] = (re.search(r"Business Name:\s*(.{3,80}?)\s+(?:Business Address|Trade Register|VAT|Phone|Customer)", t) or [None, None])[1]
+        out["business_address"] = (re.search(r"Business Address:\s*(.{3,160}?)\s+(?:Customer Service|Trade Register|VAT|Phone|Detailed)", t) or [None, None])[1]
+        out["pct"] = re.findall(r"(\d{1,3})\s*%\s*positive", t, re.I)[:3]
+        out["ratings"] = re.findall(r"\(?([\d,]+)\s+ratings?\)?", t, re.I)[:3]
+        out["stars"] = re.findall(r"(\d(?:\.\d)?) out of 5", t)[:2]
+        out["just_launched"] = "Just Launched" in t
+        out["text_head"] = t[:700]
+        if "captcha" in t.lower()[:400]:
+            out["captcha"] = True
     except Exception as e:
-        print("T", sid, "ERR", str(e)[:200], flush=True)
-    a.READER.page.wait_for_timeout(5000)
+        out["error"] = str(e)[:120]
+    print("SELLER " + json.dumps(out, ensure_ascii=False), flush=True)
+    time.sleep(5 + random.uniform(0, 3))

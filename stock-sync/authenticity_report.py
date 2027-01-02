@@ -104,9 +104,22 @@ def seller_facts(h):
     return d
 
 
+def history(paths):
+    """Seller facts of earlier sweeps (verdicts.json files, oldest first), by seller name: used when Amazon.ae refuses the
+    profile page today."""
+    out = {}
+    for f in paths:
+        with open(f) as fh:
+            for a, x in json.load(fh).items():
+                if x.get("seller_pct") is not None:
+                    out[x["seller"]] = {"pct": x["seller_pct"], "fake": x.get("fake_feedback") or [],
+                                        "business": x.get("seller_business"), "from": x.get("seller_from") or f[-15:-5]}
+    return out
+
+
 def verdict(pf, sf):
-    if not pf["seller"]:
-        return "OK", ["sold by Amazon.ae"]
+    if not pf["seller"] or re.match(r"Amazon( |\.|$)", pf["seller"][1]):
+        return "OK", ["sold by Amazon"]
     why = []
     n_fake = len(sf["fake"]) if sf else 0
     pct = sf["pct"] if sf else None
@@ -144,7 +157,14 @@ if __name__ == "__main__":
     sellers = {}
     for d in sdirs:
         for f in glob.glob(d.rstrip("/") + "/seller-*.html.gz"):
-            sellers[f.split("seller-")[-1].split(".")[0]] = seller_facts(read(f))
+            sf = seller_facts(read(f))
+            if sf["pct"] is not None or sf["just_launched"] or sf["name"]:  # an error page is "not read", never "ok"
+                sellers[f.split("seller-")[-1].split(".")[0]] = sf
+    old = history(os.environ.get("PREVIOUS", "").split())
+    for pf in facts.values():
+        for sid, name in ([pf["seller"]] if pf["seller"] else []) + pf.get("others", []):
+            if sid not in sellers and name in old:
+                sellers[sid] = old[name]
     out = {}
     for a, pf in facts.items():
         if pf.get("others"):  # no featured offer: judge every third-party seller of the list; HIDE only if all are HIDE
@@ -162,5 +182,5 @@ if __name__ == "__main__":
         out[a] = {"verdict": v, "why": why, "seller": pf["seller"][1] if pf["seller"] else "Amazon.ae",
                   "ratings": pf["ratings"], "title": pf["title"], "seller_pct": sf and sf["pct"], "seller_business": sf and sf["business"],
                   "fake_feedback": sf["fake"] if sf else [],
-                  "seller_id": pf["seller"][0] if pf["seller"] else None, "no_featured": bool(pf.get("others"))}
+                  "seller_id": pf["seller"][0] if pf["seller"] else None, "seller_from": sf and sf.get("from"), "no_featured": bool(pf.get("others"))}
     print(json.dumps(out, ensure_ascii=False, indent=1))
